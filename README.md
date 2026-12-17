@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 40/1964 Zb., Občiansky zákonník
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému Občianskemu zákonníku — základnému kódexu súkromného práva upravujúcemu občianskoprávne vzťahy, ich vznik, zmenu a zánik, postavenie fyzických a právnických osôb, zastúpenie a právne úkony, vlastnícke a iné vecné práva (spoluvlastníctvo, bytové vlastníctvo, vecné bremená, záložné a zádržné právo), zodpovednosť za škodu a bezdôvodné obohatenie, dedičské právo, a rozsiahle záväzkové právo vrátane jednotlivých zmluvných typov (kúpna, darovacia, nájomná, zmluva o dielo, o preprave, poistná a ďalšie) i modernej úpravy zmluvy s digitálnym plnením. Zákon pochádza z roku 1964 a napriek desiatkam novelizácií zostáva dodnes ústredným predpisom slovenského občianskeho práva. Zákon nadobudol účinnosť 1. apríla 1964. Komentár pokrýva celý normatívny text (§ 1 – § 880) — **687 paragrafových jednotiek** (vrátane vložených ustanovení s písmenovým označením, napr. § 43a, § 52a, § 151ma, § 852a a i., pridaných postupnými novelami).
 
 Konsolidované znenie k **31. 7. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1964/40/20260731.html).
@@ -10,7 +12,7 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo štátneho portálu Slov-Lex), bez využitia živej právnej databázy. **Judikatúra nie je súčasťou tejto verzie** — bude doplnená v samostatnej neskoršej fáze, rovnako ako u sesterských komentárov tohto autora.
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo štátneho portálu Slov-Lex), bez využitia živej právnej databázy.
 
 ## Licencia
 

@@ -32,6 +32,11 @@ Toto ustanovenie zakotvuje tri základné charakteristiky súkromnoprávnych vz�
 >
 > (2) Fyzické a právnické osoby, štátne orgány a orgány miestnej samosprávy dbajú o to, aby nedochádzalo k ohrozovaniu a porušovaniu práv z občianskoprávnych vzťahov a aby sa prípadné rozpory medzi účastníkmi odstránili predovšetkým ich dohodou.
 
+**Judikatúra (z miestnych zdrojov) — § 3**
+
+- <a name="jud-sk-160857"></a>*NS SR* [1Obdo/29/2014](https://www.nsud.sk/data/att/90b/606384.eba82f.pdf#page=11) — 2016-01-26, PDF, s. 11 · [karta rozhodnutia](judikatura/NS-SR-1Obdo-29-2014.md)
+  > „Iba na základe ustanovenia § 3 ods. 1 OZ preto nemožno založiť vznik, zmenu alebo zánik práv a povinností.“
+
 Ustanovenie zakotvuje generálny korektív výkonu subjektívnych práv — zákaz zneužitia práva a rozpor s dobrými mravmi. Ide o jednu z najvýznamnejších generálnych klauzúl súkromného práva, ktorú súdy aplikujú tam, kde formálne korektný výkon práva vedie k výsledku, ktorý je v danom kontexte neprijateľný. Kategória „dobrých mravov" nie je zákonom definovaná a jej obsah dotvára judikatúra na základe všeobecne uznávaných etických a spoločenských noriem. Odsek 2 formuluje preventívnu a zmierovaciu funkciu — účastníci aj verejné orgány majú predchádzať sporom a riešiť ich predovšetkým dohodou, čo koresponduje s modernými trendmi mimosúdneho riešenia sporov (mediácia, zmierovacie konanie).
 
 ### § 4
@@ -47,6 +52,11 @@ Toto ustanovenie zakotvuje právo na súdnu ochranu ako všeobecné pravidlo. Fo
 **Doslovné znenie:**
 
 > Ak došlo k zrejmému zásahu do pokojného stavu, možno sa domáhať ochrany na obci. Obec môže predbežne zásah zakázať alebo uložiť, aby bol obnovený predošlý stav. Tým nie je dotknuté právo domáhať sa ochrany na súde.
+
+**Judikatúra (z miestnych zdrojov) — § 5**
+
+- <a name="jud-sk-134159"></a>*NS SR* [7Sžo/11/2017](https://www.nsud.sk/data/att/540/683121.03430e.pdf#page=7) — 2018-11-08, PDF, s. 7 · [karta rozhodnutia](judikatura/NS-SR-7Sžo-11-2017.md)
+  > „Najvyšší súd ďalej uvádza, že na aplikáciu § 5 OZ nepostačuje akýkoľvek zásah do pokojného stavu.“
 
 Ustanovenie upravuje tzv. posesórnu (svojpomocnú, resp. správnu) ochranu pokojného stavu prostredníctvom obce ako rýchly, dočasný nástroj ochrany faktického stavu bez potreby skúmať, kto má k veci skutočne právo. Obec tu koná ako správny orgán a jej rozhodnutie má len predbežnú, dočasnú povahu — nekonštituuje definitívne právne postavenie účastníkov. Praktický význam tohto inštitútu spočíva najmä v susedských sporoch a v prípadoch svojpomocného zásahu do držby, kde je potrebná rýchla reakcia bez čakania na výsledok súdneho konania. Právo domáhať sa ochrany na súde zostáva zachované popri konaní pred obcou, obe formy ochrany teda nie sú vo vzájomnom vylučovacom pomere.
 
