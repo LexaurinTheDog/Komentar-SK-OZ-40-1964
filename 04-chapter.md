@@ -206,6 +206,11 @@ Ustanovenie upravuje prvú z troch foriem závetu – holografný (vlastnoručn�
 **Doslovné znenie:**
 > Závet, ktorý poručiteľ nenapísal vlastnou rukou, musí vlastnou rukou podpísať a pred dvoma svedkami súčasne prítomnými výslovne prejaviť, že listina obsahuje jeho poslednú vôľu. Svedkovia sa musia na závet podpísať.
 
+**Judikatúra (z miestnych zdrojov) — § 476b**
+
+- <a name="jud-sk-122674"></a>*NS SR* [8Cdo/15/2020](https://www.nsud.sk/data/att/9a0/503637.1940a4.pdf#page=6) — 2021-03-31, PDF, s. 6 · [karta rozhodnutia](judikatura/NS-SR-8Cdo-15-2020.md)
+  > „Nie je možné zameniť, kto je v zmysle ustanovenia § 476b OZ pisateľom závetu, a kto je svedkom.“
+
 Toto ustanovenie upravuje tzv. alografný závet, teda závet, ktorý nebol napísaný vlastnou rukou poručiteľa (typicky vytlačený text alebo text napísaný inou osobou), ale ktorý je poručiteľom vlastnoručne podpísaný. Keďže pri tejto forme chýba záruka pravosti vyplývajúca z celého rukopisného textu, zákon kompenzuje toto riziko požiadavkou prítomnosti dvoch svedkov, ktorí musia byť súčasne prítomní v okamihu, keď poručiteľ pred nimi výslovne prehlási, že predkladaná listina obsahuje jeho poslednú vôľu (tzv. testačný akt). Svedkovia teda nemusia poznať obsah závetu, ale musia osobne vnímať, že poručiteľ pred nimi jednoznačne potvrdil, že ide o jeho poslednú vôľu, a musia byť schopní túto skutočnosť neskôr dosvedčiť. Požiadavka podpisu svedkov na samotnej listine slúži ako formálny doklad ich prítomnosti a súčasne umožňuje ich neskoršiu identifikáciu pre prípad sporu o platnosť závetu. Táto forma je osobitne dôležitá pre osoby, ktoré z rôznych dôvodov nemôžu alebo nechcú písať celý text vlastnou rukou, no napriek tomu chcú zriadiť závet bez účasti notára.
 
 ### § 476c
