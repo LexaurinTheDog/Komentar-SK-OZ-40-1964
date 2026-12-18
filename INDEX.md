@@ -1,6 +1,6 @@
 # INDEX — Komentár k zákonu č. 40/1964 Zb., Občiansky zákonník
 
-[Výber z judikatúry NS SR](judikatura/README.md)
+[Výber z judikatúry NS SR a ÚS SR](judikatura/README.md)
 
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 

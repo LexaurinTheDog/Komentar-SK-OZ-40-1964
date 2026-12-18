@@ -1,6 +1,6 @@
 # Komentár k zákonu č. 40/1964 Zb., Občiansky zákonník
 
-[Výber z judikatúry NS SR](judikatura/README.md)
+[Výber z judikatúry NS SR a ÚS SR](judikatura/README.md)
 
 > **Téma kapitoly:** Tento komentár vykladá **Občiansky zákonník** — základný kódex slovenského súkromného práva upravujúci občianskoprávne vzťahy, ich vznik, zmenu a zánik, vlastnícke a iné vecné práva, dedičské právo, záväzkové právo (zmluvné aj mimozmluvné) vrátane jednotlivých typov zmlúv, ako aj zodpovednosť za škodu a bezdôvodné obohatenie. Zákon pochádza z roku 1964 (pôvodne prijatý ako federálny kódex ČSSR/ČSFR), po vzniku samostatnej Slovenskej republiky prevzatý a mnohonásobne novelizovaný; zostáva dodnes ústredným predpisom občianskeho práva. Zákon nadobudol účinnosť 1. apríla 1964. Komentár pokrýva celý normatívny text (§ 1 – § 880) — 687 paragrafových jednotiek (vrátane väčšieho počtu vložených ustanovení s písmenovým označením, napr. § 43a, § 52a a i., pridaných postupnými novelami).
 
