@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 40/1964 Zb., Občiansky zákonník
 
+> **Upozornenie:** Podľa § 1919 bod 1 zákona č. 260/2026 Z. z. Občiansky zákonník sa tento predpis zrušuje s účinnosťou od 1. 7. 2027; komentované znenie je účinné do 30. 6. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav (pozri komentár k zákonu č. 260/2026 Z. z., [Komentar-SK-OZ-260-2026](https://github.com/LexaurinTheDog/Komentar-SK-OZ-260-2026)).
+
 > **Téma kapitoly:** Tento komentár vykladá **Občiansky zákonník** — základný kódex slovenského súkromného práva upravujúci občianskoprávne vzťahy, ich vznik, zmenu a zánik, vlastnícke a iné vecné práva, dedičské právo, záväzkové právo (zmluvné aj mimozmluvné) vrátane jednotlivých typov zmlúv, ako aj zodpovednosť za škodu a bezdôvodné obohatenie. Zákon pochádza z roku 1964 (pôvodne prijatý ako federálny kódex ČSSR/ČSFR), po vzniku samostatnej Slovenskej republiky prevzatý a mnohonásobne novelizovaný; zostáva dodnes ústredným predpisom občianskeho práva. Zákon nadobudol účinnosť 1. apríla 1964. Komentár pokrýva celý normatívny text (§ 1 – § 880) — 687 paragrafových jednotiek (vrátane väčšieho počtu vložených ustanovení s písmenovým označením, napr. § 43a, § 52a a i., pridaných postupnými novelami).
 
 ## O tomto komentári
