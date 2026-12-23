@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 40/1964 Zb., Občiansky zákonník
 
+[Výber z judikatúry NS SR a ÚS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 
 - [01-chapter.md](01-chapter.md) — Kapitola 01: Úvodné ustanovenia; fyzické osoby (spôsobilosť na práva a na právne úkony, ochrana osobnosti); právnické osoby; zastúpenie (zmluvné aj zákonné); právne úkony (forma, platnosť, neplatnosť, podmienky); vymedzenie spotrebiteľa a spotrebiteľskej zmluvy (§ 1 – § 52a)
