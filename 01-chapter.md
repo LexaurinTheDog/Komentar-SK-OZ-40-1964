@@ -126,6 +126,15 @@ Ochrana osobnosti
 
 Ustanovenie zakotvuje generálne osobnostné právo fyzickej osoby, ktoré tvorí základ celého komplexu inštitútov ochrany osobnosti v § 11 až § 16. Výpočet chránených hodnôt (život, zdravie, občianska česť, ľudská dôstojnosť, súkromie, meno, prejavy osobnej povahy) je demonštratívny, nie taxatívny, čo umožňuje judikatúre podraďovať pod ochranu osobnosti aj ďalšie prejavy osobnostnej integrity, ktoré zákon výslovne nemenuje. Právo na ochranu osobnosti je absolútnym právom pôsobiacim erga omnes, teda voči každému, kto by doň neoprávnene zasiahol, a je úzko prepojené s ústavne garantovanými základnými právami a slobodami. Nemá majetkovú povahu, je neprevoditeľné a zaniká smrťou fyzickej osoby, pričom § 15 upravuje osobitne aktívnu legitimáciu na jeho dodatočné uplatnenie po smrti nositeľa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/152/2024](https://obcan.justice.sk/content/public/item/bf9c6dbf-c25a-4630-83f0-de7aeae8804e) — 30. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-152-2024.md)
+  > „Aby vznikol právny vzťah, obsahom ktorého je na jednej strane právo domáhať sa ochrany podľa § 11 Občianskeho zákonníka a na druhej strane povinnosť znášať sankcie uložené súdom, musia byť splnené obe vyššie uvedené náležitosti (zásah musí byť neoprávnený a tiež objektívne spôsobilý privodiť ujmu na chránených osobnostných právach).“
+  >
+  > „Niektoré zásahy, i keď sa zdanlivo možno javia ako odporujúce objektívnemu právu, nemožno považovať za neoprávnené. O neoprávnený zásah do osobnosti fyzickej osoby nejde, ak existujú okolnosti vylučujúce neoprávnenosť zásahu. Jednou z takých okolností je aj výkon zo zákona vyplývajúceho práva alebo plnenie zákonom uloženej povinnosti. Tu totiž dochádza k stretu dvoch záujmov, pri ktorom sa individuálny záujem jednotlivej fyzickej osoby, do osobnosti ktorej sa zasahuje, dostáva do kolízie s iným (verejným - vyšším) záujmom, ktorému sa priznáva prednosť.“
+- *NS SR* [2Cdo/188/2021](https://obcan.justice.sk/content/public/item/e65e6cd9-4f18-4da3-bb76-406351a80354) — 26. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-188-2021.md)
+  > „Dovolací súd v tejto súvislosti poznamenáva, že vychádzajúc z § 11 OZ peňažný nárok na náhradu nemajetkovej ujmy predstavuje nárok za zásah do osobnosti fyzickej osoby, ktorá má právo na ochranu svojej osobnosti, najmä života a zdravia, občianskej cti a ľudskej dôstojnosti, ako aj súkromia, svojho mena a prejavov osobnej povahy. Logickým výkladom § 11 OZ je potrebné dospieť k záveru, že právo na ochranu osobnosti predstavuje právo vzťahujúce sa k tej ktorej individuálnej fyzickej osobe, na to nadväzujúci nárok na náhradu nemajetkovej ujmy v peniazoch predstavuje individuálny nárok konkrétnej fyzickej osoby. Preto súdom priznaný nárok na náhradu nemajetkovej ujmy nie je len nárokom jedinečným individuálne určeným na základe okolností prípadu, ale individuálne určeným aj vo vzťahu ku konkrétnej osobe.“
+
 ### § 12
 
 **Doslovné znenie:**
@@ -149,6 +158,14 @@ Ustanovenie konkretizuje ochranu osobnosti vo vzťahu k tzv. osobnostným atrib�
 > (3) Výšku náhrady podľa odseku 2 určí súd s prihliadnutím na závažnosť vzniknutej ujmy a na okolnosti, za ktorých k porušeniu práva došlo.
 
 Ustanovenie upravuje prostriedky ochrany osobnosti, ktoré tvoria typickú žalobnú triádu známu z civilného procesu: zdržovací nárok (upustenie od neoprávnených zásahov), odstraňovací nárok (odstránenie následkov zásahu, napríklad stiahnutie publikácie alebo uverejnenie ospravedlnenia) a nárok na primerané zadosťučinenie, ktoré môže mať morálnu podobu (napríklad ospravedlnenie). Ak morálne zadosťučinenie nepostačuje vzhľadom na závažnosť zásahu, najmä ak došlo k výraznému zníženiu dôstojnosti osoby alebo jej vážnosti v spoločnosti, nastupuje peňažná náhrada nemajetkovej ujmy podľa odseku 2. Táto náhrada má sankčno-satisfakčnú, nie reparačnú povahu, keďže nemajetková ujma sa svojou podstatou nedá presne vyčísliť. Odsek 3 zveruje súdu voľnú úvahu pri určení výšky náhrady, viazanú na zákonné kritériá závažnosti vzniknutej ujmy a okolností porušenia práva, čo v praxi vedie k rozsiahlej judikatúre, ktorá tieto neurčité pojmy konkretizuje pre jednotlivé typové situácie (napríklad neoprávnené zásahy do súkromia médiami, ohováranie, narušenie dôstojnosti v pracovnoprávnych vzťahoch).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/152/2024](https://obcan.justice.sk/content/public/item/bf9c6dbf-c25a-4630-83f0-de7aeae8804e) — 30. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-152-2024.md)
+  > „Zákon neposkytuje ochranu proti akémukoľvek zásahu, ale len proti takému zásahu, ktorý je neoprávnený, a ktorý je spôsobilý privodiť ujmu fyzickej osobe z hľadiska jej postavenia v spoločnosti. K vzniku občianskoprávnych sankcií za nemajetkovú ujmu spôsobenú zásahom do osobnosti fyzickej osoby podľa § 13 Občianskeho zákonníka tak musí byť ako predpoklad zodpovednosti splnená podmienka existencie zásahu objektívne spôsobilého vyvolať nemajetkovú ujmu spočívajúcu buď v porušení alebo len ohrození osobnosti fyzickej osoby v jej fyzickej a morálnej integrite, tento zásah musí byť neoprávnený (protiprávny) a musí tu byť zistená existencia príčinnej súvislosti medzi týmto zásahom a neoprávnenosť (nezákonnosťou) zásahu. Nenaplnenie ktoréhokoľvek z týchto predpokladov vylučuje možnosť nástupu sankcií podľa ustanovenia § 13 Občianskeho zákonníka.“
+- *NS SR* [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VCdo-9-2025.md)
+  > „Pri nárokoch na náhradu nemajetkovej ujmy pozostalých po obetiach dopravných nehôd podľa § 13 ods. 2 Občianskeho zákonníka uplatnených podľa § 15 ods. 1 zákona č. 381/2001 Z. z. o povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla v znení účinnom do 31.07.2024, priamo poškodeným proti poisťovateľovi, začína premlčacia doba plynúť v zmysle § 104 Občianskeho zákonníka rok po poistnej udalosti.“
+  *Poznámka:* Právna veta veľkého senátu k začiatku premlčacej doby (§ 104) pri nároku podľa § 13 ods. 2 uplatnenom priamo proti poisťovateľovi podľa zákona č. 381/2001 Z. z. v znení účinnom do 31. 7. 2024.
 
 ### § 15
 
@@ -320,6 +337,17 @@ ZASTÚPENIE
 
 Ustanovenie otvára všeobecnú úpravu zastúpenia definíciou zástupcu a základným účinkom zastúpenia — priamym pôsobením právneho úkonu zástupcu na osobu zastúpeného. Zástupca teda nekoná vo vlastnom mene, ale v mene zastúpeného, a práva a povinnosti z takéhoto úkonu vznikajú priamo zastúpenému, nie zástupcovi (na rozdiel napríklad od nepriameho zastúpenia, akým je komisionárska zmluva v obchodnom práve, kde komisionár koná vo vlastnom mene na účet komitenta). Odsek 2 stanovuje dve prekážky výkonu zastúpenia — nedostatok vlastnej spôsobilosti zástupcu na daný právny úkon a kolíziu záujmov medzi zástupcom a zastúpeným, ktorá by mohla ohroziť riadny výkon zastúpenia v prospech zastúpeného.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/30/2020](https://www.nsud.sk/data/att/7e4/638627.c4aa25.pdf) — 29. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-30-2020.md)
+  > „V prípadoch zastúpenia konanie v rozpore záujmov upravuje ustanovenie § 22 ods. 2 Občianskeho zákonníka, v zmysle ktorého zastupovať iného nemôže ten, koho záujmy sú v rozpore so záujmami zastúpeného. Cieľom negatívneho vymedzenia osoby zástupcu je ochrana zastúpenej osoby pred neželateľnými následkami kolízie záujmov, ktorá hrozí najmä vtedy, ak sám zástupca je treťou stranou (samovstup zástupcu), zástupca koná aj ako zástupca pre tretiu stranu (sluha dvoch pánov) a zástupca je v značnej miere ovplyvnený záujmami tretej strany.“
+  >
+  > „Ústrednou myšlienkou stretu záujmov je preto ochrana samotného zastúpeného, teda prioritou je sledovanie dobra, práv a záujmov zastúpeného, pričom favorizujú sa záujmy zastúpeného, nie zástupcu.“
+- *NS SR* [2Obdo/24/2024](https://obcan.justice.sk/content/public/item/cf27beda-8c9d-4d88-8a1a-1e630c697d00) — 27. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-24-2024.md)
+  > „Je možné konštatovať, že odvolací súd pri vyslovení právneho záveru, že prípadný konflikt (stret) záujmov pri „Vyhlásení“ a „Transakcii“ jedného z dvoch konateľov spoločnosti a žalobcu (spoločnosti) v súdenej veci je riešiteľný podľa ustanovení Obchodného zákonníka, vec správne právne posúdil, a to v súlade s už vyriešenou a ustálenou rozhodovacou činnosťou dovolacieho súdu, v zmysle ktorého, len ak výsledkom skúmania bude záver, že právna úprava Obchodného zákonníka na kolíziu záujmov obchodnej spoločnosti a jej štatutárneho orgánu na konkrétnu situáciu nedopadá, bude prichádzať do úvahy analogické použitie § 22 ods. 2 Občianskeho zákonníka (uvedeným právnym záverom zodpovedá aj ostatná rozhodovacia činnosť ÚS SR sp. zn. IV. ÚS 461/2024).“
+- *NS SR* [6Cdo/37/2024](https://obcan.justice.sk/content/public/item/31030645-c2f3-44a0-a48f-cae7502d115c) — 26. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-37-2024.md)
+  > „Keďže právny úkon urobený zástupcom v rozpore s ust. § 22 ods. 2 OZ treba považovať za absolútne neplatný v zmysle § 39 OZ, odvolací súd mal povinnosť pristúpiť k skúmaniu platnosti spornej kúpnej zmluvy aj z hľadiska, či tento právny úkon nebol urobený v rozpore s ustanovením § 22 ods. 2 OZ.“
+
 ### § 23
 
 **Doslovné znenie:**
@@ -480,6 +508,11 @@ Ustanovenie podáva legálnu definíciu právneho úkonu, ktorý je ústredným 
 
 Ustanovenie upravuje formy prejavu vôle a základné výkladové pravidlá právnych úkonov. Odsek 1 pripúšťa širokú škálu foriem prejavu — aktívne konanie aj opomenutie (nekonanie, ktorému zákon alebo dohoda priznávajú význam prejavu vôle), výslovný prejav (slovami, písomne) aj konkludentný prejav iným jednoznačným spôsobom (napríklad prevzatím a užívaním veci). Odsek 2 zakotvuje výkladovú metódu pre slovne vyjadrené úkony, ktorá uprednostňuje skutočnú vôľu konajúceho pred čisto jazykovým (doslovným) výkladom, pokiaľ táto vôľa nie je s jazykovým vyjadrením v rozpore — ide o typický prejav voluntaristickej výkladovej koncepcie občianskeho práva, odlišnej od prísnejšie formalistického prístupu, ktorý v niektorých ohľadoch uplatňuje obchodné právo pri výklade prejavov medzi podnikateľmi. Odsek 3 rieši výklad konkludentných úkonov podľa objektívneho, obvyklého významu spôsobu ich vyjadrenia, pričom sa má prihliadať na skutočnú vôľu konajúceho, ale súčasne sa chráni dobromyseľnosť adresáta úkonu — ide teda o vyváženie subjektívnej vôle konajúceho a objektívnej dôvery adresáta.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/5/2022](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-5-2022.md)
+  > „Dovolací súd uvádza, že platnosť právneho úkonu možno posudzovať s ohľadom na okolnosti, existujúce v čase jeho uskutočnenia. A teda, ak právny úkon, ktorý v čase jeho uskutočnenia zodpovedal všetkým zákonným požiadavkám a bol preto platný, sa v dôsledku skutočností, ktoré nastali po jeho vzniku, nemôže stať dodatočne neplatným a naopak (rovnako aj rozhodnutie sp. zn. 1MObdoV/16/2006). Pokiaľ ide o obsah právneho úkonu, ustanovenie § 35 ods. 2 OZ predpokladá, že o obsahu právneho úkonu môže vzniknúť pochybnosť z hľadiska jeho určitosti, alebo zrozumiteľnosti, a pre tento prípad zákon formuluje výkladové pravidlá, ktoré ukladajú súdu povinnosť tieto pochybnosti odstrániť výkladom založeným na tom, že okrem jazykového vyjadrenia právneho úkonu slovne (nie len konkludentne podľa § 35 ods. 3 OZ) podrobiť skúmaniu i vôľu, resp. úmysel konajúcich osôb.“
+
 ### § 36
 
 **Doslovné znenie:**
@@ -528,6 +561,11 @@ Ustanovenie predstavuje generálnu klauzulu absolútnej neplatnosti právnych ú
 
 Úžera
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2024.md)
+  > „Ako už dovolací súd vyššie uviedol, právne úkony dlžníka, ktoré ukracujú uspokojenie vymáhateľnej pohľadávky veriteľa sú podľa okolností konkrétneho prípadu buď absolútne neplatné podľa § 39 Občianskeho zákonníka pre rozpor s účelom zákona alebo pre obchádzanie zákona, alebo síce platné sú, ale ak sú urobené s úmyslom poškodiť veriteľa (in fraudem creditoris) sú odporovateľné. Pre posúdenie toho, o ktorý z uvedených následkov sa v konkrétnom prípade jedná je rozhodujúce, či právny úkon uzatvárali s úmyslom ukrátiť veriteľa obaja účastníci alebo iba dlžník. V prvom prípade možno hovoriť o absolútne neplatnom právnom úkone. Ak ale úmysel ukrátiť veriteľa mal pri právnom úkone len dlžník, jedná sa o úkon odporovateľný. Táto skutočnosť teda nespôsobuje neplatnosť právneho úkonu podľa § 39 Občianskeho zákonníka a jej následkom je len možnosť právnemu úkonu odporovať.“
+
 ### § 39a
 
 **Doslovné znenie:**
@@ -554,6 +592,11 @@ Ustanovenie zavádza samostatný dôvod absolútnej neplatnosti pre úžernícke
 
 Ustanovenie podrobne upravuje formu právnych úkonov a dôsledky jej nedodržania. Odsek 1 zakotvuje všeobecné pravidlo, že nedodržanie formy vyžadovanej zákonom (napríklad písomná forma pri prevode nehnuteľností podľa § 46) alebo dohodnutej samotnými účastníkmi spôsobuje neplatnosť úkonu — ide o prejav zásady, že aj dobrovoľne dohodnutá forma sa stáva pre účastníkov záväznou (tzv. zmluvná forma). Odsek 2 z tejto zásady vyvodzuje dôsledok pre zmenu alebo zrušenie písomne uzavretej dohody — musí sa tak stať rovnako písomne (princíp „rovnakej formy", forma actus contrarius). Odsek 3 upravuje náležitosti podpisu, pripúšťa oddelené podpisy viacerých konajúcich osôb na rôznych vyhotoveniach listiny (ibaže zákon vyžaduje spoločnú listinu, ako pri prevode nehnuteľností podľa § 46 ods. 2) a pripúšťa mechanickú náhradu podpisu tam, kde je to obvyklé. Odseky 4 a 5 reflektujú moderné komunikačné a elektronické prostriedky — písomná forma je zachovaná aj pri diaľkovej komunikácii umožňujúcej zachytenie obsahu a identifikáciu konajúcej osoby, pričom kvalifikovaný elektronický podpis alebo pečať zaručujú písomnú formu bez ďalších podmienok a súčasne bez potreby úradného osvedčenia pravosti podpisu. Odsek 6 chráni osoby, ktoré nemôžu čítať alebo písať, vyžadovaním úradnej zápisnice pri písomných úkonoch, s výnimkou prípadu, keď si takáto osoba dokáže obsah úkonu osvojiť pomocou technických prostriedkov, špeciálnych pomôcok alebo prostredníctvom zvolenej dôveryhodnej osoby a je súčasne schopná listinu vlastnoručne podpísať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/98/2015](https://obcan.justice.sk/content/public/item/4db19903-d7bb-4c19-8041-4c991c029c49) — 22. 3. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-98-2015.md)
+  > „Najvyšší súd v tomto prisvedčil navrhovateľovi, že na splnenie písomnej formy žiadosti o predbežné prerokovanie nároku ako právneho úkonu je potrebné aplikovať ustanovenia § 40 ods. 3 a 4 Občianskeho zákonníka. Krajský súd preto pochybil, keď uviedol, že takúto žiadosť nie je možné podať elektronicky z dôvodu, že zákon o zodpovednosti za škodu takéto podanie nepripúšťa.“
+
 ### § 40a
 
 **Doslovné znenie:**
@@ -561,6 +604,15 @@ Ustanovenie podrobne upravuje formu právnych úkonov a dôsledky jej nedodržan
 > Ak ide o dôvod neplatnosti právneho úkonu podľa ustanovení § 49a, 140, § 145 ods. 1, § 479, § 589 a § 701 ods. 1, považuje sa právny úkon za platný, pokiaľ sa ten, kto je takým úkonom dotknutý, neplatnosti právneho úkonu nedovolá. Neplatnosti sa nemôže dovolávať ten, kto ju sám spôsobil. To isté platí, ak právny úkon nebol urobený vo forme, ktorú vyžaduje dohoda účastníkov (§ 40). Ak je právny úkon v rozpore so všeobecne záväzným právnym predpisom o cenách, je neplatný iba v rozsahu, v ktorom odporuje tomuto predpisu, ak sa ten, kto je takým úkonom dotknutý, neplatnosti dovolá.
 
 Ustanovenie zavádza kategóriu relatívnej neplatnosti ako výnimku zo zásadne absolútnej koncepcie neplatnosti právnych úkonov, ktorú Občiansky zákonník inak preferuje. Pri taxatívne vymenovaných dôvodoch (predovšetkým omyl podľa § 49a, ako aj ďalšie osobitné dôvody z neskorších častí zákona týkajúce sa napríklad darovania, kúpnej zmluvy alebo dedičských vzťahov) a pri nedodržaní zmluvne dohodnutej (nie zákonom priamo vyžadovanej) formy podľa § 40 sa právny úkon považuje za platný dovtedy, kým sa dotknutá osoba neplatnosti výslovne nedovolá. Ide o ochranu, ktorú zákon zveruje do dispozície konkrétnej osoby, ktorej je dôvod neplatnosti určený na ochranu — tá sa môže rozhodnúť, či neplatnosti využije, alebo úkon ponechá v platnosti. Zákon zároveň vylučuje, aby sa neplatnosti dovolávala osoba, ktorá dôvod neplatnosti sama zavinila, čo zabraňuje zneužitiu tohto inštitútu. Posledná veta rieši osobitný prípad rozporu s cenovými predpismi — tam je neplatnosť len čiastočná, obmedzená na rozsah rozporu s cenovým predpisom, a tiež relatívna, závislá od dovolania sa dotknutou osobou.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/84/2023](https://obcan.justice.sk/content/public/item/dc21044b-8eca-4a47-8bf9-73adea2bfdd4) — 26. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-84-2023.md)
+  > „Dôjdením dovolania sa neplatnosti ostatným účastníkom právneho úkonu sa končí relatívna neplatnosť právneho úkonu a nastáva neplatnosť, ktorú svojimi účinkami možno prirovnať k absolútnej neplatnosti. Bez dovolania sa relatívnej neplatnosti je právny úkon platný a súd, či iný orgán právnej ochrany bez tohto jednostranného právneho úkonu nemôže z úradnej povinnosti na relatívnu neplatnosť prihliadnuť.“
+  >
+  > „Dovolací súd zdôrazňuje, že dovolanie sa relatívnej neplatnosti právneho úkonu je inštitútom hmotného práva, vyplývajúce z ustanovenia § 40a Občianskeho zákonníka. Citované ustanovenie nepredpisuje dovolaniu sa relatívnej neplatnosti právneho úkonu žiadnu formu, ustálená judikatúra pripúšťa dovolanie sa relatívnej neplatnosti právneho úkonu aj v rámci obrany v súdnom konaní.“
+- *NS SR* [9Cdo/214/2022](https://obcan.justice.sk/content/public/item/cf08a4da-f0ca-49a3-9558-4ea8e508c172) — 26. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-214-2022.md)
+  > „V rozhodnutí sp. zn. 4Cdo/136/2009 najvyšší súd konštatoval, že právny úkon, ktorý má vadu majúcu za následok jeho tzv. relatívnu neplatnosť v zmysle ustanovenia § 40a Občianskeho zákonníka, sa považuje za platný (so všetkými právnymi dôsledkami z neho vyplývajúcimi), pokiaľ ten, na ochranu ktorého je dôvod neplatnosti právneho úkonu určený (oprávnená osoba), sa neplatnosti nedovolá. Ak sa oprávnená osoba relatívnej neplatnosti právneho úkonu dovolá, je právny úkon neplatný od svojho začiatku (ex tunc). To platí i tam, kde na základe tohto relatívne neplatného právneho úkonu vzniklo vkladom do katastra nehnuteľností vecné právo. Pri dovolaní sa neplatnosti ide o jednostranný právny úkon, ktorý sa musí adresovať druhému účastníkovi právneho úkonu, resp. všetkým účastníkom právneho úkonu, ak ten, kto sa dovoláva relatívnej neplatnosti právneho úkonu, nie je účastníkom tohto právneho úkonu.“
 
 ### § 41
 
@@ -834,6 +886,12 @@ SPOTREBITEĽSKÉ ZMLUVY
 > (4) Spotrebiteľom je fyzická osoba, ktorá v súvislosti so spotrebiteľskou zmluvou, z nej vyplývajúcim záväzkom alebo pri obchodnej praktike nekoná v rámci svojej podnikateľskej činnosti alebo povolania.
 
 Piata hlava zavádza osobitný, ochranársky režim spotrebiteľských zmlúv, ktorý predstavuje jeden z najvýznamnejších prejavov vplyvu práva Európskej únie na slovenské súkromné právo. Odsek 1 vymedzuje spotrebiteľskú zmluvu funkčne (podľa postavenia strán — obchodník a spotrebiteľ), nie podľa právnej formy či zmluvného typu, čo znamená, že ochranný režim sa uplatní na akúkoľvek zmluvu bez ohľadu na to, ako je formálne nazvaná či štruktúrovaná. Odsek 2 obsahuje kľúčové interpretačné a kolízne pravidlo — ustanovenia chrániace spotrebiteľa sa použijú vždy, keď sú preň priaznivejšie, akékoľvek dojednania smerujúce k obchádzaniu tejto ochrany sú neplatné (kogentnosť spotrebiteľskej ochrany), a mimoriadne významné je pravidlo absolútnej prednosti Občianskeho zákonníka pred normami obchodného práva pri vzťahoch so spotrebiteľom — aj keby inak (napríklad pre povahu záväzku alebo postavenie druhej strany ako podnikateľa) mali byť v hre pravidlá Obchodného zákonníka, vo vzťahu k spotrebiteľovi sa vždy prednostne aplikuje občianskoprávna, spotrebiteľsky ochrannejšia úprava. Odseky 3 a 4 definujú subjekty spotrebiteľského vzťahu — obchodníka ako osobu konajúcu v rámci svojej podnikateľskej alebo profesijnej činnosti (aj nepriamo, cez inú osobu konajúcu v jej mene alebo na jej účet) a spotrebiteľa ako fyzickú osobu konajúcu mimo rámca svojej podnikateľskej činnosti alebo povolania. Táto úprava má zásadný praktický dosah aj na vzťah k Obchodnému zákonníku — hoci Obchodný zákonník inak upravuje záväzkové vzťahy medzi podnikateľmi a v obmedzenej miere aj vzťahy podnikateľov s nepodnikateľmi, akonáhle je druhou stranou spotrebiteľ, ustupuje vždy prednostnej aplikácii Občianskeho zákonníka a jeho spotrebiteľských ustanovení.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Ndob/35/2025](https://obcan.justice.sk/content/public/item/1dc0e773-2405-42b3-a258-91b95481c0ee) — 26. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndob-35-2025.md)
+  > „Z uvedeného preto vyplýva, že v zmysle § 52 ods. 1 Občianskeho zákonníka v znení účinnom do 30. júna 2024 ide o spotrebiteľskú zmluvu, pričom vzťah ňou založený je typickým občianskoprávnym vzťahom, čo vyplýva aj z tretej vety § 52 ods. 2 Občianskeho zákonníka v znení neskorších predpisov, ktorá upravuje pravidlo prednostného použitia Občianskeho zákonníka na právne vzťahy, ktorých účastníkom je spotrebiteľ. To znamená, že ustanoveniami Občianskeho zákonníka sa spravujú aj právne vzťahy založené spotrebiteľskou zmluvou uzatvorenou podľa Obchodného zákonníka, ako aj nároky z nich vzniknuté.“
+  *Poznámka:* Rozhodnutie vychádza z § 52 ods. 1 v znení účinnom do 30. júna 2024; záver o prednostnom použití Občianskeho zákonníka podľa tretej vety § 52 ods. 2 zostáva aktuálny.
 
 ### § 52a
 

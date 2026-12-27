@@ -562,6 +562,11 @@ Ustanovenie otvára tretí oddiel o zmenách v obsahu záväzkov konkretizáciou
 
 Toto zásadné ustanovenie upravuje omeškanie dlžníka (mora debitoris) a jeho právne dôsledky. Odsek 1 definuje omeškanie ako nesplnenie dlhu riadne a včas a priznáva veriteľovi po márnom uplynutí dodatočnej primeranej lehoty poskytnutej dlžníkovi právo od zmluvy odstúpiť; pri deliteľnom plnení môže veriteľ obmedziť odstúpenie len na jednotlivé, dosiaľ nesplnené plnenia, čím sa zachová platnosť už riadne splnených častí záväzku (tzv. čiastočné odstúpenie). Odsek 2 rieši osobitne dôležitý prípad omeškania s peňažným dlhom, kde veriteľovi vzniká popri práve na samotné plnenie aj nárok na úroky z omeškania (alternatívne poplatok z omeškania, ak to zákon pre daný typ vzťahu ustanovuje), pričom ich konkrétnu výšku určuje vykonávací predpis – ide o paušalizovanú, zákonom určenú sankciu za omeškanie s peňažným plnením, ktorá sa uplatní bez ohľadu na to, či veriteľovi omeškaním vznikla skutočná škoda. Odsek 3 upravuje osobitný dôsledok omeškania pri plnení spočívajúcom v odovzdaní veci – dlžník v omeškaní zodpovedá za stratu, poškodenie alebo zničenie veci prísnejšie, teda aj za náhodnú škodu, ibaže by preukázal, že by k tejto škode došlo aj bez jeho omeškania (napríklad pri všeobecnej pohrome, ktorá by vec zničila aj v držbe veriteľa) – ide o presun nebezpečenstva škody na veci na dlžníka ako sankciu za jeho omeškanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/29/2024](https://obcan.justice.sk/content/public/item/339ff408-fdc5-4045-bcc3-d63bca461769) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-29-2024.md)
+  > „Právo veriteľa odstúpiť od zmluvy, zakotvené v § 517 ods. 1 Občianskeho zákonníka je právom majetkovým, ktoré sa premlčuje v trojročnej premlčacej dobe podľa § 101 Občianskeho zákonníka. Tento záver je v rozhodovacej praxi súdov prijímaný jednoznačne. Ak dlžník dôvodne namietne premlčanie tohto práva veriteľa, účinky odstúpenia od zmluvy voči nemu nenastanú.“
+
 ### § 518
 
 **Doslovné znenie:**

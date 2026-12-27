@@ -56,6 +56,11 @@
 
 Ustanovenie § 53 je jadrom slovenskej civilnoprávnej ochrany spotrebiteľa pred neprijateľnými zmluvnými podmienkami a transponuje smernicu Rady 93/13/EHS o nekalých podmienkach v spotrebiteľských zmluvách. Generálna klauzula v odseku 1 zakazuje také ustanovenia, ktoré v neprospech spotrebiteľa spôsobujú značnú nerovnováhu práv a povinností zmluvných strán, pričom z tejto ochrany vyníma len tie podmienky, ktoré sa týkajú hlavného predmetu plnenia alebo primeranosti ceny, ak sú formulované jasne a zrozumiteľne. Odseky 2 a 3 riešia kľúčovú dôkaznú otázku: bremeno preukázať, že podmienka bola individuálne dojednaná, leží na obchodníkovi, čo v praxi znamená, že štandardné formulárové zmluvy a všeobecné obchodné podmienky sa spravidla za individuálne dojednané nepovažujú. Demonštratívny výpočet v odseku 4 (písmená a) až w) obsahuje typické nekalé klauzuly známe z bankovej, spotrebiteľskoúverovej a telekomunikačnej praxe, napríklad jednostranné právo obchodníka meniť podmienky, neprimerané zmluvné pokuty, obmedzenie zodpovednosti za škodu na zdraví, rozhodcovské doložky obchádzajúce zákonné garancie alebo presun dôkazného bremena na spotrebiteľa. Sankciou je absolútna neplatnosť takýchto podmienok (odsek 5), pričom zvyšok zmluvy spravidla zostáva platný, ak je oddeliteľný. Odseky 6 až 8 osobitne regulujú spotrebiteľské úvery a pôžičky: limitujú výšku odplaty vykonávacím predpisom, zakazujú zabezpečenie záväzku zabezpečovacím prevodom práva, zmenkou alebo šekom a zakazujú uznanie dlhu vopred. Odseky 9 a 10 upravujú tzv. akceleračnú doložku – právo obchodníka žiadať vrátenie celého úveru pri omeškaní so splátkami – ale len za prísnych kvantitatívnych podmienok (podiel dlžnej sumy na celkovom úvere odstupňovaný podľa dĺžky trvania zmluvy) a len po poskytnutí dodatočnej pätnásťdňovej lehoty s poučením. Táto úprava chráni spotrebiteľa pred drakonickým dôsledkom jedného zmeškaného poplatku. Odsek 11 obmedzuje uspokojenie záložného veriteľa zo spotrebiteľského záložného práva len na predaj v dražbe, čím vylučuje svojpomocné prisvojenie si zálohu. Odsek 12 zakazuje tzv. viazané doplnkové zmluvy, ktorými by obchodník spoplatňoval plnenie, ktoré je aj tak povinný poskytnúť zo zákona alebo z odbornej starostlivosti. Odseky 13 až 17 obsahujú výkladové pravidlá (kontextuálne posudzovanie neprijateľnosti) a niekoľko úzko vymedzených výnimiek pre finančné a devízové produkty, kde je jednostranná zmena ceny alebo výpoveď odôvodnená objektívnymi trhovými faktormi mimo kontroly obchodníka. Odsek 18 napokon bráni obchodníkovi, aby si sám vybral zástupcu spotrebiteľa (napríklad pri dojednávaní záložného práva alebo hypotéky), čím rieši typický konflikt záujmov pri tzv. spriaznených sprostredkovateľoch. Vzťah k Obchodnému zákonníku je významný najmä v tom, že spotrebiteľské zmluvy sú v judikatúre pravidelne posudzované aj pri zmluvách uzatváraných podľa obchodnoprávnych typových ustanovení (napríklad úverová zmluva podľa Obchodného zákonníka), keď je dlžníkom fyzická osoba – nepodnikateľ; v takom prípade sa ochranné ustanovenia § 53 uplatnia prednostne pred dispozitívnymi ustanoveniami obchodného práva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/153/2024](https://obcan.justice.sk/content/public/item/f8ea5d97-4a57-49a0-8c79-0f051357eadf) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-153-2024.md)
+  > „Zákon prísne stanovuje kritéria, za akých podmienok môže dôjsť k vyhláseniu predčasnej splatnosti úveru, pričom tieto podmienky musia byť splnené kumulatívne; aj keď vymedzenie konkrétnej splátky pre omeškanie dlžníka, s ktorou veriteľ zvažuje uplatnenie práva zosplatniť úver v upozornení (výzve) na zosplatnenie dlhu neukladá zákonné ustanovenie § 53 ods. 9 a § 565 OZ expressis verbis, ide o bezpodmienečnú náležitosť takejto výzvy. Požiadavka na také vymedzenie vyplýva z účelu predmetného upozornenia (výzvy), ktorým je informovať spotrebiteľa o tom, s ktorou splátkou je v omeškaní a zároveň pre omeškanie, s ktorou splátkou veriteľ zvažuje uplatnenie práva predčasne zosplatniť úver/dlh.“
+
 ### § 53a
 
 **Doslovné znenie:**
@@ -102,6 +107,13 @@ Toto ustanovenie predstavuje osobitné pravidlo plynutia premlčacej doby, ktor�
 
 Ustanovenie zakotvuje dve zásadné interpretačné a kogentné pravidlá spotrebiteľského práva. Odsek 1 vyjadruje jednostrannú kogentnosť ustanovení na ochranu spotrebiteľa: od zákonnej úpravy sa možno odchýliť len v prospech spotrebiteľa, nikdy nie v jeho neprospech, a akékoľvek vopred dohodnuté vzdanie sa práv spotrebiteľom je bez právnych účinkov. Táto konštrukcia zabraňuje obchodníkom obchádzať ochranné ustanovenia formálnym súhlasom spotrebiteľa v momente uzavretia zmluvy, keď je vyjednávacia pozícia spotrebiteľa spravidla najslabšia. Odsek 2 zavádza výkladové pravidlo contra proferentem v prospech spotrebiteľa: ak je obsah spotrebiteľskej zmluvy nejednoznačný, uplatní sa výklad, ktorý je pre spotrebiteľa priaznivejší, čo motivuje obchodníkov k jasnej a jednoznačnej formulácii zmluvných podmienok. Odsek 3 obsahuje výnimku procesnej povahy: v konaniach, ktoré vo verejnom záujme vedie právnická osoba založená na ochranu spotrebiteľov (napríklad združenie na ochranu spotrebiteľa uplatňujúce abstraktnú kontrolu podmienok), sa priaznivejší výklad neuplatní, keďže v takom konaní nejde o ochranu konkrétneho spotrebiteľa, ale o objektívne posúdenie zákonnosti podmienky, kde by jednostranne priaznivý výklad skresľoval výsledok generálneho posúdenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Asan/18/2018](https://obcan.justice.sk/content/public/item/2694fec3-ad6a-4c8c-a88c-3f3ce23a3050) — 4. 6. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-18-2018.md)
+  > „Nemožno súhlasiť so sťažovateľom, že táto zákonná výpovedná lehota platí iba v prípade, ak zo zmluvy či zo zákona nevyplýva iná lehota. Na daný prípad je tiež potrebné aplikovať § 54 ods. 1 Občianskeho zákonníka, v zmysle ktorého sa zmluvné podmienky upravené spotrebiteľskou zmluvou nemôžu odchýliť od tohto zákona v neprospech spotrebiteľa.“
+  >
+  > „Pokiaľ ide o výpoveď zmluvy či odstúpenie od nej, kasačný súd uvádza, že aj tieto podmienky stanovené sťažovateľom vo Všeobecných zmluvných podmienkach sú neprijateľné, nakoľko sa odchyľujú od všeobecnej právnej úpravy ustanovenej v § 582 ods. 1 v spojení s § 54 ods. 1 Občianskeho zákonníka.“
+
 ### § 54a
 
 **Doslovné znenie:**
@@ -120,12 +132,24 @@ Toto ustanovenie predstavuje výnimku zo všeobecnej koncepcie premlčania podľ
 
 Ustanovenie definuje samotnú podstatu premlčania v slovenskom občianskom práve. Kľúčovou charakteristikou je, že premlčanie nepôsobí ipso iure, teda automaticky: právo síce uplynutím premlčacej doby stráca svoju vynútiteľnosť, ale len vtedy, ak sa dlžník premlčania výslovne dovolá námietkou v súdnom (alebo inom) konaní. Súd teda na premlčanie neprihliada z úradnej povinnosti. Ak dlžník námietku vznesie, súd nemôže premlčané právo veriteľovi priznať, aj keby bolo inak dôvodné. Odsek 2 vymedzuje vecný rozsah pôsobnosti premlčania: premlčujú sa v zásade všetky majetkové práva okrem vlastníckeho práva, ktoré je z premlčania koncepčne vyňaté (vlastník nestráca svoje právo len tým, že ho dlhodobo nevykonáva, hoci sa môže o vec pripraviť vydržaním v prospech iného podľa § 134). Osobitne sa rieši vzťah záložného práva a zabezpečenej pohľadávky – akcesorickosť záložného práva sa prejavuje aj v tom, že sa nemôže premlčať skôr než samotná zabezpečená pohľadávka. Odsek 3 vyníma z premlčania práva z vkladov na vkladných knižkách a iných formách vkladov a bežných účtov po dobu trvania vkladového vzťahu, čo chráni sporiteľov pred stratou nárokov na dlhodobo uložené finančné prostriedky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/75/2025](https://obcan.justice.sk/content/public/item/6c05df39-fb62-4b0b-8c38-cf3757f39185) — 29. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2025.md)
+  > „Právo záložného veriteľa na výkon záložného práva sa môže premlčať, a to vo všeobecnej trojročnej dobe, ktorá plynie odo dňa, keď sa mohlo vykonať prvý raz (§ 101 OZ), teda po márnom uplynutí lehoty splatnosti zabezpečenej pohľadávky. Toto pravidlo je však modifikované druhou vetou ustanovenia § 100 ods. 2 OZ, podľa ktorej záložné práva sa nepremlčujú skôr než zabezpečená pohľadávka.“
+
 ### § 101
 
 **Doslovné znenie:**
 > Pokiaľ nie je v ďalších ustanoveniach uvedené inak, premlčacia doba je trojročná a plynie odo dňa, keď sa právo mohlo vykonať po prvý raz.
 
 Toto ustanovenie zakotvuje všeobecnú (subsidiárnu) premlčaciu dobu v dĺžke troch rokov, ktorá sa uplatní vždy, keď osobitné ustanovenie neurčuje inú dĺžku alebo iný začiatok jej plynutia. Rozhodujúcim okamihom pre začiatok plynutia je objektívny moment, keď sa právo mohlo vykonať po prvý raz (tzv. actio nata), teda kedy bolo právo prvýkrát vynútiteľné, bez ohľadu na to, či o ňom veriteľ vedel. Táto trojročná všeobecná lehota sa v praxi uplatňuje na veľkú väčšinu záväzkových nárokov z občianskoprávnych zmlúv, ktoré nemajú osobitnú úpravu premlčania, a je referenčným bodom aj pri výklade obchodnoprávnych záväzkov v tých prípadoch, keď Obchodný zákonník neupravuje otázku odlišne (kde platí štvorročná premlčacia doba podľa Obchodného zákonníka).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/159/2023](https://obcan.justice.sk/content/public/item/f75c8857-9f61-4a7a-82d7-5e8dd62208e8) — 16. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-159-2023.md)
+  > „Prípadné zvyšovanie intenzity alebo rozsahu zásahu v priebehu času môže ovplyvniť len rozsah uplatňovaného nároku, nie samotný vznik práva na ochranu osobnosti.“
+  >
+  > „Nie je možné automaticky predlžovať alebo skracovať túto lehotu z dôvodu opakovaného sprístupňovania dokumentov, pokiaľ právny poriadok výslovne neustanovuje osobitnú úpravu pre pokračujúci zásah. Výklad žalobcu, podľa ktorého by premlčacia doba plynula podľa jeho subjektívneho vnímania trvania zásahu, nemá oporu v § 101 OZ a viedol by k neprípustnému stavu, v ktorom by právo na ochranu osobnosti bolo fakticky nepremlčateľné, čím by sa narušila samotná idea právnej istoty a predvídateľnosti práva.“
 
 ### § 102
 
@@ -362,6 +386,17 @@ Ustanovenie otvára oddiel zákona upravujúci inštitút držby, ktorý je fakt
 
 Ustanovenie rozlišuje kľúčovú kvalifikáciu držby na oprávnenú a neoprávnenú, od ktorej sa odvíja rozsah práv a povinností držiteľa. Oprávneným je držiteľ, ktorý je so zreteľom na všetky okolnosti dobromyseľný, teda subjektívne aj objektívne odôvodnene presvedčený, že mu vec alebo právo patrí; zákon pritom v odseku 1 stanovuje vyvrátiteľnú domnienku oprávnenosti držby, takže dôkazné bremeno o neoprávnenosti držby nesie ten, kto ju spochybňuje. Odsek 2 priznáva oprávnenému držiteľovi (pokiaľ zákon neustanovuje inak) v zásade rovnaké práva ako vlastníkovi, vrátane práva na plody a úžitky z veci počas trvania oprávnenej držby – táto úprava má priamu súvislosť s vydržaním podľa § 134, keďže len oprávnená držba môže viesť k nadobudnutiu vlastníctva. Odsek 3 priznáva oprávnenému držiteľovi voči vlastníkovi (pri vrátení veci) nárok na náhradu účelne vynaložených nákladov v rozsahu zhodnotenia veci ku dňu vrátenia, avšak vylučuje z tejto náhrady bežné, obvyklé náklady na údržbu a prevádzku, ktoré sa považujú za kompenzované práve právom na plody a úžitky z veci.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/114/2023](https://obcan.justice.sk/content/public/item/afda8d2b-e0bb-44b8-af98-1a895b5d9275) — 26. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-114-2023.md)
+  > „Oprávnená držba vyžaduje súčasné spojenie dvoch podmienok, a to dobromyseľnosti držiteľa o tom, že mu vec patrí a danosť tejto dobromyseľnosti so zreteľom na všetky okolnosti. Dobromyseľnosť, spočívajúca v presvedčení držiteľa, že je vlastníkom veci, musí byť posudzovaná objektívne, nielen z jeho subjektívneho náhľadu. Do úvahy je preto potrebné vziať, či držiteľ pri bežnej (normálnej) opatrnosti, ktorú s ohľadom na konkrétne okolnosti možno spravodlivo požadovať, mal alebo mohol mať pochybnosti, či mu vec patrí, predovšetkým pri vstupe do držby a následne počas celej vydržacej doby.“
+- *NS SR* [4Cdo/43/2024](https://obcan.justice.sk/content/public/item/c089c4ed-bb4e-4a40-a702-0b94684fc03e) — 21. 8. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-43-2024.md)
+  > „Vzhľadom na to sa veľký senát priklonil k ostatným súdnym rozhodnutiam, ktoré fundamentálne reflektujú staršiu judikatúru, vychádzajúc pritom z interpretácie ustanovenia § 134 ods. 1 v spojení s § 130 ods. 1 Občianskeho zákonníka, z ktorých ustanovení platný právny titul ako predpoklad pre dobromyseľnosť držiteľa, resp. oprávnenosť držby nevyplýva. Zároveň pritom rešpektoval účel vydržania, ktorým je uvedenie do súladu dlhodobého faktického stavu nepretržitej držby oprávneným držiteľom (ktorý je po stanovenú dobu objektívne presvedčený o svojom domnelom vlastníckom práve) so stavom vlastníckym.“
+  >
+  > „Vychádzajúc z vyššie uvedeného dovolací súd môže len konštatovať, že touto vyššie popísanou ustálenou praxou dovolacieho súdu bol zároveň prekonaný právny názor uvedený v rozhodnutiach najvyššieho súdu sp. zn. 4Cdo/283/2009 (R 73/2015), 4Cdo/361/2012 (R 74/2015), 5Cdo/49/2010, 3Cdo/97/2009, 3MCdo/7/2010, 3MCdo/8/2010 a sp. zn. 6MCdo/5/2010.“
+- *NS SR* [8Cdo/75/2024](https://obcan.justice.sk/content/public/item/73f6af2f-4dba-484c-aa47-5704593d68b4) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2024.md)
+  > „Nadväzujúc na uvedené právne závery k posúdeniu nastolenej otázky písomnej dohody ako okolnosti svedčiacej o dobromyseľnosti držiteľa pri vstupe do držby (i), dovolací súd však akcentuje, že pri posudzovaní oprávnenosti držby treba vychádzať zo zásady, že jej predpokladom je presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Vo všeobecnosti platí, že dobromyseľnosť zaniká v okamihu, kedy sa držiteľ zoznámil so skutočnosťami, ktoré objektívne museli vyvolať pochybnosti o tom, že mu vec právom patrí alebo že je subjektom práva, ktorého obsah vykonáva.“
+
 ### § 131
 
 **Doslovné znenie:**
@@ -377,6 +412,13 @@ Ustanovenie upravuje protipól oprávnenej držby – postavenie neoprávneného
 > (2) Ak sa vlastníctvo nadobúda rozhodnutím štátneho orgánu, nadobúda sa vlastníctvo dňom v ňom určeným, a ak určený nie je, dňom právoplatnosti rozhodnutia.
 
 Toto ustanovenie otvára oddiel zákona o spôsoboch nadobúdania vlastníctva a podáva ich demonštratívny prehľad: zmluvné nadobudnutie (kúpna, darovacia alebo iná zmluva), dedenie a rozhodnutie štátneho orgánu, s otvorenou možnosťou aj iných skutočností ustanovených zákonom (napríklad vydržanie podľa § 134, spracovanie cudzej veci podľa § 135b, alebo nález podľa § 135). Odsek 2 rieši okamih nadobudnutia vlastníctva pri úradnom (nie zmluvnom) spôsobe nadobudnutia – rozhodnutím štátneho orgánu: rozhodujúci je deň určený v samotnom rozhodnutí, a ak taký deň chýba, subsidiárne deň právoplatnosti rozhodnutia. Toto pravidlo má význam napríklad pri niektorých rozhodnutiach súdu o vlastníctve (napríklad pri vyporiadaní spoluvlastníctva podľa § 142) alebo pri správnych rozhodnutiach s konštitutívnym účinkom na vlastníctvo.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžfk/41/2019](https://obcan.justice.sk/content/public/item/b604b02c-c3de-4c4f-b754-614a3ee2b3a2) — 2. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžfk-41-2019.md)
+  > „Vzhľadom na absenciu vymedzenia času a spôsobu nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu v súdom schválenom zmieri, ako rozhodujúce v danej veci možno označiť znenie ustanovenia § 132 ods. 2 Občianskeho zákonníka v zmysle ktorého, ak sa vlastníctvo nadobúda rozhodnutím štátneho orgánu, nadobúda sa vlastníctvo dňom v ňom určeným, a ak určený nie je, dňom právoplatnosti rozhodnutia.“
+  >
+  > „S prihliadnutím na obsah schváleného zmieru, v ktorom absentuje údaj o určení momentu nadobudnutia vlastníckeho práva žalobcom, v kontexte ustanovenia § 132 ods. 2 Občianskeho zákonníka, Najvyšší súd Slovenskej republiky dospel k záveru, že v danom prípade je potrebné za dátum nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu považovať nateraz deň právoplatnosti rozhodnutia o schválení zmieru“
 
 ### § 133
 
@@ -395,6 +437,11 @@ Ustanovenie upravuje kľúčový moment nadobudnutia vlastníctva pri zmluvných
 > (4) Pre začiatok a trvanie doby podľa odseku 1 sa použijú primerane ustanovenia o plynutí premlčacej doby.
 
 Ustanovenie upravuje inštitút vydržania (usucapio) ako originárny spôsob nadobudnutia vlastníctva na základe dlhodobej, nepretržitej a kvalifikovanej (oprávnenej, teda dobromyseľnej – pozri § 130 ods. 1) držby. Vydržacia doba je diferencovaná podľa druhu veci: tri roky pri hnuteľných veciach, desať rokov pri nehnuteľnostiach, čo odráža vyššiu hodnotu a väčšiu potrebu právnej istoty pri nehnuteľnostiach. Odsek 2 vylučuje vydržanie vecí, ktoré nemôžu byť vôbec predmetom vlastníctva, a vecí vyhradených do výlučného vlastníctva štátu alebo určených právnických osôb podľa § 125 – tieto veci teda nemožno nadobudnúť ani dlhoročnou dobromyseľnou držbou. Odsek 3 umožňuje tzv. accessio possessionis, teda započítanie doby oprávnenej držby právneho predchodcu (napríklad poručiteľa, alebo predchádzajúceho nadobúdateľa v reťazci prevodov) do vydržacej doby súčasného držiteľa, čo umožňuje dokončiť vydržanie aj po zmene v osobe držiteľa, pokiaľ oprávnenosť držby trvala nepretržite. Odsek 4 odkazuje na primerané použitie ustanovení o plynutí premlčacej doby (najmä § 111 až 114) na začiatok a trvanie vydržacej doby, čím zjednocuje výpočtové pravidlá pre oba časovo podmienené inštitúty.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/116/2024](https://obcan.justice.sk/content/public/item/8f75bd4e-0745-4d86-8f34-30d62ba8e287) — 27. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-116-2024.md)
+  > „Právne posúdenie veci odvolacím súdom vychádzalo z ustálenej rozhodovacej praxe dovolacieho súdu, podľa ktorej tvrdenie držiteľa o tom, že mu vec patrí, a že s ňou nakladal ako s vlastnou, musí byť podložené konkrétnymi okolnosťami, z ktorých sa dá usúdiť, že toto presvedčenie držiteľa bolo po celú vydržaciu dobu dôvodné (R 8/91). Posúdenie toho, či držiteľ je so zreteľom na všetky okolnosti v dobrej viere, že mu vec patrí, je nutné hodnotiť nielen podľa subjektívnych predstáv držiteľa, ale i podľa objektívnych hľadísk viažucich sa k právnemu dôvodu (právnemu titulu), z ktorého sa odvodzuje vznik práva. Dobrá viera znamená presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Pri skúmaní existencie dobrej viery treba preto zohľadniť konkrétne právne, ale aj skutkové okolnosti prípadu spojené s prevodom nehnuteľnosti - viažuce sa k nadobúdaciemu titulu (uznesenie najvyššieho súdu z 23. februára 2022 sp. zn. 4Cdo/183/2020).“
 
 ### § 135
 
