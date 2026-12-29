@@ -40,6 +40,11 @@ Ide o jedno z najčastejšie aplikovaných ustanovení o bezdôvodnom obohatení
 
 Ustanovenie konkretizuje spôsob a rozsah vydania bezdôvodného obohatenia. Základným pravidlom odseku 1 je naturálna reštitúcia – vydanie toho istého predmetu, ktorý bol nadobudnutý – pričom peňažná náhrada nastupuje subsidiárne, ak naturálne vydanie nie je dobre možné, typicky vtedy, keď obohatenie spočívalo vo výkone (napríklad v poskytnutej práci, službe alebo v užívaní cudzej veci), ktorý nemožno vecne vrátiť. Odsek 2 rozširuje reštitučnú povinnosť aj na úžitky (plody a úžitky z predmetu obohatenia, napríklad nájomné vybraté z neoprávnene drženej nehnuteľnosti), avšak len voči tomu, kto nekonal dobromyseľne – dobromyseľný nadobúdateľ tak môže úžitky nadobudnuté do okamihu, keď sa dozvedel o vade svojho titulu, ponechať, čo je vyjadrenie zásady ochrany dobrej viery. Odsek 3 napokon priznáva vydávajúcemu právo na náhradu potrebných nákladov, ktoré na vec vynaložil, čím sa zabraňuje tomu, aby reštitúcia viedla k ďalšiemu bezdôvodnému obohateniu na strane pôvodne ochudobneného, ak vydávajúci medzičasom investoval do zachovania alebo zveľadenia predmetu vydania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/80/2019](https://www.nsud.sk/data/att/91e/638957.763c27.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-80-2019.md)
+  > „Pokiaľ ide o samotný spôsob vyporiadania podľa § 351 ods. 2 Obchodného zákonníka, tento Obchodný zákonník výslovne neupravuje, preto prichádza do úvahy analogické použitie ustanovenia § 458 ods. 1 Občianskeho zákonníka, keďže sa jedná o ustanovenie, ktoré je svojou povahou, obsahom a účelom najbližšie (viď ustanovenie § 853 ods. 1 Občianskeho zákonníka), keďže upravuje vzájomné vyporiadanie zmluvných strán po odstúpení od zmluvy uzatvorenej podľa Občianskeho zákonníka … znamená, že ak neexistuje osobitná dohoda zmluvných strán, sú si zmluvné strany povinné vrátiť poskytnuté plnenie. Ak pri vzájomnom vyporiadaní nie je možná naturálna reštitúcia, musí sa poskytnúť peňažná náhrada (rovnako aj 1Obdo/5/2012).“
+
 ### § 458a
 
 **Doslovné znenie:**
@@ -358,6 +363,12 @@ Toto ustanovenie otvára ôsmu časť Občianskeho zákonníka upravujúcu záv�
 
 Ustanovenie vymedzuje taxatívne (respektíve exemplifikatívne, s otvorením kategórie "iných skutočností uvedených v zákone") pramene vzniku záväzkov, teda právne skutočnosti, z ktorých môže vzniknúť záväzkový vzťah v zmysle § 488. Prvým a najvýznamnejším prameňom sú právne úkony, medzi ktorými zákon osobitne zdôrazňuje zmluvy ako najčastejší a hospodársky najvýznamnejší titul vzniku záväzkov (dvoj- alebo viacstranné právne úkony založené na zhodnej vôli strán). Ďalšími výslovne uvedenými prameňmi sú spôsobená škoda (zakladajúca záväzok na jej náhradu podľa ustanovení o zodpovednosti za škodu) a bezdôvodné obohatenie (zakladajúce reštitučný záväzok podľa § 451 a nasl. a § 456 a nasl.). Zvyšná kategória "iných skutočností uvedených v zákone" ponecháva priestor pre ďalšie osobitné pramene záväzkov roztrúsené v zákone (napríklad jednostranné právne úkony ako verejný prísľub, alebo záväzky vznikajúce priamo zo zákona bez potreby právneho úkonu), čo zabezpečuje flexibilitu systému bez potreby vyčerpávajúceho výpočtu všetkých myslliteľných titulov vzniku obligácie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/57/2019](https://www.nsud.sk/data/att/2a8/643262.26125c.pdf) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-57-2019.md)
+  > „Bezdôvodné obohatenie predstavuje jeden z dôvodov vzniku záväzkového právneho vzťahu (porovnaj ustanovenie § 489 Občianskeho zákonníka). Na jeho vznik zákon vyžaduje kumulatívne splnenie viacerých predpokladov. Ak niektorý z týchto predpokladov nie je naplnený, nie je možné hovoriť o bezdôvodnom obohatení.“
+  *Poznámka:* Dovolací súd tu preberá východiská svojho skoršieho uznesenia sp. zn. 3Obdo/39/2018.
+
 ### § 490
 
 **Doslovné znenie:**
@@ -650,6 +661,19 @@ Ustanovenie otvára úpravu štvrtého oddielu o zmene v osobe veriteľa alebo d
 
 Toto ustanovenie vymedzuje limity postupiteľnosti pohľadávok, teda okruh pohľadávok, ktoré napriek všeobecnej voľnej prevoditeľnosti podľa § 524 postúpiť nemožno. Odsek 1 vylučuje z postúpenia pohľadávky viazané na osobu veriteľa natoľko úzko, že zanikajú najneskôr jeho smrťou (typicky niektoré nároky osobnej povahy, napríklad na výživné, ktoré sú viazané na konkrétnu potrebu určitej osoby) alebo tie, ktorých obsah by sa zmenou osoby veriteľa zmenil (napríklad právo na určité osobné plnenie prispôsobené individuálnym potrebám pôvodného veriteľa) – v oboch prípadoch by postúpenie odporovalo samotnej podstate takejto pohľadávky. Druhá veta vylučuje aj pohľadávky, ktoré nemôžu byť postihnuté výkonom rozhodnutia (exekúciou), keďže zákonodarca logicky nechce pripustiť, aby sa prostredníctvom dobrovoľného postúpenia obchádzala ochrana, ktorú tieto pohľadávky požívajú pred nedobrovoľným vymáhaním. Odsek 2 dopĺňa ďalšie dva dôvody vylúčenia postupiteľnosti – rozpor so zákonom (napríklad osobitný zákonný zákaz postúpenia určitého typu pohľadávky) a rozpor s dohodou medzi veriteľom a dlžníkom (tzv. pactum de non cedendo), ktorá môže vopred vylúčiť alebo obmedziť postupiteľnosť konkrétnej pohľadávky, pričom takáto dohoda je voči tretím osobám (vrátane prípadného postupníka) účinná a bráni platnému postúpeniu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/147/2017](https://www.nsud.sk/data/att/996/645271.7044c7.pdf) — 24. 4. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-147-2017.md)
+  > „Dovolací súd preto konštatuje, že v prípade, ak by neboli splnené podmienky podľa § 92 ods. 8 prvá veta ZoB pri postúpení bankovej pohľadávky na nebankový subjekt, jednalo by sa o postúpenie v rozpore so zákonom (v tomto prípade so zákonom o bankách), kedy je postúpenie pohľadávky v zmysle § 525 ods. 2 OZ vylúčené/zakázané.“
+  >
+  > „Dovolací súd preto uzatvára, že následkom postupu pohľadávky, ohľadom ktorej nie je cesia podľa § 525 OZ alebo podľa osobitných predpisov dovolená, je absolútna neplatnosť postupnej zmluvy pre jej rozpor so zákonom (§ 39 OZ), pričom na absolútnu neplatnosť postúpenia, musí prihliadnuť súd aj bez námietky, z úradnej povinnosti. Ak teda dôjde k postúpeniu pohľadávky, ohľadom ktorej to zákon vylučuje, ide o cesiu neplatnú ex tunc a jej neplatnosť nie je možné zhojiť.“
+- *NS SR* [2Obdo/29/2021](https://obcan.justice.sk/content/public/item/4efa1241-76ea-4266-9702-0428f28bd451) — 28. 2. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-29-2021.md)
+  > „Ustálená súdna prax sa týmto zameriava na skúmanie platnosti postúpenia pohľadávky na základe námietky dlžníka, ktorý je ustanovením § 525 ods. 2 Občianskeho zákonníka chránený.“
+  >
+  > „Zároveň dovolací súd považuje za nevyhnutné uviesť, že zákon umožňuje, aby sa dlžník s veriteľom vopred dohodli na tom, že pohľadávku nebude možné postúpiť. Takáto dohoda sa môže týkať akejkoľvek pohľadávky (pri pohľadávkach ex lege nepostupiteľných je nadbytočná), avšak musí predchádzať samotnej cesii. Spravidla je súčasťou zmluvy, na základe ktorej vzniká dlžníkov záväzok voči veriteľovi. Môže však byť uzavretá aj osobitne, prípadne ako súčasť iného právneho úkonu.“
+- *NS SR* [4Obdo/78/2021](https://obcan.justice.sk/content/public/item/568c6652-fa03-49d2-9581-f50d8b5ac978) — 22. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obdo-78-2021.md)
+  > „Vzhľadom na vyššie uvedené dovolací súd konštatuje, že pohľadávku advokáta, nezbaveného povinnosti mlčanlivosti, na zaplatenie paušálnej odmeny za poskytovanie právnych služieb podľa zákona o advokácii nie je možné postúpiť na základe zmluvy o postúpení pohľadávok na tretiu osobu, ktorá nepodlieha povinnosti mlčanlivosti, nakoľko postúpenie takejto pohľadávky je v zmysle § 525 ods. 2 Občianskeho zákonníka v spojení s § 23 ods. 1 zákona o advokácii v rozpore so zákonom o advokácii s právnym následkom absolútnej neplatnosti právneho úkonu podľa § 39 Občianskeho zákonníka.“
+
 ### § 526
 
 **Doslovné znenie:**
@@ -657,6 +681,12 @@ Toto ustanovenie vymedzuje limity postupiteľnosti pohľadávok, teda okruh poh�
 > (2) Ak postúpenie pohľadávky oznámi dlžníkovi postupca, nie je dlžník oprávnený sa dožadovať preukázania zmluvy o postúpení.
 
 Ustanovenie chráni dlžníka pred negatívnymi dôsledkami toho, že postúpenie pohľadávky sa uskutočňuje bez jeho súhlasu a on sa o ňom nemusí automaticky dozvedieť. Odsek 1 ukladá postupcovi povinnosť oznámiť postúpenie dlžníkovi bez zbytočného odkladu, pričom kľúčový ochranný mechanizmus spočíva v pravidle, že pokiaľ dlžníkovi nie je postúpenie oznámené (postupcom) alebo preukázané (postupníkom), zbaví sa dlžník svojho záväzku riadnym plnením pôvodnému veriteľovi – postupcovi. Táto úprava chráni dobromyseľného dlžníka, ktorý nemá dôvod pochybovať o tom, komu má plniť, pred rizikom duplicitného plnenia, ak by sa neskôr ukázalo, že pohľadávka bola medzičasom postúpená. Odsek 2 rieši otázku dôkaznej záťaže pri oznámení postúpenia – ak postúpenie oznámi priamo postupca (pôvodný veriteľ), dlžník sa nemôže dožadovať ďalšieho preukázania samotnej zmluvy o postúpení, keďže oznámenie od postupcu (ktorý má logicky záujem oznámiť postúpenie len vtedy, keď je pravdivé, pretože inak by riskoval, že bude musieť dlžníkovi vrátiť to, čo od neho prijal namiesto postupníka) požíva vyššiu mieru dôveryhodnosti než oznámenie od postupníka samotného.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/22/2019](https://obcan.justice.sk/content/public/item/aa562e3d-4bf0-44da-8703-a00c22f6fea1) — 15. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-22-2019.md)
+  > „Tu dovolací súd ešte poukazuje aj na nález Ústavného súdu Slovenskej republiky sp. zn. II.ÚS/409/2013 zo dňa 11.09.2014, ktorý odmietol názor okresného súdu a krajského súdu, že bolo nevyhnutnosťou a ich zákonnou povinnosťou z vlastnej iniciatívy skúmať platnosť zmlúv o postúpení pohľadávok, ktorými mal postupník uplatňované pohľadávky nadobudnúť, aj keď to dlžník nenamietal, pretože podľa ústavného súdu to nezodpovedá zákonnej úprave ani ustálenej súdnej praxi, keď podľa ustanovenia § 526 ods. 2 Občianskeho zákonníka platí, že oznámenie postúpenia doterajším veriteľom zbavuje dlžníka práva požadovať predloženie zmluvy o postúpení; dlžník tak nemá právo ani zisťovať, či vôbec nejaká zmluva bola uzatvorená a nemôže namietať ani nedostatky jej platnosti, ibaže by k postúpeniu pohľadávky došlo v rozpore so zákonom; inak je vo vzťahu k dlžníkovi postúpenie založené len na oznámení veriteľa o tom, že došlo k postúpeniu, t. j. zmene veriteľa podľa § 526 ods. 1 Občianskeho zákonníka“
+  *Poznámka:* Pasáž je súčasťou citácie skoršieho rozhodnutia najvyššieho súdu a reprodukuje závery nálezu ÚS SR sp. zn. II. ÚS 409/2013.
 
 ### § 527
 
@@ -799,6 +829,13 @@ Toto ustanovenie uzatvára úpravu poukážky na cenné papiere odkazom na subsi
 > (3) Ustanovenia o zmluvnej pokute sa použijú aj na pokutu určenú pre porušenie zmluvnej povinnosti právnym predpisom (penále).
 
 Ustanovenie otvára piaty oddiel o zabezpečení záväzkov úpravou zmluvnej pokuty, jedného z najpraktickejšie využívaných zabezpečovacích inštitútov v civilnom aj obchodnom styku. Odsek 1 vyjadruje kľúčovú vlastnosť zmluvnej pokuty – jej nezávislosť od vzniku a preukázania skutočnej škody; povinný zaplatiť pokutu vzniká už samotným porušením zabezpečenej zmluvnej povinnosti bez ohľadu na to, či oprávnenému účastníkovi vôbec vznikla akákoľvek škoda, čo výrazne uľahčuje vymáhanie tohto nároku v porovnaní s náhradou škody, ktorá si vyžaduje preukázanie výšky skutočnej ujmy. Odsek 2 stanovuje formálne náležitosti platného dojednania zmluvnej pokuty – písomnú formu a určenie výšky pokuty alebo aspoň spôsobu jej výpočtu, čo zabezpečuje predvídateľnosť sankcie pre obe strany a zabraňuje neurčitým alebo dodatočne jednostranne stanovovaným pokutám. Odsek 3 rozširuje pôsobnosť ustanovení o zmluvnej pokute aj na tzv. penále, teda na sankciu za porušenie zmluvnej povinnosti stanovenú priamo právnym predpisom (nie zmluvou strán) – táto extenzia zabezpečuje jednotný právny režim bez ohľadu na to, či sankčná povinnosť vzniká zo zmluvného dojednania alebo priamo zo zákona.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/174/2020](https://obcan.justice.sk/content/public/item/b5708fc2-f417-4dde-b039-671b2a43f199) — 14. 10. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-174-2020.md)
+  > „Zmluvná pokuta teda predovšetkým predstavuje hrozbu dlžníkovi, že pokiaľ nesplní svoju (najmä) zmluvnú povinnosť, vznikne mu povinnosť poskytnúť pre tento prípad dojednané plnenie t. j. pokutu. Dojednaná zmluvná pokuta má teda v prvom rade čeliť porušeniu povinnosti (funkcia prevenčná) lebo ak bude zabezpečená povinnosť plnená, bola hlavná funkcia zmluvnej pokuty vyčerpaná. Vedľa toho má zmluvná pokuta i funkciu reparačnú (uhradzovaciu), lebo jej zmyslom je tiež reparovať na strane veriteľa ujmu, ktorá mu vznikla v dôsledku porušenia povinnosti zo strany dlžníka. Zároveň však v sebe zmluvná pokuta môže zahrňovať i ďalšie čiastky, ktoré predstavujú trest (sankciu) pre toho, kto povinnosť porušil, čo vyplýva z výslovného znenia ustanovenia § 544 Občianskeho zákonníka, ktoré povinnosť hradiť zmluvnú pokutu činí nezávislou na vzniku škody. Inými slovami povedané, zmluvná pokuta je peňažitá čiastka, ktorú je dlžník povinný zaplatiť veriteľovi v prípade, že nesplní svoju zmluvnú povinnosť, na ktorú je pokuta viazaná a to bez ohľadu na to, či porušením povinností vzniká veriteľovi škoda.“
+- *NS SR* [5Cdo/216/2022](https://obcan.justice.sk/content/public/item/a58726c6-5888-44eb-92f2-f86da29d22b4) — 27. 9. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-216-2022.md)
+  > „Rovnako dáva do pozornosti, že primeranosť dojednanej zmluvnej pokuty v občianskoprávnom spore dvoch fyzických osôb nemožno odvíjať od jej porovnania s hodnotením primeranosti zmluvnej pokuty v obchodnoprávnom spore tak, ako to urobil súd prvej inštancie.“
 
 ### § 545
 
@@ -961,6 +998,15 @@ Ustanovenie zakotvuje výnimku z pravidla obmedzenej hodnoty zábezpeky podľa �
 
 Ustanovenie upravuje inštitút uznania dlhu, ktorý má predovšetkým dôkazný (nie zabezpečovací v úzkom zmysle) význam, hoci je systematicky zaradený medzi ustanovenia o zabezpečení záväzkov pre svoju funkciu posilnenia postavenia veriteľa. Písomné uznanie dlhu, ktorý je určený čo do dôvodu aj výšky, zakladá vyvrátiteľnú právnu domnienku, že dlh v čase uznania skutočne trval – táto domnienka výrazne uľahčuje procesné postavenie veriteľa v prípadnom spore, keďže presúva dôkazné bremeno o neexistencii dlhu na dlžníka. Druhá veta rieši osobitne dôležitú otázku uznania premlčaného dlhu – takéto uznanie má vyššie uvedený právny následok (teda zakladá domnienku trvania dlhu, prípadne aj obnovenie premlčacej doby podľa všeobecných ustanovení o premlčaní) len vtedy, ak dlžník v čase uznania vedel o tom, že jeho dlh je už premlčaný; ak by o premlčaní nevedel, jeho uznanie by nemalo tento kvalifikovaný účinok, čím sa chráni dlžník pred nevedomým vzdaním sa výhody premlčania, ktoré predstavuje jeho zákonom chránenú obranu proti oneskorenému vymáhaniu nároku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/239/2022](https://obcan.justice.sk/content/public/item/13888b9b-fc81-4515-9b9b-237920b469e1) — 28. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-239-2022.md)
+  > „Uznanie premlčaného práva zakladá právne dôsledky uvedené v ustanovení § 110 ods. 1 druhá veta OZ len vtedy, ak dlžník o premlčaní vedel (§ 558 posledná veta OZ); ak dlžník o premlčaní nevedel, či už pre omyl skutkový alebo pre omyl právny (napr. že nepoznal ustanovenia o premlčaní), nemá jeho uznanie akékoľvek právne účinky“
+  >
+  > „Tvrdenie odvolacieho súdu, podľa ktorého nevedomosť o premlčaní dlhu nemá vplyv na účinky uznania práva podľa § 110 ods. 1 OZ nie je správne, pretože vychádza z výkladu práva, ktorý ignoruje vnútornú prepojenosť uvedených ustanovení … a historické súvislosti ich zavedenia do právneho poriadku.“
+- *NS SR* [4Cdo/21/2022](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-21-2022.md)
+  > „Dovolací súd zhodne so závermi odvolacieho súdu uvádza, že predmetná listina musí spĺňať základné atribúty tak, aby bolo možné z jej obsahu vyvodiť, kto právny úkon uskutočnil, voči komu tento úkon smeruje a čo je obsahom právneho úkonu. Dovolací súd zdôrazňuje, že v listine absentuje konkrétny dôvod a výška dlhu. Podľa rozhodnutia Najvyššieho súdu SR sp. zn. 4Obdo/92/2019 z 29. októbra 2020 vyplýva, že „uznanie dlhu je samostatným zabezpečovacím inštitútom, túto funkciu plní tým, že zakladá právnu domnienku existencie dlhu v čase uznania. Uznanie dlhu je však možné urobiť až po tom, čo dlh vznikol, spravidla, keď sa stal splatným.“
+
 ### § 559
 
 **Doslovné znenie:**
@@ -1024,6 +1070,12 @@ Ustanovenie rieši osobitnú situáciu, keď si strany výslovne dohodli, že ur
 > Ak ide o plnenie v splátkach, môže veriteľ žiadať o zaplatenie celej pohľadávky pre nesplnenie niektorej splátky, len ak to bolo dohodnuté alebo v rozhodnutí určené. Toto právo však môže veriteľ použiť najneskôr do splatnosti najbližšie nasledujúcej splátky.
 
 Toto ustanovenie upravuje tzv. akceleračnú (zosplatňovaciu) doložku pri splátkovom plnení, teda oprávnenie veriteľa žiadať okamžité zaplatenie celej zostávajúcej pohľadávky pri nesplnení jednotlivej splátky namiesto čakania na postupné splácanie podľa pôvodného splátkového kalendára. Toto právo veriteľovi nevzniká automaticky zo samotnej skutočnosti nezaplatenia splátky, ale len vtedy, ak si ho strany výslovne dohodli (respektíve ak bolo takto určené v súdnom alebo inom rozhodnutí, ktorým bol splátkový kalendár stanovený) – ide teda o dispozitívne právo podmienené osobitným dojednaním, nie o zákonný automatizmus. Druhá veta zavádza dôležité časové obmedzenie výkonu tohto práva – veriteľ ho musí uplatniť najneskôr do splatnosti najbližšie nasledujúcej splátky, čo znamená, že ak veriteľ toto právo neuplatní včas, stráca možnosť žiadať okamžité zosplatnenie celého dlhu pre konkrétne zmeškanú splátku a musí sa vrátiť k pôvodnému splátkovému režimu (hoci pri nesplnení ďalšej splátky môže právo znovu uplatniť podľa rovnakých podmienok). Toto pravidlo bráni veriteľovi v tom, aby si ponechal akceleračné právo ako latentnú, kedykoľvek použiteľnú hrozbu voči dlžníkovi bez časového obmedzenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/153/2024](https://obcan.justice.sk/content/public/item/f8ea5d97-4a57-49a0-8c79-0f051357eadf) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-153-2024.md)
+  > „Zákon prísne stanovuje kritéria, za akých podmienok môže dôjsť k vyhláseniu predčasnej splatnosti úveru, pričom tieto podmienky musia byť splnené kumulatívne; aj keď vymedzenie konkrétnej splátky pre omeškanie dlžníka, s ktorou veriteľ zvažuje uplatnenie práva zosplatniť úver v upozornení (výzve) na zosplatnenie dlhu neukladá zákonné ustanovenie § 53 ods. 9 a § 565 OZ expressis verbis, ide o bezpodmienečnú náležitosť takejto výzvy. Požiadavka na také vymedzenie vyplýva z účelu predmetného upozornenia (výzvy), ktorým je informovať spotrebiteľa o tom, s ktorou splátkou je v omeškaní a zároveň pre omeškanie, s ktorou splátkou veriteľ zvažuje uplatnenie práva predčasne zosplatniť úver/dlh.“
+  *Poznámka:* Záver sa týka spotrebiteľských úverov, pri ktorých sa § 565 OZ uplatňuje v spojení s § 53 ods. 9 OZ.
 
 ### § 566
 

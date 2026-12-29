@@ -31,6 +31,13 @@ Ustanovenie rieši dôsledky privatívnej dohody o zrušení záväzku pri synal
 
 Ustanovenie upravuje odpustenie dlhu (remisiu) ako dvojstranný právny úkon – na rozdiel od niektorých zahraničných úprav slovenské právo nechápe odpustenie dlhu ako jednostranné vzdanie sa práva veriteľom, ale vyžaduje dohodu medzi veriteľom a dlžníkom, čo zodpovedá koncepcii, že aj zánik práva bez plnenia je zásahom do právnej sféry dlžníka (ktorý napríklad môže mať záujem na splnení záväzku z dôvodov dobrej povesti alebo iných vzťahov), a preto je potrebný jeho súhlas. Zákon vyžaduje písomnú formu tejto dohody bez ohľadu na formu, v akej bol dojednaný pôvodný záväzok, čo je prísnejšia požiadavka než pri dohode o zrušení podľa § 572 ods. 3, a odráža závažnosť odpustenia dlhu ako úplného vzdania sa majetkovej hodnoty veriteľom. Odsek 2 zavádza všeobecný zákaz vzdania sa budúcich, ešte nevzniknutých práv, čo je prejav ochrany právnej istoty a autonómie vôle – nikto sa vopred nemôže platne vzdať práva, ktoré ešte nemá a ktorého obsah či rozsah v čase vzdania sa nemôže objektívne posúdiť, čo chráni najmä slabšiu stranu pred nevýhodnými dojednaniami uzavretými v predstihu, keď ešte nie je zrejmý skutočný dosah vzdania sa práva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/13/2018](https://obcan.justice.sk/content/public/item/2ecaa6d5-3942-448c-a26a-7a46351aeb27) — 29. 11. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-13-2018.md)
+  > „Hoci vzdanie sa práva by nasvedčovalo jednostrannému právnemu úkonu, vychádzajúc však zo zmluvnej voľnosti pre právne dôsledky majúce za následok zánik záväzku, sa vyžaduje zhodný prejav. V záujme právnej istoty však zákon pod sankciou neplatnosti vyžaduje pre uzavretie dohody písomnú formu; a to bez zreteľa na to, že samotný záväzkový vzťah nebol založený v písomnej forme.“
+  >
+  > „Dovolací súd na základe vyššie uvedeného konštatuje, že za účinné a platné vzdanie sa predkupného práva nemožno považovať prehlásenie dovolateľky v inom súdnom konaní, o zrušenie a vyporiadanie podielového spoluvlastníctva, že podiely ostatných (niekoľkých) spoluvlastníkov nechce.“
+
 ### § 575
 
 **Doslovné znenie:**
@@ -76,6 +83,12 @@ Ustanovenie upravuje vplyv smrti dlžníka alebo veriteľa na trvanie záväzku,
 > Ak veriteľ a dlžník majú vzájomné pohľadávky, ktorých plnenie je rovnakého druhu, zaniknú započítaním, pokiaľ sa vzájomne kryjú, ak niektorý z účastníkov urobí voči druhému prejav smerujúci k započítaniu. Zánik nastane okamihom, keď sa stretli pohľadávky spôsobilé na započítanie.
 
 Ustanovením § 580 sa otvára oddiel upravujúci započítanie (kompenzáciu) ako samostatný spôsob zániku záväzkov, ktorý má v obchodnom styku mimoriadny praktický význam, keďže umožňuje efektívne vysporiadanie vzájomných pohľadávok bez potreby ich skutočného peňažného alebo vecného plnenia. Podmienkami započítania sú vzájomnosť pohľadávok (veriteľ jednej pohľadávky je dlžníkom druhej a naopak), rovnorodosť plnenia (typicky peňažné pohľadávky, prípadne iné zastupiteľné veci rovnakého druhu) a existencia jednostranného prejavu vôle smerujúceho k započítaniu – slovenské právo tak na rozdiel od niektorých zahraničných úprav nekoncipuje započítanie ako automaticky nastupujúci účinok, ale vyžaduje aktívny právny úkon (kompenzačnú námietku alebo vyhlásenie) jednej zo strán. Napriek tomu má tento úkon retroaktívny účinok – zánik pohľadávok totiž nenastáva až okamihom vyhlásenia o započítaní, ale spätne k okamihu, keď sa pohľadávky spôsobilé na započítanie po prvý raz stretli, teda keď boli súčasne splatné a inak spôsobilé na kompenzáciu, čo má význam napríklad pre výpočet úrokov z omeškania, ktoré od tohto okamihu prestávajú plynúť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4MCdo/14/2011](https://obcan.justice.sk/content/public/item/e051b5b5-8085-4a19-9358-5b8b2ecca01c) — 28. 5. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4MCdo-14-2011.md)
+  > „K zániku záväzku započítaním nedochádza automaticky, keď sa pohľadávky stretli, ale na základe jednostranného právneho úkonu (compensatio necessaria) alebo dvojstranného právneho úkonu dohody (compensatio voluntaria). Ku kompenzácii podľa § 580 Občianskeho zákonníka je potrebné, aby jeden z účastníkov urobil prejav k započítaniu adresovaný druhému účastníkovi. Forma pre tento právny úkon nie je predpísaná, stačí ústny prejav. Ide o jednostranný právny úkon, pre platnosť ktorého sa vyžadujú náležitosti v zmysle § 34 a nasl. Občianskeho zákonníka. Z jeho obsahu musí byť zrejmé najmä to, ktorá pohľadávka sa uplatňuje na započítanie, v akej výške, proti ktorej pohľadávke veriteľa, prípadne proti ktorým z viacerých pohľadávok. Započítací prejav je možné urobiť po tom, čo sa pohľadávky stretli, teda od okamihu splatnosti tej pohľadávky, ktorá sa stala splatnou neskôr. Započítací prejav, aj keď bol urobený až po splatnosti oboch pohľadávok, má účinky spätne k okamihu stretu pohľadávok (ex tunc).“
+  *Poznámka:* Vec sa týkala záväzkového vzťahu medzi podnikateľmi, v ktorom sa § 580 a 581 OZ uplatnili spolu s § 358 až 364 Obchodného zákonníka.
 
 ### § 581
 
@@ -148,6 +161,15 @@ Ustanovenie rozvíja a spresňuje interpretačné pravidlo z § 585 ods. 1 druhe
 > Z kúpnej zmluvy vznikne predávajúcemu povinnosť predmet kúpy kupujúcemu odovzdať a kupujúcemu povinnosť predmet kúpy prevziať a zaplatiť zaň predávajúcemu dohodnutú cenu.
 
 Ustanovením § 588 sa otvára Druhá hlava Ôsmej časti Občianskeho zákonníka venovaná kúpnej a zámennej zmluve, konkrétne jej Prvý oddiel obsahujúci všeobecné ustanovenia o kúpnej zmluve. Toto úvodné ustanovenie podáva legálnu definíciu kúpnej zmluvy prostredníctvom vymedzenia hlavných vzájomných povinností strán – predávajúci je povinný odovzdať kupujúcemu predmet kúpy, zatiaľ čo kupujúci je povinný predmet kúpy prevziať a zaplatiť zaň dohodnutú cenu. Ide o klasickú synallagmatickú (vzájomnú) zmluvu, pri ktorej sú plnenia oboch strán navzájom podmienené a ekvivalentné, pričom podstatnými náležitosťami sú určenie predmetu kúpy a ceny (bez ohľadu na to, či je cena vyjadrená konkrétnou sumou alebo spôsobom jej určenia). Kúpna zmluva podľa Občianskeho zákonníka sa uplatní predovšetkým vo vzťahoch, kde aspoň jednou stranou nie je podnikateľ konajúci v rámci svojej podnikateľskej činnosti pri predaji tovaru (na také vzťahy sa vzťahuje osobitná úprava Obchodného zákonníka), pričom osobitný a v praxi mimoriadne významný podtyp predstavuje spotrebiteľská kúpna zmluva upravená v § 612 a nasledujúcich, ktorá transponuje požiadavky práva Európskej únie na ochranu spotrebiteľa pri kúpe tovaru.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/112/2021](https://obcan.justice.sk/content/public/item/5480b74e-4aee-42b8-8f66-639fe0097216) — 27. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-112-2021.md)
+  > „Dojednania o podmienkach odovzdania predmetu kúpy netvoria podstatné zákonné náležitosti kúpnej zmluvy, mohli byť zmluvnými stranami dohodnuté ako vedľajšie dojednania, túto možnosť však zmluvné strany nevyužili. Ak si teda zmluvné strany nedohodli žiadne bližšie podmienky odovzdania predmetu kúpy, ktorých prípadné porušenie by znamenalo porušenie zmluvnej povinnosti, nemožno považovať za porušenie zákonnej povinnosti vyplývajúcej z ust. § 588 OZ skutočnosť, že nedošlo k faktickému odovzdaniu prevedených nehnuteľností žalobcovi.“
+- *NS SR* [1Cdo/73/2024](https://obcan.justice.sk/content/public/item/b5eb2d2c-888e-4178-b8e1-8646d5dc29e8) — 18. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-73-2024.md)
+  > „Kúpna zmluva je v zmysle § 588 Občianskeho zákonníka dvojstranným, konsenzuálnym právnym úkonom, ktorým sa predávajúci zaväzuje odovzdať kupujúcemu predmet kúpy a kupujúci sa zaväzuje predmet kúpy prevziať a zaplatiť zaň predávajúcemu kúpnu cenu. Ide o tzv. scudzovaciu zmluvu, na základe ktorej dochádza k prevodu vlastníckeho práva k veci.“
+  >
+  > „Peňažný záväzok kupujúceho zaplatiť za predmet kúpy dohodnutú cenu možno splniť zaplatením kúpnej ceny v hotovosti alebo aj bezhotovostne. … Pokiaľ má byť kúpna cena zaplatená prevodom na účet, kupujúci poukáže peňažné prostriedky peňažnému ústavu a k splneniu peňažného dlhu dôjde ich pripísaním peňažným ústavom na dohodnutý účet (§ 567 ods. 2 Občianskeho zákonníka).“
 
 ### § 589
 
@@ -245,6 +267,14 @@ Ustanovením § 602 sa otvára oddiel upravujúci predkupné právo ako ďalší
 > (3) Ak sa predkupné právo porušilo, môže sa oprávnený buď od nadobúdateľa domáhať, aby mu vec ponúkol na predaj, alebo mu zostane predkupné právo zachované.
 
 Ustanovenie rozlišuje dve kvalitatívne odlišné formy predkupného práva. Odsek 1 zakotvuje základné pravidlo pre obligačné (záväzkové) predkupné právo – povinnosť z neho zaväzuje iba osobu, ktorá sa k ponuke výslovne zaviazala, teda pôsobí len medzi pôvodnými zmluvnými stranami a neprechádza automaticky na právnych nástupcov zaviazanej osoby. Odsek 2 pripúšťa alternatívnu, silnejšiu konštrukciu predkupného práva ako vecného práva k nehnuteľnosti, ktoré na rozdiel od obligačného predkupného práva pôsobí aj voči ďalším nadobúdateľom (nástupcom) pôvodne zaviazaného kupujúceho – táto konštrukcia vyžaduje písomnú zmluvu a nadobúda sa až vkladom do katastra nehnuteľností, čím sa zabezpečuje jej publicita a záväznosť voči tretím osobám; zákon zároveň výslovne rieši situáciu, keď predávajúci ponúknutú vec nekúpil (napríklad z dôvodu nedostatku financií) – v takom prípade mu predkupné právo ako vecné právo zostáva zachované aj voči ďalšiemu právnemu nástupcovi pôvodného kupujúceho, ktorý vec nadobudol, čím sa predkupné právo stáva trvalým zaťažením viaznucim na veci samotnej. Odsek 3 upravuje dôsledky porušenia predkupného práva (teda scudzenia veci tretej osobe bez toho, aby bola najprv ponúknutá oprávnenému) – oprávnený má na výber medzi dvoma nárokmi: požadovať od nadobúdateľa, aby mu vec dodatočne ponúkol na predaj (relevantné najmä pri vecnom predkupnom práve pôsobiacom voči nadobúdateľovi), alebo ponechať si predkupné právo zachované pre budúce prípadné ďalšie scudzenie veci.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/48/2024](https://obcan.justice.sk/content/public/item/9728b5c1-e422-4355-97ef-8e4eeae33a4b) — 29. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-48-2024.md)
+  > „Výber právneho prostriedku oprávneného vlastníka smerujúceho k náprave dôsledkov porušenia jeho predkupného práva je plne v jeho autonómii. Aj napriek tomu, že oprávnený spoluvlastník má možnosť výberu z uvedených právnych možností, ich kumulácia je vylúčená (rozhodnutie najvyššieho súdu sp. zn. 2Cdo/91/2008). V prípade rôznych súdnych žalôb musí súd vždy uprednostniť riešenie neplatnosti právneho úkonu, s ktorým expressis verbis počíta aj samotný zákonodarca v § 40a Občianskeho zákonníka.“
+  *Poznámka:* Pasáž sa týka porušenia zákonného predkupného práva podielových spoluvlastníkov (§ 140 OZ).
+- *NS SR* [7Cdo/178/2023](https://obcan.justice.sk/content/public/item/8ada0393-965f-4a7c-8428-d7bdd883a1d8) — 28. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-178-2023.md)
+  > „Opomenutý spoluvlastník sa nemôže domáhať nahradenia prejavu vôle na uzavretie darovacej zmluvy, pretože darovanie je osobitný právny úkon založený na dobrovoľnosti a bezodplatnosti, ktorý nemožno v takomto prípade súdnou cestou nahradiť. Podstatou predkupného práva je právo na kúpu veci.“
 
 ### § 604
 

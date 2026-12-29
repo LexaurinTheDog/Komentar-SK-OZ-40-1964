@@ -24,6 +24,15 @@
 
 Toto ustanovenie zakotvuje tri základné charakteristiky súkromnoprávnych vzťahov. Odsek 1 určuje pramene vzniku občianskoprávnych vzťahov — právne úkony (dnes v terminológii Občianskeho zákonníka stále „právne úkony", hoci moderná doktrína a nadväzujúce predpisy už hovoria o „právnych konaniach") a iné právne skutočnosti, ktorými môžu byť napríklad plynutie času, škodová udalosť, narodenie či smrť. Odsek 2 vyjadruje princíp rovnosti účastníkov, ktorý je definičným znakom súkromného práva a odlišuje občianskoprávne vzťahy od vzťahov verejnoprávnych, v ktorých vystupuje nadriadenosť a podriadenosť. Odsek 3 formuluje zásadu zmluvnej autonómie (dispozitívnosti právnej úpravy) — účastníci sa môžu od zákonnej úpravy odchýliť dohodou, pokiaľ to zákon výslovne nezakazuje alebo pokiaľ z povahy ustanovenia nevyplýva jeho kogentnosť. Táto formulácia je základom rozlišovania medzi kogentnými (donucovacími) a dispozitívnymi normami v celom súkromnom práve vrátane obchodných záväzkových vzťahov, kde Obchodný zákonník obdobnú zásadu zmluvnej voľnosti rozvíja ešte ďalej.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/56/2024](https://obcan.justice.sk/content/public/item/48106892-3b6f-4c69-a0bf-ef63f814f614) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-56-2024.md)
+  > „Kogentné (kategorické) právne normy sú také, ktoré vylučujú, aby sa subjekty právneho vzťahu odchýlili od pravidla v nich uvedeného, a to ani v prípade dohody všetkých účastníkov právneho vzťahu. Kogentnú normu nemôžu účastníci právneho vzťahu ani vylúčiť, či obmedziť.“
+  *Poznámka:* Pasáž sa týka kogentnej povahy § 53 ods. 10 OZ (výkon záložného práva zabezpečujúceho záväzok zo spotrebiteľskej zmluvy) vo vzťahu k zmluvnej voľnosti podľa § 2 ods. 3 OZ.
+- *NS SR* [5Cdo/175/2019](https://obcan.justice.sk/content/public/item/e5f223a0-0468-4740-9a5d-6e55f9efaba1) — 27. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-175-2019.md)
+  > „Preto, ak nie je v občianskoprávnej rovine (napr. zmluvou) upravené všeobecné užívanie verejného priestranstva, zahrňujúce aj len sčasti pozemky vlastnícky patriace tretej osobe, má to za následok vznik bezdôvodného obohatenia na strane obce plnením bez právneho dôvodu (§ 451 ods. 2 Občianskeho zákonníka), pretože aj keď existuje právny dôvod užívania verejného priestranstva, nejde o titul, podľa ktorého by obci vzniklo oprávnenie, aby také plnenie zo strany tretej osoby (strpenie užívania jej majetku) bolo poskytované bezplatne. Pripustením opačnej možnosti by došlo k porušeniu základného princípu občianskoprávnych vzťahov, spočívajúceho v rovnosti ich účastníkov (§ 2 ods. 2 Občianskeho zákonníka).“
+  *Poznámka:* Dovolací súd tu reprodukuje závery rozhodnutia NS SR sp. zn. 4Cdo/52/2009.
+
 ### § 3
 
 **Doslovné znenie:**
@@ -596,6 +605,11 @@ Ustanovenie zakotvuje štyri základné obsahové a vôľové predpoklady platno
 
 Ustanovenie viaže neplatnosť právneho úkonu na nedostatok spôsobilosti konajúcej osoby. Odsek 1 sa vzťahuje na formálny, zákonom alebo súdnym rozhodnutím konštatovaný nedostatok spôsobilosti na právne úkony (u maloletých v rozsahu prevyšujúcom § 9, u osôb pozbavených alebo obmedzených v spôsobilosti podľa § 10). Odsek 2 rieši odlišnú, faktickú situáciu — osobu, ktorá má formálne plnú spôsobilosť na právne úkony, ale v okamihu konkrétneho právneho úkonu koná v prechodnej duševnej poruche, ktorá ju robí neschopnou daný konkrétny úkon urobiť (napríklad prechodná strata rozpoznávacích alebo ovládacích schopností). Zatiaľ čo nedostatok podľa odseku 1 má trvalejší, formálny charakter, nedostatok podľa odseku 2 sa posudzuje individuálne vo vzťahu ku konkrétnemu úkonu a v konkrétnom čase jeho urobenia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/92/2024](https://obcan.justice.sk/content/public/item/3bf42a87-5986-4ed9-a761-7c071f37ddb5) — 19. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-92-2024.md)
+  > „Rozhodnutie odvolacieho súdu vychádzalo z právneho názoru, podľa ktorého neplatnosť právneho úkonu podľa § 38 ods. 2 OZ vyžaduje bezpečné zistenie, že účastník právneho úkonu nedokáže posúdiť následky svojho konania alebo svoje konanie ovládnuť, je vylúčené robiť záver o konaní v duševnej poruche na základe pravdepodobnosti, či za skutkových okolností, ktoré i napriek dôkaznej verifikácii súdu v zmysle § 191 CSP neumožňujú urobiť v uvedenom smere celkom jednoznačný skutkový záver, na ktorý by bolo možné aplikovať ustanovenie § 38 ods. 2 OZ. Z tohto hľadiska preto nemožno zo strany odvolacieho súdu konštatovať odklon od ustálenej rozhodovacej praxe dovolacieho súdu“
+
 ### § 39
 
 **Doslovné znenie:**
@@ -666,6 +680,13 @@ Ustanovenie zavádza kategóriu relatívnej neplatnosti ako výnimku zo zásadne
 > Ak sa dôvod neplatnosti vzťahuje len na časť právneho úkonu, je neplatnou len táto časť, pokiaľ z povahy právneho úkonu alebo z jeho obsahu alebo z okolností, za ktorých k nemu došlo, nevyplýva, že túto časť nemožno oddeliť od ostatného obsahu.
 
 Ustanovenie upravuje inštitút čiastočnej (parciálnej) neplatnosti právneho úkonu, ktorý vychádza zo zásady salvatórneho zachovania platnosti právneho úkonu v čo najväčšom možnom rozsahu (favor negotii). Ak sa dôvod neplatnosti týka len časti úkonu (napríklad jednej neprípustnej zmluvnej klauzuly), zvyšok úkonu zostáva platný, pokiaľ je táto časť oddeliteľná od ostatného obsahu. Oddeliteľnosť sa posudzuje podľa povahy úkonu, jeho obsahu a okolností jeho vzniku — ak by neplatná časť tvorila neoddeliteľnú súčasť celkového zámeru účastníkov (napríklad podstatnú podmienku, bez ktorej by úkon nebol vôbec urobený), postihuje neplatnosť celý právny úkon. Tento princíp má osobitný praktický význam pri zmluvách s viacerými ustanoveniami, vrátane obchodných zmlúv, kde sa štandardne rieši otázka, či neplatnosť jednej zmluvnej doložky (napríklad neprijateľnej podmienky) automaticky neruší platnosť celej zmluvy.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/19/2024](https://obcan.justice.sk/content/public/item/a13c83cc-0097-4dfd-8fe7-8f6635fa576f) — 29. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-19-2024.md)
+  > „Pokiaľ ide o argument znením § 41 Občianskeho zákonníka, kasačný súd uvádza, že uvedené ustanovenie reguluje proporcionalitu v súkromnoprávnych vzťahoch v tom smere, že zachováva platnosť tých častí právneho úkonu, ktoré sú oddeliteľné.“
+  >
+  > „Zámerom zákonodarcu bolo podrobiť vkladu do katastra nehnuteľností všetky vkladu podliehajúce právne úkony z predloženej zmluvy bez ich oddeľovania, s ohľadom na jednak interpretačné problémy spojené s dovtedajšou praxou, no i s ohľadom na rešpekt k prejavenej vôli zmluvných strán v jej celku.“
 
 ### § 41a
 
@@ -897,6 +918,12 @@ Ustanovenie priznáva samostatné odstupné právo účastníkovi, ktorý uzavre
 > Právny úkon je neplatný, ak ho konajúca osoba urobila v omyle vychádzajúcom zo skutočnosti, ktorá je pre jeho uskutočnenie rozhodujúca, a osoba, ktorej bol právny úkon určený, tento omyl vyvolala alebo o ňom musela vedieť. Právny úkon je takisto neplatný, ak omyl táto osoba vyvolala úmyselne. Omyl v pohnútke nerobí právny úkon neplatným.
 
 Ustanovenie upravuje omyl ako dôvod neplatnosti právneho úkonu, ktorý patrí medzi dôvody relatívnej neplatnosti podľa § 40a. Podmienkou neplatnosti je, že omyl sa musí týkať skutočnosti, ktorá bola pre uskutočnenie úkonu rozhodujúca (podstatný, nie bezvýznamný omyl), a súčasne musí byť omyl buď vyvolaný adresátom úkonu, alebo mu musel byť aspoň známy (relevantný omyl vyvolaný alebo poznateľný druhou stranou). Druhá veta zdôrazňuje osobitnú závažnosť úmyselne vyvolaného omylu (podvodu), pri ktorom vždy nastupuje neplatnosť. Tretia veta naopak vylučuje z pôsobnosti ustanovenia tzv. omyl v pohnútke (motíve) — ak sa osoba zmýlila len v dôvode, prečo úkon urobila (napríklad v očakávaní budúceho zisku, ktoré sa nenaplnilo), a nie v samotnej rozhodujúcej skutkovej okolnosti úkonu, platnosť úkonu tým nie je dotknutá, keďže pohnútka spravidla nie je súčasťou obsahu právneho úkonu poznateľnou pre druhú stranu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/75/2023](https://obcan.justice.sk/content/public/item/4ca8f362-f68a-4a85-898b-ca859a8be034) — 29. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-75-2023.md)
+  > „Dovolací súd uviedol, že omyl je pri právnom úkone rozhodujúci, resp. podstatný, ak sa týka právneho dôvodu alebo inej skutočnosti, ktorá bola pre uskutočnenie právneho úkonu podľa prejavenej vôle rozhodujúca. Omyl je podstatný, ak ho konajúca osoba urobila v omyle vychádzajúcom zo skutočnosti, ktorá je pre jeho uskutočnenie rozhodujúca (podstatná), a bez ktorej by k právnemu úkonu nedošlo, a ďalej osoba, ktorej bol právny úkon určený, tento omyl vyvolala alebo o ňom musela v čase právneho úkonu aspoň vedieť.“
+  *Poznámka:* Ide o obiter dictum, ktorým dovolací súd reprodukuje závery rozsudku NS SR sp. zn. 3Cdo/192/2008.
 
 ### § 50
 

@@ -277,6 +277,11 @@ Toto ustanovenie otvára Deviatu hlavu zákona, ktorá vymedzuje niektoré zákl
 
 Ustanovenie definuje pojem blízkej osoby, ktorý má v Občianskom zákonníku aj v mnohých ďalších predpisoch (vrátane trestného práva) zásadný praktický význam, napríklad pri posudzovaní platnosti právnych úkonov, pri predkupnom práve spoluvlastníkov, pri zodpovednosti za škodu, či pri dedičskom práve. Zákon rozlišuje dve kategórie: po prvé, taxatívne vymedzený okruh osôb blízkych vždy a bez ďalšieho skúmania (príbuzní v priamom rade, teda predkovia a potomkovia, súrodenci a manžel), a po druhé, širší okruh osôb v rodinnom alebo obdobnom pomere (napríklad druh, družka, nevlastní príbuzní, dlhoroční partneri), ktorí sa za blízke osoby považujú len vtedy, ak by ujmu jednej z nich druhá dôvodne pociťovala ako vlastnú ujmu – teda pri preukázaní existencie skutočného citového a solidárneho vzťahu, ktorý má byť posudzovaný objektívne (test „dôvodného pociťovania").
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/164/2022](https://obcan.justice.sk/content/public/item/a2dc8145-c967-498b-b529-e4659d60d768) — 29. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-164-2022.md)
+  > „V rámci druhej kategórie blízkych osôb spojenej s dôvodným pociťovaním ujmy ako vlastnej (§ 116 veta za bodkočiarkou Občianskeho zákonníka) musí byť kumulatívne so vzťahom splnená druhá podmienka, a to, že osoba by ujmu, ktorú utrpí iná osoba, dôvodne pociťovala ako vlastnú. Podmienka pociťovania ujmy inej osoby ako ujmy vlastnej svedčí o istej kvalite a intenzite vzájomného vzťahu, ktorý tieto osoby medzi sebou majú. Tento vzťah musí byť pritom vzájomný, to znamená, že nestačí, ak jedna z osôb by pociťovala ujmu tej druhej ako svoju vlastnú, ale musí to platiť aj opačne. Pociťovanie ujmy niekoho iného, ako ujmy vlastnej je podmienkou subjektívnou, nestačí však iba tvrdenie dotknutých osôb, že ujmu iného pociťujú ako svoju vlastnú.“
+
 ### § 117
 
 **Doslovné znenie:**
@@ -393,6 +398,12 @@ Ustanovenie zakotvuje základné prostriedky civilnoprávnej ochrany vlastnícke
 
 Toto ustanovenie tvorí základ tzv. susedského práva (imisného práva) v slovenskom civilnom kódexe, teda systému obmedzení výkonu vlastníckeho práva v prospech pokojného spolunažívania vlastníkov susediacich nehnuteľností. Odsek 1 obsahuje generálnu klauzulu zákazu neprimeraného obťažovania alebo ohrozovania susedov (formulovanú kritériom „miery primeranej pomerom", teda objektívnym, lokálne a kontextovo podmieneným štandardom) a demonštratívny výpočet typických imisií, ktoré tento zákaz konkretizujú: fyzické ohrozenie susednej stavby stavebnými úpravami bez zabezpečovacích opatrení, tzv. nepriame imisie (hluk, prach, dym, plyny, pachy, svetlo, tienenie, vibrácie), voľný pohyb chovaných zvierat na susedný pozemok a nevhodné odstraňovanie koreňov či prerastajúcich vetiev stromov. Odsek 2 dáva súdu právomoc uložiť vlastníkovi pozemku povinnosť pozemok oplotiť, ak je to potrebné a nebráni to účelnému využívaniu susediacich nehnuteľností, po vyžiadaní stanoviska stavebného úradu. Odsek 3 upravuje tzv. susedský vstup – povinnosť strpieť nevyhnutný a časovo aj rozsahom obmedzený vstup na pozemok suseda, ak je to nutné na údržbu susediacich nehnuteľností, so súčasnou objektívnou zodpovednosťou (nemožnosť sa jej zbaviť) za akúkoľvek škodu spôsobenú pri takomto vstupe.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Sžo/59/2014](https://obcan.justice.sk/content/public/item/4666b77a-50a7-4966-9f85-12a6e35f3a1e) — 2. 12. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Sžo-59-2014.md)
+  > „Najvyšší súd zdôrazňuje, že v preskúmavanej veci v konaní podľa § 5 OZ nie je možné vyhovieť podanému doplnenému návrhu navrhovateľov zo dňa 21.10.2013, v ktorom žiadali, aby obec komplexne vyriešila susedské spory týkajúce sa nielen výstavby 15 ks tují, údržby oplotenia, dokonca uloženia povinnosti strpieť vstup na pozemok, lebo túto povinnosť môže uložiť jedine súd v občianskom súdnom konaní v zmysle § 127 OZ a nie súd v správnom súdnictve.“
+  *Poznámka:* Rozhodnutie sa týka vzťahu ochrany pokojného stavu obcou (§ 5 OZ) a súdnej ochrany podľa § 127 OZ; vydané za účinnosti Občianskeho súdneho poriadku.
+
 ### § 128
 
 **Doslovné znenie:**
@@ -408,6 +419,12 @@ Ustanovenie upravuje dva odlišné, ale príbuzné inštitúty verejnoprávneho 
 > (2) Držať možno veci, ako aj práva, ktoré pripúšťajú trvalý alebo opätovný výkon.
 
 Ustanovenie otvára oddiel zákona upravujúci inštitút držby, ktorý je faktickým (nie právnym) stavom moci nad vecou alebo výkonu práva, odlišným od vlastníctva samotného. Za držiteľa sa považuje ten, kto s vecou fakticky nakladá tak, ako by bol jej vlastníkom (animus possidendi spojený s corpus possessionis), respektíve kto vykonáva určité právo pre seba, nie v mene inej osoby. Odsek 2 rozširuje predmet držby nielen na veci, ale aj na práva, pokiaľ ich povaha pripúšťa trvalý alebo opätovný výkon (napríklad právo zodpovedajúce vecnému bremenu) – takáto tzv. právna držba má význam najmä pre vydržanie práv podľa § 134. Držba je právne relevantná najmä pre inštitút vydržania a pre osobitný, zjednodušený režim ochrany podľa procesných predpisov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/75/2024](https://obcan.justice.sk/content/public/item/73f6af2f-4dba-484c-aa47-5704593d68b4) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2024.md)
+  > „držba je historicky chápaná ako faktický stav, ktorý spočíva vo vykonávaní faktickej reálnej moci nad vecou s úmyslom mať vec pre seba. Držba preto predpokladá existenciu dvoch zložiek. Prvou je corpus possesionis, ako faktická moc nad vecou, ku ktorej musí pristúpiť animus possidendi, ktorý vyjadruje vôľu držiteľa mať vec (právo) pre seba a nakladať s ňou ako s vlastnou. Vznik držby sa však na rozdiel od vzniku vlastníctva nemusí de lege lata nutne opierať o existujúci právny dôvod. Inak povedané na vznik oprávnenej držby postačí naplnenie zákonných predpokladov držby, medzi ktorými sa existencia právneho dôvodu nenachádza.“
+  *Poznámka:* Pasáž reprodukuje závery veľkého senátu najvyššieho súdu, na ktoré rozhodnutie nadväzuje.
 
 ### § 130
 
@@ -513,6 +530,12 @@ Ustanovenie upravuje inštitút spracovania cudzej veci (specificatio), teda sit
 
 Ustanovenie rieši dôsledky tzv. neoprávnenej stavby, teda situácie, keď niekto zriadi stavbu na cudzom pozemku bez toho, aby na to mal právny titul (napríklad bez súhlasu vlastníka pozemku, bez zriadeného vecného bremena či nájomného vzťahu). Táto úprava priamo nadväzuje na zásadu z § 120 ods. 2, podľa ktorej stavba nie je súčasťou pozemku, a preto môže mať vlastnú, od pozemku odlišnú vlastnícku situáciu. Súd má na návrh vlastníka pozemku k dispozícii tri alternatívne riešenia: nariadiť odstránenie stavby na náklady toho, kto ju zriadil (odsek 1) ako primárnu, no nie jedinú možnosť; ak by odstránenie nebolo účelné (napríklad pri hospodársky hodnotnej stavbe), prikázať stavbu za náhradu do vlastníctva vlastníkovi pozemku, avšak len s jeho súhlasom (odsek 2); alebo napokon usporiadať vzájomné pomery iným spôsobom, najmä zriadením vecného bremena potrebného na výkon vlastníckeho práva k stavbe za náhradu (odsek 3), čo umožňuje zachovať oddelené vlastníctvo stavby a pozemku s právne zabezpečeným prístupom a užívaním.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/146/2024](https://obcan.justice.sk/content/public/item/36834010-9ad8-4cc7-8744-0598c2249f35) — 24. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-146-2024.md)
+  > „Z uvedeného vyplýva, že na zmenu alebo odstránenie (preložku) vetvy kanalizácie podľa žaloby nie je možné aplikovať ustanovenie § 135c OZ o odstránení stavby.“
+  *Poznámka:* Vec sa týkala vodnej stavby (verejnej kanalizácie), ktorej zmena alebo odstránenie podlieha režimu zákona č. 364/2004 Z. z.; konanie bolo zastavené pre nedostatok právomoci súdu.
+
 ### § 136
 
 **Doslovné znenie:**
@@ -583,6 +606,15 @@ Ustanovenie upravuje primárny, dohodou založený spôsob zrušenia a vyporiada
 > (3) Pri zrušení a vyporiadaní spoluvlastníctva rozdelením veci môže súd zriadiť vecné bremeno k novovzniknutej nehnuteľnosti v prospech vlastníka inej novovzniknutej nehnuteľnosti. Zrušenie a vyporiadanie spoluvlastníctva nemôže byť na ujmu osobám, ktorým patria práva viaznúce na nehnuteľnosti.
 
 Ustanovenie upravuje subsidiárny (súdny) spôsob zrušenia a vyporiadania podielového spoluvlastníctva pre prípad, že sa spoluvlastníci na dohode podľa § 141 nedohodnú. Zákon stanovuje hierarchiu riešení, ktorú súd zvažuje: primárne reálne rozdelenie veci na základe posúdenia veľkosti podielov a účelného využitia veci; ak reálne rozdelenie nie je dobre možné (napríklad pri nedeliteľnej stavbe), prikázanie veci za primeranú náhradu jednému alebo viacerým spoluvlastníkom, pričom súd prihliada aj na to, aby vec mohla byť naďalej účelne využívaná, a výslovne aj na to, či sa niektorý zo spoluvlastníkov nespráva voči ostatným násilne (čo môže vylúčiť prikázanie veci práve jemu); a ako posledná možnosť, ak vec nechce žiadny zo spoluvlastníkov, nariadenie jej predaja s rozdelením výťažku podľa veľkosti podielov. Odsek 2 dáva súdu právomoc v odôvodnených prípadoch (dôvody hodné osobitného zreteľa) odmietnuť vyporiadanie prikázaním za náhradu alebo predajom, čo chráni napríklad spoluvlastníka, ktorý má k veci mimoriadny osobný alebo existenčný vzťah. Odsek 3 umožňuje pri rozdelení veci na viacero samostatných nehnuteľností zriadiť potrebné vecné bremeno v prospech niektorej z novovzniknutých nehnuteľností (napríklad právo prechodu), pričom zdôrazňuje ochranu tretích osôb, ktorým patria práva viaznúce na pôvodnej nehnuteľnosti (napríklad záložní veritelia), ktorých práva nesmú byť vyporiadaním dotknuté na ujmu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/72/2025](https://obcan.justice.sk/content/public/item/0ef1560b-fc61-4628-acd8-70251acd555a) — 24. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-72-2025.md)
+  > „Dovolací súd opakovane uvádza, že konanie o zrušenie a vyporiadanie spoluvlastníctva v zmysle § 142 Občianskeho zákonníka je judicium duplex, t. j. konaním, v ktorom súd nie je viazaný návrhom spoluvlastníka o spôsobe zrušenia i rozdelenia nehnuteľností, ale môže rozhodnúť aj inak (§ 216 ods. 2 CSP). Pri zrušení a vyporiadaní spoluvlastníctva zákonná úprava trvá na tom, aby súd prihliadal na veľkosť spoluvlastníckych podielov a na účelné využitie veci. … vyplýva, že uvedené pravidlo sa má použiť na každý spôsob vyporiadania (aj pri reálnom rozdelení).“
+- *NS SR* [7Cdo/23/2024](https://obcan.justice.sk/content/public/item/9570a276-ee13-4c08-b54b-419e227eb221) — 30. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-23-2024.md)
+  > „V prejednávanej veci dovolací súd zdôrazňuje, že zákonodarca v § 142 ods. 1 Občianskeho zákonníka umožňuje, aby v prípade, keď sa spoluvlastníci nedohodnú na zrušení a vyporiadaní svojho podielového spoluvlastníctva, rozhodol súd v sporovom občianskom súdnom konaní, a to niektorým z troch spôsobov uvedených v určenom poradí v tomto ustanovení. Dovolací súd vychádza z ustálenej judikatúry potiaľ, že nikto nemôže byť nútený, aby v spoluvlastníctve zotrvával, okrem prípadov stanovených zákonom - § 142 ods. 2 Občianskeho zákonníka. Za dôvod hodný osobitného zreteľa ale nemožno považovať záujem spoluvlastníka na zachovanie vlastníckeho podielu na nehnuteľnostiach“
+- *NS SR* [2Cdo/125/2024](https://obcan.justice.sk/content/public/item/6327e405-f251-4f29-a912-12fb8143d4cf) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-125-2024.md)
+  > „Pre nezrušenie a nevyporiadanie podielového spoluvlastníctva nestačí len abstraktné skonštatovanie existencie dôvodov subjektívneho charakteru, dokonca ani ich konkretizácia neznamená automaticky aplikáciu § 142 ods. 2 OZ, pretože spoľahlivo zistené skutkové podklady podložené konkrétnymi dôvodmi súd musí vždy hodnotiť a posúdiť s prihliadnutím na dôležitosť jednotlivých sporných záujmov a na celkovú povahu konkrétneho sporu.“
 
 ### § 143
 
