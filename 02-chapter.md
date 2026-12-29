@@ -188,6 +188,11 @@ Toto ustanovenie upravuje osobitný začiatok premlčania pri dedičskej žalobe
 
 Ustanovenie upravuje premlčanie nároku na náhradu škody prostredníctvom kombinácie subjektívnej a objektívnej premlčacej doby, čo je typická technika pri deliktuálnych nárokoch. Subjektívna dvojročná doba podľa odseku 1 plynie od okamihu, keď sa poškodený skutočne dozvedel jednak o vzniku a rozsahu škody, jednak o osobe zodpovedného subjektu; kým sa poškodený tieto skutočnosti nedozvie, subjektívna doba neplynie. Popri nej beží objektívna doba podľa odseku 2, ktorá je nezávislá od vedomosti poškodeného a plynie od samotnej škodovej udalosti – štandardne tri roky, pri úmyselne spôsobenej škode desať rokov; táto desaťročná objektívna doba sa však neuplatní pri škode na zdraví, kde teda pôsobí len subjektívna dvojročná doba (bez objektívneho obmedzenia pri úmyselnom konaní, čím sa výrazne posilňuje ochrana poškodených na zdraví). Nárok sa premlčí uplynutím tej z lehôt (subjektívnej alebo objektívnej), ktorá uplynie skôr. Odsek 3 obsahuje osobitný režim pre škodu spôsobenú korupčnými trestnými činmi, kde premlčacia doba plynie až od právoplatnosti odsudzujúceho rozhodnutia (s objektívnym limitom desať rokov od spáchania činu), čo reaguje na to, že korupčné trestné konanie a zisťovanie zodpovednosti môže trvať dlho a poškodený (často štát alebo verejnoprávna inštitúcia) sa o rozsahu škody definitívne dozvie až z výsledku trestného konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VCdo-9-2025.md)
+  > „Veľký senát preto dospel k záveru, že až na základe novelizácie zákona č. 381/2001 Z.z. zákonom č. 177/2024 Z.z. s účinnosťou od 01. 08. 2024, je potrebné ustanovenie § 15 ods. 3 tohto zákona, podľa ktorého na premlčanie nároku na náhradu škody vrátane inej ujmy proti poisťovateľovi platí rovnaká úprava ako na premlčanie nároku proti osobe, ktorá škodu vrátane inej ujmy spôsobila, vykladať tak, že touto rovnakou úpravou premlčania je ustanovenie § 106 OZ. Z uvedeného a contrario vyplýva, že ustanovenie § 15 ods. 2 ZoPZP v znení účinnom do 31. 07. 2024 je potrebné vykladať tak, že rovnaká úprava premlčania nároku proti poisťovateľovi a proti osobe, ktorá škodu spôsobila, sa vzťahuje len na nárok na náhradu škody a nie aj na nárok na náhradu nemajetkovej ujmy.“
+
 ### § 107
 
 **Doslovné znenie:**
@@ -196,6 +201,16 @@ Ustanovenie upravuje premlčanie nároku na náhradu škody prostredníctvom kom
 > (3) Ak sú účastníci neplatnej alebo zrušenej zmluvy povinní navzájom si vrátiť všetko, čo podľa nej dostali, prihliadne súd na námietku premlčania len vtedy, ak by aj druhý účastník mohol premlčanie namietať.
 
 Ustanovenie zrkadlí konštrukciu premlčania nároku na náhradu škody a aplikuje ju na inštitút bezdôvodného obohatenia: kombinuje subjektívnu dvojročnú dobu (plynúcu od vedomosti oprávneného o obohatení a o osobe obohateného) s objektívnou dobou tri roky, respektíve desať rokov pri úmyselnom bezdôvodnom obohatení, plynúcou od samotného vzniku obohatenia bez ohľadu na vedomosť oprávneného. Osobitný praktický význam má odsek 3, ktorý upravuje tzv. synallagmatickú reštitúciu pri neplatnej alebo zrušenej zmluve: keď sú obe strany povinné si navzájom vrátiť vzájomné plnenia, súd prihliadne na námietku premlčania jednej strany len vtedy, ak by mohla premlčanie namietať aj druhá strana. Toto pravidlo bráni situácii, keď by len jedna strana synallagmatického vzťahu profitovala z premlčania a ponechala si prijaté plnenie, zatiaľ čo druhá strana by musela svoje plnenie vrátiť – ide o prejav zásady, že vzájomné reštitučné nároky z tej istej neplatnej zmluvy majú zdieľať rovnaký osud, čo má význam napríklad pri neplatných kúpnych, nájomných či úverových zmluvách uzatvorených tak podľa Občianskeho, ako aj podľa Obchodného zákonníka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/95/2022](https://obcan.justice.sk/content/public/item/812a47ac-ba94-43cc-ad77-e57b5cf6476d) — 19. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-95-2022.md)
+  > „V uvedenom smere pri určení začiatku plynutia subjektívnej premlčacej lehoty vychádzal zo skutočnej, teda nielen predpokladanej vedomosti oprávnenej osoby o všetkých skutkových okolnostiach odôvodňujúcich záver, že došlo k bezdôvodnému obohateniu“
+  >
+  > „bolo neprípustné vyžadovať od žalobkyne ako spotrebiteľky podanie žaloby v lehote troch rokov od momentu, keď došlo k bezdôvodnému obohateniu, ale je potrebné vzhľadom úmyselnú povahu konania dodávateľa vychádzať z desaťročnej lehoty odo dňa, keď k bezdôvodnému obohateniu došlo.“
+  >
+  > „Odvolacím súdom prezentované názory boli plne súladné aj s rozsudkom Súdneho dvora EÚ vydaného dňa 22. apríla 2021 vo veci LH proti Profi Credit Slovakia s.r.o. (C-485/19).“
+  *Poznámka:* Dovolací súd výslovne schválil uvedené závery odvolacieho súdu a označil ich za súladné s judikátmi R 14/2022 a R 15/2022.
 
 ### § 108
 
@@ -313,6 +328,15 @@ Ustanovenie definuje pojem súčasti veci, ktorý sa odlišuje od pojmu príslu�
 
 Na rozdiel od súčasti veci (§ 120), ktorá je s vecou fyzicky a funkčne neoddeliteľne spojená, príslušenstvo je samostatnou vecou, ktorá si zachováva vlastnú právnu identitu, ale je subjektívne (vôľou vlastníka) priradená k hlavnej veci s cieľom jej trvalého spoločného užívania (napríklad náhradné koleso k autu, kľúče od domu, garáž k rodinnému domu). Príslušenstvo teda môže byť od hlavnej veci oddelené bez jej znehodnotenia a v zásade môže byť aj samostatným predmetom právnych úkonov, hoci pri prevode hlavnej veci sa – ak nie je dohodnuté inak – prevádza spolu s ňou. Odsek 2 osobitne vymedzuje príslušenstvo bytu (vedľajšie miestnosti a priestory určené na užívanie s bytom, napríklad pivnica alebo povala). Odsek 3 zavádza pojem príslušenstva pohľadávky, ktorý má samostatný praktický význam v záväzkovom práve – zahŕňa úroky, úroky z omeškania, poplatok z omeškania a náklady spojené s uplatnením pohľadávky, čo je relevantné napríklad pri vymedzení rozsahu záložného práva (§ 151d ods. 2) alebo pri postúpení pohľadávky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/146/2023](https://obcan.justice.sk/content/public/item/1a16e777-b606-485e-918a-b24e5e37bffb) — 27. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-146-2023.md)
+  > „Kým úrok je v občianskoprávnej úprave spojený predovšetkým s právnou úpravou zmluvy o pôžičke (§ 657 Občianskeho zákonníka) a zmluvy o vklade (§ 778 a nasl. Občianskeho zákonníka) a vníma sa ako odplata za užívanie peňazí, úrok z omeškania ustanovenia Občianskeho zákonníka o zmluvných typoch (záväzkové právo, druhá hlava) vôbec neupravujú. Úrok z omeškania je upravený ako sankcia vo všeobecných ustanoveniach záväzkového práva a má dopad na všetky záväzky, pri plnení ktorých došlo k omeškaniu dlžníka. Spoločne nachádzajú svoje miesto (bez zákonnej definície) v § 121 ods. 3 Občianskeho zákonníka ako príslušenstvo pohľadávky (spolu s poplatkom z omeškania a nákladmi spojenými s jej uplatnením).“
+  >
+  > „Aj z uvedeného je zrejmé, že úrok a úrok z omeškania sú odlišnými právnymi inštitútmi; inak povedané úrok nerovná sa úrok z omeškania a naopak.“
+- *NS SR* [8Cdo/257/2019](https://obcan.justice.sk/content/public/item/63954115-99ac-46cd-a9f8-7b411a3900a5) — 30. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-257-2019.md)
+  > „Zmluvne dohodnutý úrok aj úrok z omeškania sú podľa názoru dovolacieho súdu v zmysle § 121 ods. 3 Občianskeho zákonníka súčasťou príslušenstva pohľadávky. Toto ustanovenie však nie je možné interpretovať tak, že by neexistoval nárok na úrok z omeškania z príslušenstva, nakoľko nárok na úrok z omeškania nie je upravený ustanovením § 121 ods. 3 Občianskeho zákonníka, ale ustanovením § 517 ods. 2 Občianskeho zákonníka, ktoré neviaže úrok z omeškania na istinu, resp. na „pohľadávku“, ale na „omeškanie s plnením peňažného dlhu“. Pod pojem „dlh“ je z pohľadu dovolacieho súdu nutné zahrnúť aj nezaplatený zmluvný úrok, preto v prípade omeškania dlžníka patrí veriteľovi úrok z omeškania aj z takéhoto dlhu.“
+
 ### § 122
 
 **Doslovné znenie:**
@@ -351,6 +375,14 @@ Toto ustanovenie obsahuje dva odkazy na osobitnú (lex specialis) úpravu vlastn
 > (2) Obdobné právo na ochranu má aj ten, kto je oprávnený mať vec u seba.
 
 Ustanovenie zakotvuje základné prostriedky civilnoprávnej ochrany vlastníckeho práva, predovšetkým vindikačnú žalobu (reivindikáciu) – právo vlastníka domáhať sa vydania veci od toho, kto ju neprávom zadržuje. Popri nej z formulácie „právo na ochranu proti tomu, kto do vlastníckeho práva neoprávnene zasahuje" vychádza aj tzv. negatórna žaloba, ktorou sa vlastník môže brániť proti iným (nevlastníckym) zásahom do svojho práva, než je odňatie držby (napríklad rušenie výkonu vlastníckeho práva). Odsek 2 rozširuje obdobnú ochranu aj na osobu, ktorá nie je vlastníkom, ale je oprávnená mať vec u seba (napríklad nájomca, vypožičiavateľ, schovateľ) – táto osoba má vlastný, samostatný nárok na ochranu svojej detencie nezávisle od vlastníka veci, čo jej umožňuje brániť sa priamo proti rušiteľovi bez nutnosti čakať na aktivitu vlastníka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/34/2023](https://obcan.justice.sk/content/public/item/befc6c16-1cc2-4d6c-b99b-289c0b5262e3) — 25. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-34-2023.md)
+  > „Vo veci sp. zn. 7Cdo/297/2021 išlo o vyriešenie otázky vlastníctva určitej plochy, ktorej vlastníctvo bolo sporné medzi vlastníkmi dvoch susediacich pozemkov.“
+  >
+  > „Najvyšší súd konštatoval nesprávnosť právneho posúdenia žalobou uplatneného nároku, keďže vo veci bolo potrebné aplikovať § 135c Občianskeho zákonníka a nie § 126 Občianskeho zákonníka.“
+  *Poznámka:* Ide o rekapituláciu záveru uznesenia NS SR sp. zn. 7Cdo/297/2021 (spor o posunutie hranice stavbou oplotenia), od ktorého dovolací súd preskúmavanú vec odlíšil.
 
 ### § 127
 
@@ -428,6 +460,11 @@ Toto ustanovenie otvára oddiel zákona o spôsoboch nadobúdania vlastníctva a
 
 Ustanovenie upravuje kľúčový moment nadobudnutia vlastníctva pri zmluvných prevodoch a rozlišuje ho podľa charakteru prevádzanej veci. Pri hnuteľných veciach platí tradičný princíp tradície (odovzdania): vlastníctvo sa nadobúda až fyzickým prevzatím veci, nie už samotným uzavretím zmluvy (ktorá zakladá len záväzkovoprávny, nie vecnoprávny účinok), pokiaľ zákon alebo dohoda účastníkov neustanovuje inak (napríklad dohoda o prevode vlastníctva už k okamihu uzavretia zmluvy, tzv. konsenzuálny prevod, alebo výhrada vlastníctva odkladajúca prevod až po úplnom zaplatení kúpnej ceny). Pri nehnuteľnostiach je princíp odlišný: vlastníctvo sa nadobúda až vkladom vlastníckeho práva do katastra nehnuteľností na základe návrhu a rozhodnutia katastrálneho orgánu podľa osobitných predpisov (katastrálny zákon), pričom samotná zmluva (aj keby bola platná a účinná) nepostačuje na prevod vecného práva bez tohto povinného vkladového konania. Tento princíp vkladového (intabulačného) systému je jedným z pilierov slovenského nehnuteľnostného práva a poskytuje verejnú evidenciu a garanciu vlastníckych vzťahov k nehnuteľnostiam.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/215/2017](https://obcan.justice.sk/content/public/item/bedd27a7-8df9-4c6c-a092-a18b3665225c) — 30. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-215-2017.md)
+  > „V uvedenej súvislosti dovolací súd uvádza, že pokiaľ už v čase uzavretia kúpnej zmluvy platila jasná právna úprava spôsobu nadobúdania vlastníckeho práva k nehnuteľnostiam obsiahnutá v § 133 ods. 2 Občianskeho zákonníka, podľa znenia ktorého „ak sa prevádza nehnuteľná vec na základe zmluvy, vlastníctvo sa nadobúda vkladom do katastra nehnuteľností podľa osobitných predpisov (zák. č. 162/1995 Z. z.)“, tak nemohol byť žalobca pri nadobúdaní vlastníckeho práva k nehnuteľnosti špecifikovanej v petite žaloby dobromyseľný.“
+
 ### § 134
 
 **Doslovné znenie:**
@@ -501,12 +538,34 @@ Ustanovenie definuje pojem spoluvlastníckeho podielu ako abstraktné vyjadrenie
 
 Ustanovenie upravuje kľúčové otázky správy a hospodárenia so spoločnou vecou v podielovom spoluvlastníctve. Odsek 1 zakotvuje solidárnu (spoločnú a nerozdielnu) zodpovednosť všetkých spoluvlastníkov z právnych úkonov týkajúcich sa spoločnej veci voči tretím osobám, čo chráni tretie osoby, ktoré sa spoliehajú na to, že môžu vymáhať celý svoj nárok od ktoréhokoľvek spoluvlastníka. Odsek 2 zavádza princíp väčšinového rozhodovania o hospodárení so spoločnou vecou, pričom väčšina sa počíta nie podľa počtu hláv, ale podľa veľkosti spoluvlastníckych podielov; ak hlasy vyjdú rovnako, alebo ak sa väčšina či dohoda nedosiahne, spor rieši súd na návrh ktoréhokoľvek spoluvlastníka. Odsek 3 poskytuje osobitnú procesnú ochranu tzv. prehlasovaným spoluvlastníkom pri dôležitých zmenách spoločnej veci (napríklad zásadná prestavba nehnuteľnosti alebo zmena jej účelu využitia) – takíto spoluvlastníci môžu žiadať, aby o zmene rozhodol súd, čím sa bráni väčšine v presadení zásadných zásahov proti vôli výraznej menšiny bez súdneho prieskumu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Svk/57/2022](https://obcan.justice.sk/content/public/item/561b308e-804a-42b0-917f-89fb62ab7122) — 27. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-3Svk-57-2022.md)
+  > „Porušenie princípov rozhodovania spoluvlastníkov pri hospodárení so spoločnou vecou sa podľa § 139 ods. 2 Občianskeho zákonníka pritom považuje za dôvod absolútnej neplatnosti právneho úkonu - na takýto úkon sa preto neprihliada“
+  >
+  > „Medzi sťažovateľkou a žalovaným pritom nebolo sporné, že súhlas s realizáciou stavby na spoločnom pozemku (v podielovom spoluvlastníctve) je rozhodovaním o hospodárení so spoločnou vecou. K takémuto výkladu sa prikláňa aj kasačný súd.“
+  >
+  > „Práve naopak, bez rozhodnutia väčšiny spoluvlastníkov sa na ich prípadný súhlas nemohlo prihliadať a ten ani nebol spôsobilý vytvárať práva a povinnosti na strane tretích subjektov.“
+
 ### § 140
 
 **Doslovné znenie:**
 > Ak sa spoluvlastnícky podiel prevádza, majú spoluvlastníci predkupné právo, ibaže ide o prevod blízkej osobe (§ 116, 117). Ak sa spoluvlastníci nedohodnú o výkone predkupného práva, majú právo vykúpiť podiel pomerne podľa veľkosti podielov.
 
 Ustanovenie zakotvuje zákonné predkupné právo ostatných spoluvlastníkov pri odplatnom prevode spoluvlastníckeho podielu jedným z nich na tretiu osobu. Cieľom je umožniť ostatným spoluvlastníkom zachovať uzavretý okruh osôb podieľajúcich sa na spoločnej veci a predísť vstupu neželaného alebo neznámeho tretieho vlastníka do spoluvlastníckeho vzťahu. Zákon z pôsobnosti predkupného práva výslovne vynníma prevod na blízku osobu v zmysle § 116 a § 117, keďže v takom prípade absentuje riziko narušenia dôvery medzi spoluvlastníkmi, ktoré predkupné právo chráni. Ak o výkon predkupného práva prejaví záujem viacero spoluvlastníkov naraz a nedohodnú sa medzi sebou, majú právo podiel vykúpiť pomerne, teda v rozsahu zodpovedajúcom veľkosti ich vlastných spoluvlastníckych podielov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/178/2023](https://obcan.justice.sk/content/public/item/8ada0393-965f-4a7c-8428-d7bdd883a1d8) — 28. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-178-2023.md)
+  > „Toto ustanovenie upravuje zákonné predkupné právo podielových spoluvlastníkov. Jeho podstatou je povinnosť podielového spoluvlastníka, ktorý sa rozhodne previesť svoj podiel, ponúknuť ho najprv ostatným podielovým spoluvlastníkom ako oprávneným z predkupného práva. Zákonné predkupné právo obmedzuje podielového spoluvlastníka pri nakladaní s jeho podielom, s ktorým inak môže, a to aj bez súhlasu ostatných spoluvlastníkov, voľne disponovať.“
+  >
+  > „Dovolací súd je s poukazom na okolnosti danej veci názoru, že ak došlo k darovaniu v rozpore s predkupným právom, opomenutý spoluvlastník sa môže domáhať ochrany svojho práva aj žalobou na nahradenie prejavu vôle na uzavretie kúpnej zmluvy, pričom by išlo o odplatný prevod za obvyklú cenu.“
+- *NSS SR* [1Svk/4/2024](https://obcan.justice.sk/content/public/item/b8b65078-ff5f-47b8-80df-55362c4ed5c6) — 18. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-4-2024.md)
+  > „Pre úplnosť kasačný súd dodáva, že judikatórne bola ako náležitý druh žaloby podávaný v súvislosti s porušením predkupného práva spoluvlastníka vyhodnotená žaloba na určenie neplatnosti zmluvy podľa § 137 písm. d) CSP s tým, že zákonné zmocnenie na podanie takejto žaloby je implicitne dané § 40a v spojení s § 140 Občianskeho zákonníka“
+  >
+  > „pre riadne splnenie ponukovej povinnosti spojenej s predkupným právom podielového spoluvlastníka podľa § 140 Občianskeho zákonníka je nutné (ak sa nejedná o spoločnú nehnuteľnosť), aby podielový spoluvlastník vo výzve adresovanej ostatným podielovým spoluvlastníkom nehnuteľnosti“
+  >
+  > „uviedol výšku kúpnej ceny spoluvlastníckeho podielu, ktorý zamýšľa scudziť, a to osobitne pri každej jednotlivej nehnuteľnosti.“
 
 ### § 141
 
@@ -531,6 +590,15 @@ Ustanovenie upravuje subsidiárny (súdny) spôsob zrušenia a vyporiadania podi
 > V bezpodielovom spoluvlastníctve manželov je všetko, čo môže byť predmetom vlastníctva a čo nadobudol niektorý z manželov za trvania manželstva, s výnimkou vecí získaných dedičstvom alebo darom, ako aj vecí, ktoré podľa svojej povahy slúžia osobnej potrebe alebo výkonu povolania len jedného z manželov, a vecí vydaných v rámci predpisov o reštitúcii majetku jednému z manželov, ktorý mal vydanú vec vo vlastníctve pred uzavretím manželstva alebo ktorému bola vec vydaná ako právnemu nástupcovi pôvodného vlastníka.
 
 Toto ustanovenie otvára Tretiu (v systematike zákona nasledujúcu) hlavu o bezpodielovom spoluvlastníctve manželov a vymedzuje jeho vecný rozsah. Základné pravidlo je široko koncipované: do bezpodielového spoluvlastníctva manželov (BSM) spadá v zásade všetko, čo je spôsobilé byť predmetom vlastníctva a čo ktorýkoľvek z manželov nadobudol počas trvania manželstva, bez ohľadu na to, na koho meno bola vec formálne nadobudnutá alebo kto z manželov ju fakticky financoval. Zákon zároveň taxatívne vymedzuje výnimky, ktoré do BSM nepatria a zostávajú vo výlučnom vlastníctve toho z manželov, ktorý ich nadobudol: veci získané dedičstvom alebo darom (nadobudnutie bez pričinenia oboch manželov), veci, ktoré podľa svojej povahy slúžia výlučne osobnej potrebe alebo výkonu povolania jedného z manželov (napríklad odev, zdravotnícke pomôcky, pracovné náradie), a veci vydané v rámci reštitučných predpisov manželovi, ktorý ich mal vo vlastníctve už pred uzavretím manželstva alebo ktorému boli vydané ako právnemu nástupcovi pôvodného vlastníka. Toto ustanovenie je základom pre celý inštitút BSM, ktorý je špecifickou slovenskou (pôvodne česko-slovenskou) formou majetkového spoločenstva manželov, odlišnou od bežného podielového spoluvlastníctva tým, že nepozná vopred určené podiely a je koncepčne bezpodielové až do jeho zániku a vyporiadania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/205/2018](https://www.nsud.sk/data/att/5d6/504734.995ee6.pdf) — 25. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-205-2018.md)
+  > „V ustanovení § 143 OZ sú v závislosti od povahy nadobúdacieho úkonu určené veci, ktoré sú vyňaté z bezpodielového spoluvlastníctva napriek tomu, že boli nadobudnuté za trvania manželstva. Sú nimi veci získané darom, dedením a vydaním v rámci predpisov o reštitúcii majetku len jednému z manželov. Ak jeden z manželov nadobudol do svojho vlastníctva majetok s povinnosťou vyplatiť dedičské podiely iných dedičov a tieto podiely boli za trvania manželstva zaplatené zo spoločných prostriedkov oboch manželov, predstavujú takto vyplatené podiely náklady vynaložené zo spoločného majetku na majetok jedného z manželov.“
+- *NS SR* [8Cdo/196/2018](https://obcan.justice.sk/content/public/item/6bca2999-3168-4547-a49d-5cc016f5facb) — 28. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-196-2018.md)
+  > „Obchodný zákonník však nevylučuje obchodný podiel z masy BSM a ani rozsah BSM nijako nemodifikuje tak, ako je vymedzený v § 143 OZ, nevylučuje, že obchodný podiel ako majetková hodnota do BSM patrí.“
+  >
+  > „S poukazom na uvedené podľa názoru najvyššieho súdu pri vymedzení rozsahu a obsahu BSM nemožno vychádzať len z jazykového výkladu, ale pojem vec je potrebné chápať pre účely BSM extenzívnejšie a to vo význame pojmu majetok (čl. 20 Ústavy SR pojednáva o práve vlastniť majetok, pojem majetok je uvedený aj v § 150 OZ pri pravidlách vyporiadania BSM) a to akýkoľvek oceniteľný peniazmi, čo zodpovedá spravodlivému a rozumnému vyporiadaniu BSM.“
 
 ### § 143a
 
@@ -600,6 +668,11 @@ Toto ustanovenie predstavuje styčný bod medzi občianskoprávnou úpravou BSM 
 
 Ustanovenie upravuje proces vyporiadania BSM po jeho zániku a obsahuje dôležitú zákonnú domnienku pre prípad nečinnosti manželov. Odseky 1 až 3 stanovujú hierarchiu spôsobov vyporiadania: prednostne dohodou manželov podľa hmotnoprávnych zásad uvedených v § 150, s povinnosťou vzájomného písomného potvrdenia o spôsobe vyporiadania na požiadanie, a subsidiárne, ak dohoda nie je dosiahnutá, rozhodnutím súdu na návrh ktoréhokoľvek z manželov. Odsek 4 obsahuje kľúčovú zákonnú (vyvrátiteľnú) domnienku, ktorá sa uplatní, ak k vyporiadaniu (dohodou ani súdnym rozhodnutím na základe včas podaného návrhu) nedošlo do troch rokov od zániku BSM: pri hnuteľných veciach platí, že sa manželia vyporiadali podľa skutočného stavu užívania – teda každý z nich sa stáva výlučným vlastníkom vecí, ktoré pre potrebu seba, rodiny a domácnosti fakticky užíva ako vlastník; pri ostatných hnuteľných veciach a pri nehnuteľnostiach nastupuje domnienka vzniku podielového spoluvlastníctva s rovnakými podielmi oboch bývalých manželov, a analogicky sa táto domnienka uplatní aj na ostatné spoločné majetkové práva. Táto domnienka rieši v praxi časté prípady, keď manželia po rozvode dlhodobo nevyporiadajú spoločný majetok formálne, ale fakticky ho už rozdelene užívajú. Odsek 5 rozširuje pôsobnosť tejto domnienky aj na tzv. opomenutý majetok, ktorý sa objaví až po formálnom vyporiadaní BSM (dohodou alebo rozhodnutím súdu) a nebol v ňom zahrnutý – aj naň sa použije rovnaký domnienkový režim podľa odseku 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/205/2022](https://obcan.justice.sk/content/public/item/2949a9ec-2a52-46db-8db1-1621741fc065) — 14. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-205-2022.md)
+  > „Z obsahu spisu dovolací súd zistil, že k zániku bezpodielového vlastníctva strán sporu došlo dňom 12. januára 2016 (deň právoplatnosti rozsudku o rozvode ich manželstva). Ak žalobkyňa navrhla uvedenú sumu k vyporiadaniu najskôr 09. septembra 2020, urobila tak v čase, keď ohľadom tohto nároku platila zákonná domnienka daná v § 149 ods. 4 OZ.“
+
 ### § 149a
 
 **Doslovné znenie:**
@@ -613,6 +686,23 @@ Ustanovenie stanovuje osobitnú formálnu požiadavku a moment účinnosti pre d
 > Pri vyporiadaní sa vychádza z toho, že podiely oboch manželov sú rovnaké. Každý z manželov je oprávnený požadovať, aby sa mu uhradilo, čo zo svojho vynaložil na spoločný majetok, a je povinný nahradiť, čo sa zo spoločného majetku vynaložilo na jeho ostatný majetok. Ďalej sa prihliadne predovšetkým na potreby maloletých detí, na to, ako sa každý z manželov staral o rodinu, a na to, ako sa zaslúžil o nadobudnutie a udržanie spoločných vecí. Pri určení miery pričinenia treba vziať tiež zreteľ na starostlivosť o deti a na obstarávanie spoločnej domácnosti.
 
 Toto ustanovenie obsahuje hmotnoprávne zásady, podľa ktorých sa vykonáva vyporiadanie BSM (dohodou aj súdnym rozhodnutím podľa § 149). Východiskovým bodom je vyvrátiteľná domnienka rovnosti podielov oboch manželov na spoločnom majetku, ktorá zodpovedá bezpodielovej povahe spoluvlastníctva počas trvania manželstva. Zákon ďalej priznáva každému z manželov nárok na vysporiadanie tzv. vnosov a výnosov medzi spoločným a výlučným majetkom: právo na náhradu toho, čo zo svojho výlučného majetku vynaložil v prospech spoločného majetku, a súčasne povinnosť nahradiť, čo bolo naopak zo spoločného majetku vynaložené v prospech jeho výlučného majetku. Pri určovaní konkrétneho výsledku vyporiadania (najmä pri odchýlke od princípu rovnosti podielov) zákon ukladá prihliadnuť predovšetkým na potreby maloletých detí, na starostlivosť každého z manželov o rodinu a na mieru pričinenia sa o nadobudnutie a udržanie spoločného majetku, pričom výslovne zdôrazňuje, že aj starostlivosť o deti a obstarávanie domácnosti (teda neekonomický, no rovnako hodnotný príspevok) sa musí zohľadniť pri určení miery pričinenia – týmto zákon zabraňuje diskriminácii manžela, ktorý sa venoval najmä starostlivosti o rodinu na úkor zárobkovej činnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/211/2022](https://obcan.justice.sk/content/public/item/ffc32791-de67-4787-ab0a-281eb983ae2f) — 29. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-211-2022.md)
+  > „Vyporiadanie BSM podľa § 150 Občianskeho zákonníka pozostáva jednak zo stránky kvalitatívnej, t. j. usporiadania vlastníctva k jednotlivým veciam patriacim do BSM, jednak zo stránky kvantitatívnej, ktorá sa týka jednotlivých hodnôt účastníkov - bývalých manželov. Predmetom vyporiadania BSM je všetko, čo do tohto spoluvlastníctva patrilo a čo existovalo ku dňu jeho zániku. Vyporiadanie BSM sa vykonáva ako vyporiadanie v tzv. širšom zmysle, to znamená, že do úvahy sa berú a vyporiadavajú aj pohľadávky a dlhy vzniknuté za trvania manželstva účastníkov a ich spoločného hospodárenia.“
+  >
+  > „Základnou zásadou pre vykonanie vyporiadania BSM je, že podiely oboch manželov sú rovnaké (princíp parity). Z tejto zásady však zákon pripúšťa výnimky, ktoré umožňujú podiely určiť aj iným pomerom.“
+- *NS SR* [2Cdo/91/2022](https://obcan.justice.sk/content/public/item/2171da11-ec72-4d2f-82a8-adcde767fc67) — 18. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-91-2022.md)
+  > „Rovnosť podielov (parita) manželov pri vyporiadaní ich bezpodielového spoluvlastníctva vyplýva z § 150 prvá veta Občianskeho zákonníka; pri vyporiadaní sa má vychádzať z princípu, že podiely oboch manželov sú rovnaké. Disparita podielov je odchýlkou od tohto zákonného princípu a spočíva v rozdielnom určení podielov. Disparita podielov sa aplikuje len výnimočne.“
+  >
+  > „Zákon explicitne neupravuje spôsob nerovného vyporiadania, a disparita môže byť tak vyjadrená nie iba percentom, či zlomkom, ale aj prikázaním veci jednému z manželov bez toho, aby bol zaviazaný finančne sa s druhým manželom, pokiaľ ide o túto vec, vyporiadať.“
+  >
+  > „dovolací súd dodáva, že prevažne ide o prípady, kedy sa jeden z manželov vôbec nestaral o potreby rodiny a vôbec nepracoval.“
+- *NS SR* [9Cdo/208/2022](https://obcan.justice.sk/content/public/item/4e8958e0-4052-471e-966c-0a53fcffffbe) — 25. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-208-2022.md)
+  > „Uvedená zvláštnosť sa prejavuje v tom, že konanie o vyporiadanie BSM je síce možné začať iba na základe žaloby, avšak toto konanie predstavuje výnimku zo všeobecnej zásady ne ultra petitum, teda súd nie je viazaný žalobným návrhom.“
+  >
+  > „Súd vykoná vyporiadanie podľa svojej úvahy v zmysle zásad vyplývajúcich z § 150 OZ. Navrhovaným spôsobom vyporiadania, najmä z hľadiska toho, ako treba vyporiadanie vykonať, komu majú byť prikázané jednotlivé časti spoločného majetku a ocenením vecí, súd nie je viazaný.“
 
 ### § 151
 

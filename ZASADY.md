@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [40/1964 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1964/40/)
 
-Vyťažených bolo 28 judikatúrnych téz z 27 miestnych rozhodnutí.
+Vyťažených bolo 70 judikatúrnych téz z 66 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -21,12 +21,248 @@ Vyťažených bolo 28 judikatúrnych téz z 27 miestnych rozhodnutí.
 - *NS SR* [2Cdo/188/2021](judikatura/NS-SR-2Cdo-188-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/e65e6cd9-4f18-4da3-bb76-406351a80354)) — 26. 10. 2023, uznesenie, citovaná pasáž
   > „Dovolací súd v tejto súvislosti poznamenáva, že vychádzajúc z § 11 OZ peňažný nárok na náhradu nemajetkovej ujmy predstavuje nárok za zásah do osobnosti fyzickej osoby, ktorá má právo na ochranu svojej osobnosti, najmä života a zdravia, občianskej cti a ľudskej dôstojnosti, ako aj súkromia, svojho mena a prejavov osobnej povahy. Logickým výkladom § 11 OZ je potrebné dospieť k záveru, že právo na ochranu osobnosti predstavuje právo vzťahujúce sa k tej ktorej individuálnej fyzickej osobe, na to nadväzujúci nárok na náhradu nemajetkovej ujmy v peniazoch predstavuje individuálny nárok konkrétnej fyzickej osoby. Preto súdom priznaný nárok na náhradu nemajetkovej ujmy nie je len nárokom jedinečným individuálne určeným na základe okolností prípadu, ale individuálne určeným aj vo vzťahu ku konkrétnej osobe.“
 
-### [§ 13](01-chapter.md)
+### [§ 18](01-chapter.md)
 
-- *NS SR* [2Cdo/152/2024](judikatura/NS-SR-2Cdo-152-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/bf9c6dbf-c25a-4630-83f0-de7aeae8804e)) — 30. 4. 2026, rozsudok, citovaná pasáž
-  > „Zákon neposkytuje ochranu proti akémukoľvek zásahu, ale len proti takému zásahu, ktorý je neoprávnený, a ktorý je spôsobilý privodiť ujmu fyzickej osobe z hľadiska jej postavenia v spoločnosti. K vzniku občianskoprávnych sankcií za nemajetkovú ujmu spôsobenú zásahom do osobnosti fyzickej osoby podľa § 13 Občianskeho zákonníka tak musí byť ako predpoklad zodpovednosti splnená podmienka existencie zásahu objektívne spôsobilého vyvolať nemajetkovú ujmu spočívajúcu buď v porušení alebo len ohrození osobnosti fyzickej osoby v jej fyzickej a morálnej integrite, tento zásah musí byť neoprávnený (protiprávny) a musí tu byť zistená existencia príčinnej súvislosti medzi týmto zásahom a neoprávnenosť (nezákonnosťou) zásahu. Nenaplnenie ktoréhokoľvek z týchto predpokladov vylučuje možnosť nástupu sankcií podľa ustanovenia § 13 Občianskeho zákonníka.“
+- *NS SR* [3Obdo/52/2023](judikatura/NS-SR-3Obdo-52-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d5213213-e064-45d8-87e2-1f6b03c85069)) — 29. 1. 2025, uznesenie, citovaná pasáž
+  > „V zmysle § 21 ods. 1 zákona č. 523/2004 Z. z. v ktoromkoľvek znení platí, že rozpočtová organizácia je právnickou osobou, pričom preddavková organizácia ňou v zmysle § 22 ods. 2 zákona č. 523/2004 Z. z. v ktoromkoľvek znení nie je. Z uvedeného možno vyvodiť, že žalovaný nemá právnu subjektivitu, teda spôsobilosť na práva a povinnosti, ktorú pri právnických osobách možno vyvodiť z § 18 ods. 1 zákona č. 40/1964 Zb. Občiansky zákonník v znení neskorších predpisov“
+  >
+  > „Ustanovenie § 61 CSP však ustanovuje výnimku z pravidla, že stranou sporu ako subjektom procesného práva je subjekt hmotného práva ako subjekt s právnou subjektivitou.“
+
+### [§ 23](01-chapter.md)
+
+- *NS SR* [10Sžr/118/2012](judikatura/NS-SR-10Sžr-118-2012.md) ([plný text](https://www.nsud.sk/data/att/b8a/664115.3ade97.pdf)) — 13. 2. 2013, rozsudok, citovaná pasáž
+  > „Právny vzťah zastúpenia, pokiaľ ide o dôvody jeho vzniku, vzniká buď priamo zo zákona, na základe rozhodnutia súdu alebo iného orgánu, alebo na základe zmluvy. Podľa toho rozlišujeme: 1. zákonné zastúpenie, ktoré vzniklo priamo zo zákona alebo na základe rozhodnutia súdu či iného štátneho orgánu, 2. zmluvné zastúpenie (splnomocnenie). Pri zmluvnom zastúpení rozlišujeme: a) zmluvu, ktorou sa zakladá právny vzťah zastúpenia. Občiansky zákonník nazýva takúto zmluvu dohodou o plnomocenstve (§ 23).“
+  >
+  > „b) právny vzťah zastúpenia ako vzťah medzi zástupcom a zastúpeným, ktorý je daný predmetom a obsahom (vzájomnými právami a povinnosťami) zastúpenia; c) plnomocenstvo ako osvedčenie o existencii právneho vzťahu zastúpenia.“
+
+### [§ 31](01-chapter.md)
+
+- *NS SR* [5Cdo/44/2025](judikatura/NS-SR-5Cdo-44-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/250237d7-befb-485a-b29f-fe0930e813ed)) — 26. 2. 2026, uznesenie, citovaná pasáž
+  > „Takéto plnomocenstvo, keďže sa malo týkať písomného právneho úkonu, t. j. písomne realizovanej ponuky na realizáciu predkupného práva k nehnuteľnostiam, muselo mať v zmysle § 31 OZ písomnú formu.“
+- *NS SR* [5Obdo/57/2019](judikatura/NS-SR-5Obdo-57-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/8b22924c-022c-4309-bdab-19f37d8466db)) — 22. 10. 2019, uznesenie, citovaná pasáž
+  > „V zmysle citovaného ust. § 31 ods. 1 OZ je pre platnosť plnomocenstva rozhodujúce vymedzenie rozsahu splnomocnencovho oprávnenia konať za splnomocniteľa.“
+  >
+  > „Citované ustanovenie síce uvádza, že právne úkony právnickej osoby vo všetkých veciach robia štatutárne orgány, avšak táto konštrukcia je použitá práve pre vymedzenie univerzálneho oprávnenia konať v mene právnickej osoby a nepredstavuje preto obmedzenie, resp. vylúčenie zastúpenia právnickej osoby.“
+  >
+  > „Z hľadiska osoby splnomocnenca, základné požiadavky na jeho osobu ako zástupcu vyplývajú zo spoločnej úpravy zastúpenia, pričom splnomocnencom nemôže byť osoba, ktorá nie je sama spôsobilá na právny úkon, o ktorý ide, ani osoba, ktorej záujmy sú v rozpore so záujmami splnomocniteľa (§ 22 ods. 2 OZ).“
+
+### [§ 33b](01-chapter.md)
+
+- *NS SR* [1Cdo/207/2022](judikatura/NS-SR-1Cdo-207-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/9f49cde6-4952-49db-86f8-49b172c4d838)) — 30. 4. 2024, rozsudok, citovaná pasáž
+  > „Je zrejmé, že pri predaji nehnuteľností dochádza k viacerým právnym úkonom v rôznom čase. Vykonaním každého z týchto právnych úkonov samostatne v zmysle § 33b ods. 1 písm. a) Občianskeho zákonníka zaniká plnomocenstvo na tento konkrétny právny úkon, aj keď ide o spoločné plnomocenstvo na neurčitý počet právnych úkonov týkajúcich sa toho istého cieľa vymedzeného v plnomocenstve (predaj nehnuteľností a s tým súvisiace úkony). Teda podpisom kúpnej zmluvy zaniklo plnomocenstvo na podpis kúpnej zmluvy a prevzatím kúpnej ceny zaniklo plnomocenstvo na prevzatie kúpnej ceny.“
+- *NSS SR* [1Svk/64/2022](judikatura/NSS-SR-1Svk-64-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/bca6cff6-9645-43d2-ba59-63aadd495049)) — 29. 2. 2024, rozsudok, citovaná pasáž
+  > „Podľa kasačného súdu predmetné plnomocenstvo už bolo konzumované tým, že na jeho podklade bola uzatvorená jednak kúpna zmluva (12.12.2011) ako i vyhotovený návrh na vklad (24.1.2012). Samotná skutočnosť, že do smrti predávajúceho ešte nebol formálne doručený návrh na vklad na orgán katastra, nemala žiaden dopad na obsah uvedených právnych úkonov teda kúpnej zmluvy a návrhu na vklad. Fyzicky doručiť v písomnej podobe spísaný návrh na vklad ako i kúpnu zmluvu na orgán katastra (priamo alebo prostredníctvom pošty či iného doručovateľa) môže totiž nielen účastník zmluvy, resp. podávateľ návrhu na vklad ale ktorákoľvek iná nimi poverená osoba.“
+- *NSS SR* [8Sfk/26/2023](judikatura/NSS-SR-8Sfk-26-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/ef714d83-3f50-4b2c-93c1-ffca5bb48be6)) — 25. 9. 2024, rozsudok, citovaná pasáž
+  > „Navyše kasačný súd dodáva, že podľa odbornej literatúry“
+  >
+  > „ako aj podľa rozhodovacej činnosti Najvyššieho súdu Slovenskej republiky (rozhodnutie sp. zn. 3 MCdo 18/2009 zo dňa 21. októbra 2010) je potrebné rozlišovať medzi ukončením dohody o zastúpení (titulu pre zastúpenie) a ukončením splnomocnenia/plnomocenstva (plnej moci).“
+
+### [§ 34](01-chapter.md)
+
+- *NS SR* [7CdoPr/7/2025](judikatura/NS-SR-7CdoPr-7-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/23b28a8f-c9e5-4f40-aed9-9bed47b7291f)) — 30. 6. 2025, rozsudok, citovaná pasáž
+  > „I keď súd v konaní o žalobe na určenie neplatnosti výpovede danej z dôvodu podľa § 63 ods. 1 písm. b) ZP neskúma platnosť rozhodnutia zamestnávateľa o organizačnej zmene [také rozhodnutie nie je právnym úkonom v zmysle § 34 Občianskeho zákonníka (platí tu subsidiárna pôsobnosť Občianskeho zákonníka)], ale iba skutočnosťou (faktickým úkonom), ktorá je hmotnoprávnym predpokladom pre samotný právny úkon (skončenie pracovného pomeru), zaoberá sa však s ním ako jedným z predpokladov, ktoré zákon ustanovuje pre platnosť výpovede“
+- *NS SR* [8CdoPr/1/2025](judikatura/NS-SR-8CdoPr-1-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/961b3f22-371f-40f8-9fe7-186cfb3af0b0)) — 28. 5. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd konštatuje, že „Oznámenie o skončení pracovného pomeru“ nemožno považovať za právny úkon v zmysle § 15 Zákonníka práce ani § 34 Občianskeho zákonníka.“
+  >
+  > „V súdenom prípade právnou skutočnosťou na základe, ktorej pracovný pomer skončil bola v zmysle § 59 ods.2 Zákonníka práce právna udalosť - uplynutie pracovného pomeru na dobu určitú.“
+
+### [§ 42a](01-chapter.md)
+
+- *NS SR* [1Cdo/21/2024](judikatura/NS-SR-1Cdo-21-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce)) — 25. 2. 2026, rozsudok, citovaná pasáž
+  > „Veriteľ svoje právo odporovať, ktoré uplatnil pred vyhlásením konkurzu na majetok dlžníka a vedie sa o ňom osobitné súdne konanie odlišné od konania konkurzného, nestráca. Samotné určenie neúčinnosti odporovaného právneho úkonu rovnako nepredstavuje uspokojenie ukrátenej pohľadávky veriteľa-žalobcu a preto ním nemôže prísť k ukráteniu ostatných veriteľov, ktorí prihlásili svoje pohľadávky do konkurzu.“
+  >
+  > „vyhlásenie konkurzu na majetok dlžníka podľa zákona o konkurze a reštrukturalizácii v znení účinnom do 31. decembra 2015 na konanie o odporovacej žalobe podľa § 42a Občianskeho zákonníka smerujúcej proti tretej osobe, s ktorou urobil dlžník pred vyhlásením konkurzu odporovaný právny úkon nemá žiadny vplyv a konajúci súd môže o takejto odporovacej žalobe veriteľa meritórne rozhodnúť.“
+- *NS SR* [6Cdo/49/2024](judikatura/NS-SR-6Cdo-49-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/af238afc-5ee5-4887-aa57-89f7c1fd68c6)) — 28. 10. 2025, uznesenie, citovaná pasáž
+  > „Zásadnou podmienkou odporovateľnosti právneho úkonu v zmysle ustanovenia § 42a ods. 1 OZ je to, že právny úkon ukracuje uspokojenie veriteľovej pohľadávky a že pohľadávka, ktorej uspokojenie bolo ukrátené, je vymáhateľná.“
+- *NS SR* [3Obdo/25/2024](judikatura/NS-SR-3Obdo-25-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/df9e76e7-4014-4528-b3f7-df828d8d4b46)) — 26. 11. 2025, uznesenie, citovaná pasáž
+  > „Súčasťou rozhodovania súdu o návrhu na určenie neplatnosti právneho úkonu nie je rozhodovanie o prípadnej neúčinnosti právneho úkonu, súd ani nemá povinnosť posudzovať neúčinnosť právneho úkonu v zmysle § 42a OZ z úradnej povinnosti. Nešlo preto len o zmenu formulácie petitu zo strany žalobkyne, ale žalobkyňa svojím podaním zmenila právny dôvod podanej žaloby, čím uplatnila odlišný právny nárok.“
+
+### [§ 48](01-chapter.md)
+
+- *NS SR* [8Cdo/43/2023](judikatura/NS-SR-8Cdo-43-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/c9917eee-7087-47dd-b8f8-c35df1b0e903)) — 30. 6. 2025, rozsudok, citovaná pasáž
+  > „Podľa právnej vety rozsudku Najvyššieho súdu Slovenskej republiky z 29. februára 2012, sp. zn. 1Cdo/48/2010 „predpokladom (podmienkou) platnosti a účinnosti hmotnoprávneho úkonu odstúpenia od zmluvy“
+  >
+  > „smerujúceho k právnemu dôsledku podľa § 48 ods. 2 Občianskeho zákonníka, ktorým je zrušenie zmluvy, je, že zmluva, ku ktorej sa odstúpenie vzťahuje, nie je absolútne neplatnou; inak je odstúpenie od zmluvy neplatné pre rozpor so zákonom.“
+- *NS SR* [8Cdo/146/2024](judikatura/NS-SR-8Cdo-146-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/89980d9c-e460-42a2-97cf-3fd7f4aaae4b)) — 25. 2. 2026, uznesenie, citovaná pasáž
+  > „Odstúpenie od zmluvy je jednostranný, adresovaný právny úkon, ktorý sa stáva účinným tým, že dôjde do dispozičnej sféry adresáta. V zmysle § 48 ods. 1 Občianskeho zákonníka možno odstúpiť od zmluvy, len ak je to v Občianskom zákonníku alebo v inom zákone pre konkrétny prípad stanovené, alebo ak bolo odstúpenie dohodnuté medzi účastníkmi zmluvy. Dohoda o odstúpení pritom nemusí byť viazaná na existenciu nejakého dôvodu. Pre odstúpenie od zmluvy tam, kde zmluva bola uzavretá písomne, platí, že aj odstúpenie musí byť písomné; inak zákon pre odstúpenie od zmluvy nevyžaduje žiadnu zvláštnu formu, preto odstúpiť od zmluvy možno písomne aj ústne“
+- *NS SR* [1Sžr/51/2013](judikatura/NS-SR-1Sžr-51-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/b9148568-9e1b-4636-81cf-118bc4ed6832)) — 10. 6. 2014, rozsudok, citovaná pasáž
+  > „katastrálny zákon v poznámke pod 10d/ (v ustanovení § 31b ods. 1 písm. b/) odkazuje na ustanovenie § 48 Občianskeho zákonníka, ktorý v žiadnom prípade nepripúšťa akési „oživenie" zmluvy po tom, čo od nej raz účastníci odstúpili.“
+
+### [§ 52](01-chapter.md)
+
+- *NS SR* [1Ndob/35/2025](judikatura/NS-SR-1Ndob-35-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1dc0e773-2405-42b3-a258-91b95481c0ee)) — 26. 3. 2026, uznesenie, citovaná pasáž
+  > „Z uvedeného preto vyplýva, že v zmysle § 52 ods. 1 Občianskeho zákonníka v znení účinnom do 30. júna 2024 ide o spotrebiteľskú zmluvu, pričom vzťah ňou založený je typickým občianskoprávnym vzťahom, čo vyplýva aj z tretej vety § 52 ods. 2 Občianskeho zákonníka v znení neskorších predpisov, ktorá upravuje pravidlo prednostného použitia Občianskeho zákonníka na právne vzťahy, ktorých účastníkom je spotrebiteľ. To znamená, že ustanoveniami Občianskeho zákonníka sa spravujú aj právne vzťahy založené spotrebiteľskou zmluvou uzatvorenou podľa Obchodného zákonníka, ako aj nároky z nich vzniknuté.“
+
+### [§ 53](02-chapter.md)
+
+- *NS SR* [6Cdo/153/2024](judikatura/NS-SR-6Cdo-153-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/f8ea5d97-4a57-49a0-8c79-0f051357eadf)) — 27. 5. 2026, uznesenie, citovaná pasáž
+  > „Zákon prísne stanovuje kritéria, za akých podmienok môže dôjsť k vyhláseniu predčasnej splatnosti úveru, pričom tieto podmienky musia byť splnené kumulatívne; aj keď vymedzenie konkrétnej splátky pre omeškanie dlžníka, s ktorou veriteľ zvažuje uplatnenie práva zosplatniť úver v upozornení (výzve) na zosplatnenie dlhu neukladá zákonné ustanovenie § 53 ods. 9 a § 565 OZ expressis verbis, ide o bezpodmienečnú náležitosť takejto výzvy. Požiadavka na také vymedzenie vyplýva z účelu predmetného upozornenia (výzvy), ktorým je informovať spotrebiteľa o tom, s ktorou splátkou je v omeškaní a zároveň pre omeškanie, s ktorou splátkou veriteľ zvažuje uplatnenie práva predčasne zosplatniť úver/dlh.“
+
+### [§ 106](02-chapter.md)
+
 - *NS SR* [1VCdo/9/2025](judikatura/NS-SR-1VCdo-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b)) — 12. 5. 2026, uznesenie, citovaná pasáž
-  > „Pri nárokoch na náhradu nemajetkovej ujmy pozostalých po obetiach dopravných nehôd podľa § 13 ods. 2 Občianskeho zákonníka uplatnených podľa § 15 ods. 1 zákona č. 381/2001 Z. z. o povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla v znení účinnom do 31.07.2024, priamo poškodeným proti poisťovateľovi, začína premlčacia doba plynúť v zmysle § 104 Občianskeho zákonníka rok po poistnej udalosti.“
+  > „Veľký senát preto dospel k záveru, že až na základe novelizácie zákona č. 381/2001 Z.z. zákonom č. 177/2024 Z.z. s účinnosťou od 01. 08. 2024, je potrebné ustanovenie § 15 ods. 3 tohto zákona, podľa ktorého na premlčanie nároku na náhradu škody vrátane inej ujmy proti poisťovateľovi platí rovnaká úprava ako na premlčanie nároku proti osobe, ktorá škodu vrátane inej ujmy spôsobila, vykladať tak, že touto rovnakou úpravou premlčania je ustanovenie § 106 OZ. Z uvedeného a contrario vyplýva, že ustanovenie § 15 ods. 2 ZoPZP v znení účinnom do 31. 07. 2024 je potrebné vykladať tak, že rovnaká úprava premlčania nároku proti poisťovateľovi a proti osobe, ktorá škodu spôsobila, sa vzťahuje len na nárok na náhradu škody a nie aj na nárok na náhradu nemajetkovej ujmy.“
+
+### [§ 107](02-chapter.md)
+
+- *NS SR* [2Cdo/95/2022](judikatura/NS-SR-2Cdo-95-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/812a47ac-ba94-43cc-ad77-e57b5cf6476d)) — 19. 3. 2025, rozsudok, citovaná pasáž
+  > „V uvedenom smere pri určení začiatku plynutia subjektívnej premlčacej lehoty vychádzal zo skutočnej, teda nielen predpokladanej vedomosti oprávnenej osoby o všetkých skutkových okolnostiach odôvodňujúcich záver, že došlo k bezdôvodnému obohateniu“
+  >
+  > „bolo neprípustné vyžadovať od žalobkyne ako spotrebiteľky podanie žaloby v lehote troch rokov od momentu, keď došlo k bezdôvodnému obohateniu, ale je potrebné vzhľadom úmyselnú povahu konania dodávateľa vychádzať z desaťročnej lehoty odo dňa, keď k bezdôvodnému obohateniu došlo.“
+  >
+  > „Odvolacím súdom prezentované názory boli plne súladné aj s rozsudkom Súdneho dvora EÚ vydaného dňa 22. apríla 2021 vo veci LH proti Profi Credit Slovakia s.r.o. (C-485/19).“
+
+### [§ 121](02-chapter.md)
+
+- *NS SR* [2Cdo/146/2023](judikatura/NS-SR-2Cdo-146-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/1a16e777-b606-485e-918a-b24e5e37bffb)) — 27. 8. 2025, rozsudok, citovaná pasáž
+  > „Kým úrok je v občianskoprávnej úprave spojený predovšetkým s právnou úpravou zmluvy o pôžičke (§ 657 Občianskeho zákonníka) a zmluvy o vklade (§ 778 a nasl. Občianskeho zákonníka) a vníma sa ako odplata za užívanie peňazí, úrok z omeškania ustanovenia Občianskeho zákonníka o zmluvných typoch (záväzkové právo, druhá hlava) vôbec neupravujú. Úrok z omeškania je upravený ako sankcia vo všeobecných ustanoveniach záväzkového práva a má dopad na všetky záväzky, pri plnení ktorých došlo k omeškaniu dlžníka. Spoločne nachádzajú svoje miesto (bez zákonnej definície) v § 121 ods. 3 Občianskeho zákonníka ako príslušenstvo pohľadávky (spolu s poplatkom z omeškania a nákladmi spojenými s jej uplatnením).“
+  >
+  > „Aj z uvedeného je zrejmé, že úrok a úrok z omeškania sú odlišnými právnymi inštitútmi; inak povedané úrok nerovná sa úrok z omeškania a naopak.“
+- *NS SR* [8Cdo/257/2019](judikatura/NS-SR-8Cdo-257-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/63954115-99ac-46cd-a9f8-7b411a3900a5)) — 30. 3. 2022, uznesenie, citovaná pasáž
+  > „Zmluvne dohodnutý úrok aj úrok z omeškania sú podľa názoru dovolacieho súdu v zmysle § 121 ods. 3 Občianskeho zákonníka súčasťou príslušenstva pohľadávky. Toto ustanovenie však nie je možné interpretovať tak, že by neexistoval nárok na úrok z omeškania z príslušenstva, nakoľko nárok na úrok z omeškania nie je upravený ustanovením § 121 ods. 3 Občianskeho zákonníka, ale ustanovením § 517 ods. 2 Občianskeho zákonníka, ktoré neviaže úrok z omeškania na istinu, resp. na „pohľadávku“, ale na „omeškanie s plnením peňažného dlhu“. Pod pojem „dlh“ je z pohľadu dovolacieho súdu nutné zahrnúť aj nezaplatený zmluvný úrok, preto v prípade omeškania dlžníka patrí veriteľovi úrok z omeškania aj z takéhoto dlhu.“
+
+### [§ 126](02-chapter.md)
+
+- *NS SR* [8Cdo/34/2023](judikatura/NS-SR-8Cdo-34-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/befc6c16-1cc2-4d6c-b99b-289c0b5262e3)) — 25. 9. 2024, rozsudok, citovaná pasáž
+  > „Vo veci sp. zn. 7Cdo/297/2021 išlo o vyriešenie otázky vlastníctva určitej plochy, ktorej vlastníctvo bolo sporné medzi vlastníkmi dvoch susediacich pozemkov.“
+  >
+  > „Najvyšší súd konštatoval nesprávnosť právneho posúdenia žalobou uplatneného nároku, keďže vo veci bolo potrebné aplikovať § 135c Občianskeho zákonníka a nie § 126 Občianskeho zákonníka.“
+
+### [§ 133](02-chapter.md)
+
+- *NS SR* [7Cdo/215/2017](judikatura/NS-SR-7Cdo-215-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/bedd27a7-8df9-4c6c-a092-a18b3665225c)) — 30. 9. 2019, uznesenie, citovaná pasáž
+  > „V uvedenej súvislosti dovolací súd uvádza, že pokiaľ už v čase uzavretia kúpnej zmluvy platila jasná právna úprava spôsobu nadobúdania vlastníckeho práva k nehnuteľnostiam obsiahnutá v § 133 ods. 2 Občianskeho zákonníka, podľa znenia ktorého „ak sa prevádza nehnuteľná vec na základe zmluvy, vlastníctvo sa nadobúda vkladom do katastra nehnuteľností podľa osobitných predpisov (zák. č. 162/1995 Z. z.)“, tak nemohol byť žalobca pri nadobúdaní vlastníckeho práva k nehnuteľnosti špecifikovanej v petite žaloby dobromyseľný.“
+
+### [§ 139](02-chapter.md)
+
+- *NSS SR* [3Svk/57/2022](judikatura/NSS-SR-3Svk-57-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/561b308e-804a-42b0-917f-89fb62ab7122)) — 27. 2. 2024, rozsudok, citovaná pasáž
+  > „Porušenie princípov rozhodovania spoluvlastníkov pri hospodárení so spoločnou vecou sa podľa § 139 ods. 2 Občianskeho zákonníka pritom považuje za dôvod absolútnej neplatnosti právneho úkonu - na takýto úkon sa preto neprihliada“
+  >
+  > „Medzi sťažovateľkou a žalovaným pritom nebolo sporné, že súhlas s realizáciou stavby na spoločnom pozemku (v podielovom spoluvlastníctve) je rozhodovaním o hospodárení so spoločnou vecou. K takémuto výkladu sa prikláňa aj kasačný súd.“
+  >
+  > „Práve naopak, bez rozhodnutia väčšiny spoluvlastníkov sa na ich prípadný súhlas nemohlo prihliadať a ten ani nebol spôsobilý vytvárať práva a povinnosti na strane tretích subjektov.“
+
+### [§ 140](02-chapter.md)
+
+- *NS SR* [7Cdo/178/2023](judikatura/NS-SR-7Cdo-178-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8ada0393-965f-4a7c-8428-d7bdd883a1d8)) — 28. 8. 2025, rozsudok, citovaná pasáž
+  > „Toto ustanovenie upravuje zákonné predkupné právo podielových spoluvlastníkov. Jeho podstatou je povinnosť podielového spoluvlastníka, ktorý sa rozhodne previesť svoj podiel, ponúknuť ho najprv ostatným podielovým spoluvlastníkom ako oprávneným z predkupného práva. Zákonné predkupné právo obmedzuje podielového spoluvlastníka pri nakladaní s jeho podielom, s ktorým inak môže, a to aj bez súhlasu ostatných spoluvlastníkov, voľne disponovať.“
+  >
+  > „Dovolací súd je s poukazom na okolnosti danej veci názoru, že ak došlo k darovaniu v rozpore s predkupným právom, opomenutý spoluvlastník sa môže domáhať ochrany svojho práva aj žalobou na nahradenie prejavu vôle na uzavretie kúpnej zmluvy, pričom by išlo o odplatný prevod za obvyklú cenu.“
+- *NSS SR* [1Svk/4/2024](judikatura/NSS-SR-1Svk-4-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b8b65078-ff5f-47b8-80df-55362c4ed5c6)) — 18. 12. 2025, rozsudok, citovaná pasáž
+  > „Pre úplnosť kasačný súd dodáva, že judikatórne bola ako náležitý druh žaloby podávaný v súvislosti s porušením predkupného práva spoluvlastníka vyhodnotená žaloba na určenie neplatnosti zmluvy podľa § 137 písm. d) CSP s tým, že zákonné zmocnenie na podanie takejto žaloby je implicitne dané § 40a v spojení s § 140 Občianskeho zákonníka“
+  >
+  > „pre riadne splnenie ponukovej povinnosti spojenej s predkupným právom podielového spoluvlastníka podľa § 140 Občianskeho zákonníka je nutné (ak sa nejedná o spoločnú nehnuteľnosť), aby podielový spoluvlastník vo výzve adresovanej ostatným podielovým spoluvlastníkom nehnuteľnosti“
+  >
+  > „uviedol výšku kúpnej ceny spoluvlastníckeho podielu, ktorý zamýšľa scudziť, a to osobitne pri každej jednotlivej nehnuteľnosti.“
+
+### [§ 143](02-chapter.md)
+
+- *NS SR* [5Cdo/205/2018](judikatura/NS-SR-5Cdo-205-2018.md) ([plný text](https://www.nsud.sk/data/att/5d6/504734.995ee6.pdf)) — 25. 2. 2021, rozsudok, citovaná pasáž
+  > „V ustanovení § 143 OZ sú v závislosti od povahy nadobúdacieho úkonu určené veci, ktoré sú vyňaté z bezpodielového spoluvlastníctva napriek tomu, že boli nadobudnuté za trvania manželstva. Sú nimi veci získané darom, dedením a vydaním v rámci predpisov o reštitúcii majetku len jednému z manželov. Ak jeden z manželov nadobudol do svojho vlastníctva majetok s povinnosťou vyplatiť dedičské podiely iných dedičov a tieto podiely boli za trvania manželstva zaplatené zo spoločných prostriedkov oboch manželov, predstavujú takto vyplatené podiely náklady vynaložené zo spoločného majetku na majetok jedného z manželov.“
+- *NS SR* [8Cdo/196/2018](judikatura/NS-SR-8Cdo-196-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/6bca2999-3168-4547-a49d-5cc016f5facb)) — 28. 1. 2020, rozsudok, citovaná pasáž
+  > „Obchodný zákonník však nevylučuje obchodný podiel z masy BSM a ani rozsah BSM nijako nemodifikuje tak, ako je vymedzený v § 143 OZ, nevylučuje, že obchodný podiel ako majetková hodnota do BSM patrí.“
+  >
+  > „S poukazom na uvedené podľa názoru najvyššieho súdu pri vymedzení rozsahu a obsahu BSM nemožno vychádzať len z jazykového výkladu, ale pojem vec je potrebné chápať pre účely BSM extenzívnejšie a to vo význame pojmu majetok (čl. 20 Ústavy SR pojednáva o práve vlastniť majetok, pojem majetok je uvedený aj v § 150 OZ pri pravidlách vyporiadania BSM) a to akýkoľvek oceniteľný peniazmi, čo zodpovedá spravodlivému a rozumnému vyporiadaniu BSM.“
+
+### [§ 149](02-chapter.md)
+
+- *NS SR* [5Cdo/205/2022](judikatura/NS-SR-5Cdo-205-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/2949a9ec-2a52-46db-8db1-1621741fc065)) — 14. 12. 2023, uznesenie, citovaná pasáž
+  > „Z obsahu spisu dovolací súd zistil, že k zániku bezpodielového vlastníctva strán sporu došlo dňom 12. januára 2016 (deň právoplatnosti rozsudku o rozvode ich manželstva). Ak žalobkyňa navrhla uvedenú sumu k vyporiadaniu najskôr 09. septembra 2020, urobila tak v čase, keď ohľadom tohto nároku platila zákonná domnienka daná v § 149 ods. 4 OZ.“
+
+### [§ 150](02-chapter.md)
+
+- *NS SR* [1Cdo/211/2022](judikatura/NS-SR-1Cdo-211-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/ffc32791-de67-4787-ab0a-281eb983ae2f)) — 29. 5. 2024, uznesenie, citovaná pasáž
+  > „Vyporiadanie BSM podľa § 150 Občianskeho zákonníka pozostáva jednak zo stránky kvalitatívnej, t. j. usporiadania vlastníctva k jednotlivým veciam patriacim do BSM, jednak zo stránky kvantitatívnej, ktorá sa týka jednotlivých hodnôt účastníkov - bývalých manželov. Predmetom vyporiadania BSM je všetko, čo do tohto spoluvlastníctva patrilo a čo existovalo ku dňu jeho zániku. Vyporiadanie BSM sa vykonáva ako vyporiadanie v tzv. širšom zmysle, to znamená, že do úvahy sa berú a vyporiadavajú aj pohľadávky a dlhy vzniknuté za trvania manželstva účastníkov a ich spoločného hospodárenia.“
+  >
+  > „Základnou zásadou pre vykonanie vyporiadania BSM je, že podiely oboch manželov sú rovnaké (princíp parity). Z tejto zásady však zákon pripúšťa výnimky, ktoré umožňujú podiely určiť aj iným pomerom.“
+- *NS SR* [2Cdo/91/2022](judikatura/NS-SR-2Cdo-91-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/2171da11-ec72-4d2f-82a8-adcde767fc67)) — 18. 12. 2024, uznesenie, citovaná pasáž
+  > „Rovnosť podielov (parita) manželov pri vyporiadaní ich bezpodielového spoluvlastníctva vyplýva z § 150 prvá veta Občianskeho zákonníka; pri vyporiadaní sa má vychádzať z princípu, že podiely oboch manželov sú rovnaké. Disparita podielov je odchýlkou od tohto zákonného princípu a spočíva v rozdielnom určení podielov. Disparita podielov sa aplikuje len výnimočne.“
+  >
+  > „Zákon explicitne neupravuje spôsob nerovného vyporiadania, a disparita môže byť tak vyjadrená nie iba percentom, či zlomkom, ale aj prikázaním veci jednému z manželov bez toho, aby bol zaviazaný finančne sa s druhým manželom, pokiaľ ide o túto vec, vyporiadať.“
+  >
+  > „dovolací súd dodáva, že prevažne ide o prípady, kedy sa jeden z manželov vôbec nestaral o potreby rodiny a vôbec nepracoval.“
+- *NS SR* [9Cdo/208/2022](judikatura/NS-SR-9Cdo-208-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/4e8958e0-4052-471e-966c-0a53fcffffbe)) — 25. 1. 2024, uznesenie, citovaná pasáž
+  > „Uvedená zvláštnosť sa prejavuje v tom, že konanie o vyporiadanie BSM je síce možné začať iba na základe žaloby, avšak toto konanie predstavuje výnimku zo všeobecnej zásady ne ultra petitum, teda súd nie je viazaný žalobným návrhom.“
+  >
+  > „Súd vykoná vyporiadanie podľa svojej úvahy v zmysle zásad vyplývajúcich z § 150 OZ. Navrhovaným spôsobom vyporiadania, najmä z hľadiska toho, ako treba vyporiadanie vykonať, komu majú byť prikázané jednotlivé časti spoločného majetku a ocenením vecí, súd nie je viazaný.“
+
+### [§ 151o](03-chapter.md)
+
+- *NS SR* [5Cdo/1/2025](judikatura/NS-SR-5Cdo-1-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/caaf9f42-5611-4c15-bb1b-a713e9d3b586)) — 18. 12. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd uvádza, že jednou z podmienok na zriadenie vecného bremena spočívajúceho v práve cesty je, že prístup vlastníka k stavbe nemožno zabezpečiť inak. Nevyhnutnú cestu možno zriadiť len vtedy, ak nemožno prístup zabezpečiť inak, teda najmä zmluvne. Prístup musí byť zabezpečený k verejnej ceste (napr. k ceste, miestnej či účelovej komunikácii).“
+  >
+  > „Podmienka, že prístup vlastníka stavby nemožno zabezpečiť inak, nie je splnená, ak vlastník priľahlého pozemku, ktorý má slúžiť ako cesta, ponúkol vlastníkovi stavby, že mu pozemok alebo jeho časť odpredá, alebo že mu zriadi vecné bremeno zmluvou, a to za obvyklú cenu (pozri R 32/2006).“
+- *NS SR* [8Cdo/157/2024](judikatura/NS-SR-8Cdo-157-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/6d66afb4-aa3c-4083-b512-a351c5d15a6f)) — 8. 9. 2025, uznesenie, citovaná pasáž
+  > „Pri posudzovaní opodstatnenosti žaloby o zriadenie vecného bremena spočívajúceho v práve cesty vlastníka stavby (žalobcu) cez priľahlý pozemok vo vlastníctve žalovaného treba mať za to, že o prípad, v ktorom „prístup vlastníka k stavbe nemožno zabezpečiť inak", nejde vtedy, keď žalovaný ponúkol žalobcovi prevod vlastníctva pozemku (resp. jeho časti) alebo zmluvné zriadenie vecného bremena „in rem" spočívajúceho v práve cesty. Ak však žalovaný ponúkol žalobcovi zriadenie práva cesty (len) nájomnou zmluvou, ide o prípad, na ktorý sa vzťahuje § 151o ods. 3 Občianskeho zákonníka“
+
+### [§ 415](03-chapter.md)
+
+- *NS SR* [6Cdo/76/2024](judikatura/NS-SR-6Cdo-76-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0b8ba16a-5948-4809-8f3a-dc9d037959a0)) — 31. 3. 2026, uznesenie, citovaná pasáž
+  > „Súdna prax využíva ustanovenie § 415 OZ na objektivizovanie zodpovednosti za škodu podľa § 420 OZ v tých prípadoch, ak nemožno zistiť, akú konkrétnu povinnosť vlastne škodca porušil. Použitie ustanovenia § 415 OZ (tzv. generálna prevencia) prichádza preto do úvahy len v prípadoch, ak nie je konkrétna právna úprava vzťahujúca sa na konanie, ktorého protiprávnosť sa posudzuje (napr. R 16/1980, R 5/1981, R 12/1986, R 9/1992).“
+
+### [§ 451](03-chapter.md)
+
+- *NS SR* [3Cdo/67/2025](judikatura/NS-SR-3Cdo-67-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/074f9bc0-8faf-4690-954c-08ae6c8d3471)) — 29. 4. 2026, uznesenie, citovaná pasáž
+  > „Dovolací súd zároveň poukazuje na rozsudok Najvyššieho súdu SR z 30. 6. 2010, sp. zn. 4Cdo/46/2009, podľa ktorého „ v ustanovení § 451 Občianskeho zákonníka je bezdôvodné obohatenie vymedzené predovšetkým ako záväzok, z ktorého vzniká tomu, kto sa obohatil, povinnosť vydať všetko, o čo sa bezdôvodne obohatil, a oproti tomu vzniká i právo toho, na úkor ktorého k obohateniu došlo, požadovať vydanie toho, o čo sa druhý zo subjektov tohto záväzku obohatil. V ustanovení § 457 OZ je upravený osobitný spôsob vydania predmetu obohatenia, ak zmluva, podľa ktorej si strany vzájomne plnili, bola neplatná alebo zrušená. Ak plnila podľa zmluvy len jedna strana, ustanovenie § 457 sa neuplatní; v takomto prípade sa povinnosť vydať plnenie z neplatnej alebo zrušenej zmluvy riadi ustanovením § 451 OZ.“
+- *NS SR* [4Obdo/11/2023](judikatura/NS-SR-4Obdo-11-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/6e4f09f9-c428-45dd-b361-bcc73e65b1d6)) — 22. 8. 2024, uznesenie, citovaná pasáž
+  > „Na margo námietky žalobcu o použití Občianskeho zákonníka dovolací súd uvádza, že jeho použitie vyplýva z ustanovenia § 1 ods. 2 ObchZ, podľa ktorého právne vzťahy uvedené v odseku 1 sa spravujú ustanoveniami tohto zákona. Ak niektoré otázky nemožno riešiť podľa týchto ustanovení, riešia sa podľa predpisov občianskeho práva. Ak ich nemožno riešiť ani podľa týchto predpisov, posúdia sa podľa obchodných zvyklostí, a ak ich niet, podľa zásad, na ktorých spočíva tento zákon. Uvedené znamená, že pokiaľ Obchodný zákonník inštitút bezdôvodného obohatenia neupravuje, odvolací súd v súlade s citovaným ustanovením použil Občiansky zákonník, ktorého právna úprava vytvára pre obchodné právo všeobecný a subsidiárny (podporný) základ; ide teda o vzťah osobitného predpisu (Obchodný zákonník) a všeobecného predpisu (Občiansky zákonník).“
+
+### [§ 457](04-chapter.md)
+
+- *NS SR* [7Cdo/245/2022](judikatura/NS-SR-7Cdo-245-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/b9c55088-b62a-4b5c-a7d1-7bfc3e39b4c2)) — 28. 2. 2024, uznesenie, citovaná pasáž
+  > „Dovolací súd poukazuje na právnu vetu uznesenia Veľkého senátu občianskoprávneho kolégia Najvyššieho súdu Slovenskej republiky z 17. októbra 2022 sp. zn. 1VCdo/3/2022 podľa ktorej:“
+  >
+  > „Z absolútne neplatnej kúpnej zmluvy, z ktorej si zmluvné strany vzájomne plnili (predávajúci prevzal aspoň časť kúpnej ceny a kupujúci bol zapísaný ako vlastník), vznikol synalagmatický záväzok zo zákona v zmysle § 457 Občianskeho zákonníka. Rozhodujúce je vždy, čo bolo podľa zmluvy plnené a o čo sa teda každý z nich obohatil v čase, keď bezdôvodné obohatenie vzniklo. Na synalagmatickom charaktere ich záväzkového vzťahu nič nemení ani skutočnosť, že predmet kúpy bol kupujúcim vrátený nie predávajúcemu, ale skutočnému vlastníkovi. Vrátením predmetu kúpy si kupujúci zároveň splnil svoju povinnosť vyplývajúcu zo synalagmatického záväzku s predávajúcim“
+- *NS SR* [2Cdo/83/2024](judikatura/NS-SR-2Cdo-83-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/001129b5-ed62-4973-9d63-62191bee9a92)) — 26. 6. 2025, uznesenie, citovaná pasáž
+  > „Je potrebné zdôrazniť, že toto ustanovenie nebolo novelizované od prijatia Občianskeho zákonníka; pôvodne ako ustanovenie týkajúce sa zodpovednosti za majetkový prospech; po zmene spoločenských pomerov ako bezdôvodné obohatenie.“
+
+### [§ 460](04-chapter.md)
+
+- *NS SR* [5Cdo/16/2025](judikatura/NS-SR-5Cdo-16-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/363ea468-9bec-4f31-96e7-b9c44c10a109)) — 27. 11. 2025, rozsudok, citovaná pasáž
+  > „Dovolací súd zhodne so súdmi nižších inštancií uvádza, že skutočnosťou určujúcou pre prechod práv a povinností tvoriacich predmet dedičstva je v zmysle § 460 OZ okamih smrti poručiteľa resp. deň, ktorý súd v konaní o vyhlásenie za mŕtveho v rozsudku určil za deň smrti nezvestného, prípadne deň, ktorý nezvestný neprežil. Rozhodnutie súdu (§ 481 až 484 OZ), ktorým potvrdí nadobudnutie dedičstva alebo schváli dohodu dedičov o vyporiadaní dedičstva, len deklaruje to, čo už nastalo smrťou poručiteľa. Dovolací súd upozorňuje na svoju ustálenú rozhodovaciu prax, v zmysle ktorej v období medzi nadobudnutím dedičstva (§ 460 OZ) a potvrdením nadobudnutia dedičstva (§ 482 a 483 OZ) sú z právnych úkonov týkajúcich sa vecí (majetkových práv) z dedičstva povinní a oprávnení voči iným osobám všetci dedičia poručiteľa, ktorí dedičstvo dosiaľ neodmietli, spoločne a nerozdielne.“
+- *NS SR* [1Sžr/75/2014](judikatura/NS-SR-1Sžr-75-2014.md) ([plný text](https://obcan.justice.sk/content/public/item/d9be9af1-cfe8-4340-9df7-c4c4b2a53f3d)) — 19. 5. 2015, rozsudok, citovaná pasáž
+  > „Najvyšší súd Slovenskej republiky, považuje za potrebné úvodom zdôrazniť, že v danom prípade je nesporné, že nehnuteľnosti, ktoré boli predmetom prevodu vlastníckeho práva na základe darovacej zmluvy patria do dedičstva po poručiteľovi“
+  >
+  > „a to s poukazom na ustanovenie § 460 Občianskeho zákonníka, nakoľko rozhodnutie o povolení vkladu vlastníckeho práva v prospech obdarovanej - navrhovateľky v tomto konaní - do katastra nehnuteľností nenadobudlo za jeho života právoplatnosť.“
+
+### [§ 517](04-chapter.md)
+
+- *NS SR* [5Cdo/29/2024](judikatura/NS-SR-5Cdo-29-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/339ff408-fdc5-4045-bcc3-d63bca461769)) — 30. 4. 2025, rozsudok, citovaná pasáž
+  > „Právo veriteľa odstúpiť od zmluvy, zakotvené v § 517 ods. 1 Občianskeho zákonníka je právom majetkovým, ktoré sa premlčuje v trojročnej premlčacej dobe podľa § 101 Občianskeho zákonníka. Tento záver je v rozhodovacej praxi súdov prijímaný jednoznačne. Ak dlžník dôvodne namietne premlčanie tohto práva veriteľa, účinky odstúpenia od zmluvy voči nemu nenastanú.“
+
+### [§ 524](04-chapter.md)
+
+- *NS SR* [8Cdo/109/2024](judikatura/NS-SR-8Cdo-109-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/642302de-d1aa-4051-92a2-e5d029d8580e)) — 30. 7. 2025, uznesenie, citovaná pasáž
+  > „Podľa dovolacieho súdu je jednoznačne nositeľom práv a povinností zo spotrebiteľskej zmluvy zo dňa 29. júna 2012 žalovaná, pretože“
+  >
+  > „bola uzavretá zmluva o postúpení pohľadávky, na základe ktorej prešla na žalovanú najmä pohľadávka z citovanej zmluvy o úvere a práva s ňou spojené (t. j. aj zabezpečenie pohľadávky z predmetnej zmluvy - dohoda o zrážkach zo mzdy) a práva z rozhodcovskej doložky, ktoré boli súčasťou predmetnej zmluvy.“
+
+### [§ 563](04-chapter.md)
+
+- *NS SR* [8Cdo/96/2024](judikatura/NS-SR-8Cdo-96-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/6e4d0a2b-8323-4378-b040-67d693a33007)) — 27. 1. 2026, uznesenie, citovaná pasáž
+  > „Citované ustanovenie § 563 Občianskeho zákonníka sa týka tých prípadov, keď čas splnenia nebol určený žiadnym z uvedených spôsobov. Právo určiť čas plnenia má podľa tohto ustanovenia veriteľ. Ak čas splnenia nebol dohodnutý a nebol daný ani na voľbu dlžníka, veriteľ môže kedykoľvek, hoci aj na druhý deň po uzavretí zmluvy, vyzvať dlžníka, aby plnil. Dlžník je povinný predmet záväzku splniť v nasledujúci deň po obdržaní výzvy (upomienky).“
+  >
+  > „Ak má veriteľ možnosť sám vyvolať splatnosť dlhu, má právo aj vykonať svoje právo vyplývajúce zo záväzku. Pre účely premlčania je preto významný prvý objektívny okamih, kedy tak môže urobiť a požiadať o plnenie. Rozhodujúcim je preto bezpochyby deň bezprostredne nasledujúci po dni, v ktorom dlh vznikol.“
+- *NS SR* [2Cdo/242/2021](judikatura/NS-SR-2Cdo-242-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/58bf1c71-79ba-41fd-87b6-5ee13cccb85f)) — 30. 5. 2024, rozsudok, citovaná pasáž
+  > „Za „kvalifikované požiadanie“ možno v zmysle vyššie uvedenej judikatúry k ustanoveniu § 78 OZ, resp. § 563 OZ považovať aj žalobu odo dňa jej doručenia škodcovi (žalovanému). Dovolací súd dospel k záveru, že: Aj samotná žaloba o plnenie, (až) doručením ktorej má nastať splatnosť škody, a ktorú podľa okolností možno považovať za náhradu kvalifikovanej výzvy na plnenie“
+  >
+  > „musí spĺňať požiadavky kladené na výzvu samotnú. To znamená, že aj žaloba o plnenie musí byť „kvalifikovaná“
+  >
+  > „musí z nej byť zrejmé nielen to, z akého dôvodu sa žalobca náhrady škody domáha, ale aj to, v akej výške požaduje zaplatiť takú náhradu, teda v danom prípade tak výšku uplatňovanej skutočnej škody ako aj výšku uplatňovaného ušlého zisku. Splatnosť náhrady škody potom nastáva až doručením „kvalifikovanej žaloby“.“
+
+### [§ 657](06-chapter.md)
+
+- *NS SR* [9Cdo/123/2022](judikatura/NS-SR-9Cdo-123-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/9158fba4-6b9e-4d9e-9082-dfc2a528af1d)) — 22. 6. 2023, uznesenie, citovaná pasáž
+  > „Dovolací súd k tomu uvádza, že dovolateľka neopodstatnene namieta nesprávne právne posúdenie veci odvolacím súdom, pretože tento v bode 14 napadnutého rozsudku jasne uviedol, že v zmysle § 657 Občianskeho zákonníka je zmluva o pôžičke reálnou zmluvou a k jej uzavretiu sa vyžaduje aj skutočné odovzdanie predmetu pôžičky veriteľom dlžníkovi. Uvedené právne posúdenie odvolacieho súdu je plne v súlade s konštantnou rozhodovacou praxou dovolacieho súdu“
+- *NS SR* [7Cdo/276/2020](judikatura/NS-SR-7Cdo-276-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/47e80764-e96b-4265-8dcf-84cf0e0609fe)) — 24. 8. 2022, rozsudok, citovaná pasáž
+  > „Odvolacím súdom zvolenú interpretáciu hmotnoprávneho ustanovenia § 657 OZ i procesného inštitútu dôkazného bremena - na základe ktorých dospel k záveru, že žalobca si v okolnostiach posudzovanej veci v rámci jeho procesnej zodpovednosti splnil dôkazné bremeno o poskytnutí pôžičky žalovanému tým, že zmluva o pôžičke obsahovala vyhlásenie žalovaného (dlžníka), že prevzatie pôžičky od veriteľa potvrdzuje svojím podpisom na zmluve a na strane druhej, že žalovaný (dlžník) účinným a procesne dovoleným spôsobom nepoprel v zmluve uvedené a ním podpísané - považuje dovolací súd za správnu a zodpovedajúcu zistenému skutkovému stavu.“
+- *NS SR* [4Cdo/21/2022](judikatura/NS-SR-4Cdo-21-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0)) — 27. 3. 2024, rozsudok, citovaná pasáž
+  > „Právny vzťah medzi žalobcom a žalovaným nie je možné podriadiť pod ustanovenie § 657 OZ (Zmluva o pôžičke), tak ako sa mylne domnieva dovolateľ, a to pre absenciu preukázania skutočnosti, že dlžník/žalovaný sa zaviazal peniaze vrátiť po uplynutí dohodnutej doby.“
+
+### [§ 39](01-chapter.md)
+
+- *NS SR* [1Cdo/21/2024](judikatura/NS-SR-1Cdo-21-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce)) — 25. 2. 2026, rozsudok, citovaná pasáž
+  > „Ako už dovolací súd vyššie uviedol, právne úkony dlžníka, ktoré ukracujú uspokojenie vymáhateľnej pohľadávky veriteľa sú podľa okolností konkrétneho prípadu buď absolútne neplatné podľa § 39 Občianskeho zákonníka pre rozpor s účelom zákona alebo pre obchádzanie zákona, alebo síce platné sú, ale ak sú urobené s úmyslom poškodiť veriteľa (in fraudem creditoris) sú odporovateľné. Pre posúdenie toho, o ktorý z uvedených následkov sa v konkrétnom prípade jedná je rozhodujúce, či právny úkon uzatvárali s úmyslom ukrátiť veriteľa obaja účastníci alebo iba dlžník. V prvom prípade možno hovoriť o absolútne neplatnom právnom úkone. Ak ale úmysel ukrátiť veriteľa mal pri právnom úkone len dlžník, jedná sa o úkon odporovateľný. Táto skutočnosť teda nespôsobuje neplatnosť právneho úkonu podľa § 39 Občianskeho zákonníka a jej následkom je len možnosť právnemu úkonu odporovať.“
 
 ### [§ 22](01-chapter.md)
 
@@ -39,20 +275,58 @@ Vyťažených bolo 28 judikatúrnych téz z 27 miestnych rozhodnutí.
 - *NS SR* [6Cdo/37/2024](judikatura/NS-SR-6Cdo-37-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/31030645-c2f3-44a0-a48f-cae7502d115c)) — 26. 2. 2026, uznesenie, citovaná pasáž
   > „Keďže právny úkon urobený zástupcom v rozpore s ust. § 22 ods. 2 OZ treba považovať za absolútne neplatný v zmysle § 39 OZ, odvolací súd mal povinnosť pristúpiť k skúmaniu platnosti spornej kúpnej zmluvy aj z hľadiska, či tento právny úkon nebol urobený v rozpore s ustanovením § 22 ods. 2 OZ.“
 
+### [§ 54](02-chapter.md)
+
+- *NS SR* [4Asan/18/2018](judikatura/NS-SR-4Asan-18-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/2694fec3-ad6a-4c8c-a88c-3f3ce23a3050)) — 4. 6. 2019, rozsudok, citovaná pasáž
+  > „Nemožno súhlasiť so sťažovateľom, že táto zákonná výpovedná lehota platí iba v prípade, ak zo zmluvy či zo zákona nevyplýva iná lehota. Na daný prípad je tiež potrebné aplikovať § 54 ods. 1 Občianskeho zákonníka, v zmysle ktorého sa zmluvné podmienky upravené spotrebiteľskou zmluvou nemôžu odchýliť od tohto zákona v neprospech spotrebiteľa.“
+  >
+  > „Pokiaľ ide o výpoveď zmluvy či odstúpenie od nej, kasačný súd uvádza, že aj tieto podmienky stanovené sťažovateľom vo Všeobecných zmluvných podmienkach sú neprijateľné, nakoľko sa odchyľujú od všeobecnej právnej úpravy ustanovenej v § 582 ods. 1 v spojení s § 54 ods. 1 Občianskeho zákonníka.“
+
+### [§ 420](03-chapter.md)
+
+- *NS SR* [4Cdo/21/2022](judikatura/NS-SR-4Cdo-21-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0)) — 27. 3. 2024, rozsudok, citovaná pasáž
+  > „Dovolací súd v zhode so závermi vyslovenými v rozsudku odvolacieho súdu konštatuje, že v konaní neboli naplnené predpoklady pre uplatnenie náhrady škody tak, ako ich vyžaduje ust. § 420 OZ, a to a) porušenie právnej povinnosti, b) existencia škody, c) príčinná súvislosť medzi porušením právnej povinnosti a škodou, d) zavinenie.“
+
+### [§ 13](01-chapter.md)
+
+- *NS SR* [2Cdo/152/2024](judikatura/NS-SR-2Cdo-152-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/bf9c6dbf-c25a-4630-83f0-de7aeae8804e)) — 30. 4. 2026, rozsudok, citovaná pasáž
+  > „Zákon neposkytuje ochranu proti akémukoľvek zásahu, ale len proti takému zásahu, ktorý je neoprávnený, a ktorý je spôsobilý privodiť ujmu fyzickej osobe z hľadiska jej postavenia v spoločnosti. K vzniku občianskoprávnych sankcií za nemajetkovú ujmu spôsobenú zásahom do osobnosti fyzickej osoby podľa § 13 Občianskeho zákonníka tak musí byť ako predpoklad zodpovednosti splnená podmienka existencie zásahu objektívne spôsobilého vyvolať nemajetkovú ujmu spočívajúcu buď v porušení alebo len ohrození osobnosti fyzickej osoby v jej fyzickej a morálnej integrite, tento zásah musí byť neoprávnený (protiprávny) a musí tu byť zistená existencia príčinnej súvislosti medzi týmto zásahom a neoprávnenosť (nezákonnosťou) zásahu. Nenaplnenie ktoréhokoľvek z týchto predpokladov vylučuje možnosť nástupu sankcií podľa ustanovenia § 13 Občianskeho zákonníka.“
+- *NS SR* [1VCdo/9/2025](judikatura/NS-SR-1VCdo-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b)) — 12. 5. 2026, uznesenie, citovaná pasáž
+  > „Pri nárokoch na náhradu nemajetkovej ujmy pozostalých po obetiach dopravných nehôd podľa § 13 ods. 2 Občianskeho zákonníka uplatnených podľa § 15 ods. 1 zákona č. 381/2001 Z. z. o povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla v znení účinnom do 31.07.2024, priamo poškodeným proti poisťovateľovi, začína premlčacia doba plynúť v zmysle § 104 Občianskeho zákonníka rok po poistnej udalosti.“
+
+### [§ 101](02-chapter.md)
+
+- *NS SR* [7Cdo/159/2023](judikatura/NS-SR-7Cdo-159-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/f75c8857-9f61-4a7a-82d7-5e8dd62208e8)) — 16. 10. 2025, rozsudok, citovaná pasáž
+  > „Prípadné zvyšovanie intenzity alebo rozsahu zásahu v priebehu času môže ovplyvniť len rozsah uplatňovaného nároku, nie samotný vznik práva na ochranu osobnosti.“
+  >
+  > „Nie je možné automaticky predlžovať alebo skracovať túto lehotu z dôvodu opakovaného sprístupňovania dokumentov, pokiaľ právny poriadok výslovne neustanovuje osobitnú úpravu pre pokračujúci zásah. Výklad žalobcu, podľa ktorého by premlčacia doba plynula podľa jeho subjektívneho vnímania trvania zásahu, nemá oporu v § 101 OZ a viedol by k neprípustnému stavu, v ktorom by právo na ochranu osobnosti bolo fakticky nepremlčateľné, čím by sa narušila samotná idea právnej istoty a predvídateľnosti práva.“
+
+### [§ 100](02-chapter.md)
+
+- *NS SR* [8Cdo/75/2025](judikatura/NS-SR-8Cdo-75-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/6c05df39-fb62-4b0b-8c38-cf3757f39185)) — 29. 4. 2026, rozsudok, citovaná pasáž
+  > „Právo záložného veriteľa na výkon záložného práva sa môže premlčať, a to vo všeobecnej trojročnej dobe, ktorá plynie odo dňa, keď sa mohlo vykonať prvý raz (§ 101 OZ), teda po márnom uplynutí lehoty splatnosti zabezpečenej pohľadávky. Toto pravidlo je však modifikované druhou vetou ustanovenia § 100 ods. 2 OZ, podľa ktorej záložné práva sa nepremlčujú skôr než zabezpečená pohľadávka.“
+
+### [§ 134](02-chapter.md)
+
+- *NS SR* [9Cdo/116/2024](judikatura/NS-SR-9Cdo-116-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/8f75bd4e-0745-4d86-8f34-30d62ba8e287)) — 27. 1. 2026, uznesenie, citovaná pasáž
+  > „Právne posúdenie veci odvolacím súdom vychádzalo z ustálenej rozhodovacej praxe dovolacieho súdu, podľa ktorej tvrdenie držiteľa o tom, že mu vec patrí, a že s ňou nakladal ako s vlastnou, musí byť podložené konkrétnymi okolnosťami, z ktorých sa dá usúdiť, že toto presvedčenie držiteľa bolo po celú vydržaciu dobu dôvodné (R 8/91). Posúdenie toho, či držiteľ je so zreteľom na všetky okolnosti v dobrej viere, že mu vec patrí, je nutné hodnotiť nielen podľa subjektívnych predstáv držiteľa, ale i podľa objektívnych hľadísk viažucich sa k právnemu dôvodu (právnemu titulu), z ktorého sa odvodzuje vznik práva. Dobrá viera znamená presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Pri skúmaní existencie dobrej viery treba preto zohľadniť konkrétne právne, ale aj skutkové okolnosti prípadu spojené s prevodom nehnuteľnosti - viažuce sa k nadobúdaciemu titulu (uznesenie najvyššieho súdu z 23. februára 2022 sp. zn. 4Cdo/183/2020).“
+
 ### [§ 35](01-chapter.md)
 
 - *NS SR* [2Obdo/5/2022](judikatura/NS-SR-2Obdo-5-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7)) — 28. 2. 2023, rozsudok, citovaná pasáž
   > „Dovolací súd uvádza, že platnosť právneho úkonu možno posudzovať s ohľadom na okolnosti, existujúce v čase jeho uskutočnenia. A teda, ak právny úkon, ktorý v čase jeho uskutočnenia zodpovedal všetkým zákonným požiadavkám a bol preto platný, sa v dôsledku skutočností, ktoré nastali po jeho vzniku, nemôže stať dodatočne neplatným a naopak (rovnako aj rozhodnutie sp. zn. 1MObdoV/16/2006). Pokiaľ ide o obsah právneho úkonu, ustanovenie § 35 ods. 2 OZ predpokladá, že o obsahu právneho úkonu môže vzniknúť pochybnosť z hľadiska jeho určitosti, alebo zrozumiteľnosti, a pre tento prípad zákon formuluje výkladové pravidlá, ktoré ukladajú súdu povinnosť tieto pochybnosti odstrániť výkladom založeným na tom, že okrem jazykového vyjadrenia právneho úkonu slovne (nie len konkludentne podľa § 35 ods. 3 OZ) podrobiť skúmaniu i vôľu, resp. úmysel konajúcich osôb.“
 
-### [§ 39](01-chapter.md)
-
-- *NS SR* [1Cdo/21/2024](judikatura/NS-SR-1Cdo-21-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce)) — 25. 2. 2026, rozsudok, citovaná pasáž
-  > „Ako už dovolací súd vyššie uviedol, právne úkony dlžníka, ktoré ukracujú uspokojenie vymáhateľnej pohľadávky veriteľa sú podľa okolností konkrétneho prípadu buď absolútne neplatné podľa § 39 Občianskeho zákonníka pre rozpor s účelom zákona alebo pre obchádzanie zákona, alebo síce platné sú, ale ak sú urobené s úmyslom poškodiť veriteľa (in fraudem creditoris) sú odporovateľné. Pre posúdenie toho, o ktorý z uvedených následkov sa v konkrétnom prípade jedná je rozhodujúce, či právny úkon uzatvárali s úmyslom ukrátiť veriteľa obaja účastníci alebo iba dlžník. V prvom prípade možno hovoriť o absolútne neplatnom právnom úkone. Ak ale úmysel ukrátiť veriteľa mal pri právnom úkone len dlžník, jedná sa o úkon odporovateľný. Táto skutočnosť teda nespôsobuje neplatnosť právneho úkonu podľa § 39 Občianskeho zákonníka a jej následkom je len možnosť právnemu úkonu odporovať.“
-
 ### [§ 40](01-chapter.md)
 
 - *NS SR* [5Sžo/98/2015](judikatura/NS-SR-5Sžo-98-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/4db19903-d7bb-4c19-8041-4c991c029c49)) — 22. 3. 2016, rozsudok, citovaná pasáž
   > „Najvyšší súd v tomto prisvedčil navrhovateľovi, že na splnenie písomnej formy žiadosti o predbežné prerokovanie nároku ako právneho úkonu je potrebné aplikovať ustanovenia § 40 ods. 3 a 4 Občianskeho zákonníka. Krajský súd preto pochybil, keď uviedol, že takúto žiadosť nie je možné podať elektronicky z dôvodu, že zákon o zodpovednosti za škodu takéto podanie nepripúšťa.“
+
+### [§ 132](02-chapter.md)
+
+- *NS SR* [4Sžfk/41/2019](judikatura/NS-SR-4Sžfk-41-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/b604b02c-c3de-4c4f-b754-614a3ee2b3a2)) — 2. 6. 2020, rozsudok, citovaná pasáž
+  > „Vzhľadom na absenciu vymedzenia času a spôsobu nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu v súdom schválenom zmieri, ako rozhodujúce v danej veci možno označiť znenie ustanovenia § 132 ods. 2 Občianskeho zákonníka v zmysle ktorého, ak sa vlastníctvo nadobúda rozhodnutím štátneho orgánu, nadobúda sa vlastníctvo dňom v ňom určeným, a ak určený nie je, dňom právoplatnosti rozhodnutia.“
+  >
+  > „S prihliadnutím na obsah schváleného zmieru, v ktorom absentuje údaj o určení momentu nadobudnutia vlastníckeho práva žalobcom, v kontexte ustanovenia § 132 ods. 2 Občianskeho zákonníka, Najvyšší súd Slovenskej republiky dospel k záveru, že v danom prípade je potrebné za dátum nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu považovať nateraz deň právoplatnosti rozhodnutia o schválení zmieru“
 
 ### [§ 40a](01-chapter.md)
 
@@ -62,35 +336,6 @@ Vyťažených bolo 28 judikatúrnych téz z 27 miestnych rozhodnutí.
   > „Dovolací súd zdôrazňuje, že dovolanie sa relatívnej neplatnosti právneho úkonu je inštitútom hmotného práva, vyplývajúce z ustanovenia § 40a Občianskeho zákonníka. Citované ustanovenie nepredpisuje dovolaniu sa relatívnej neplatnosti právneho úkonu žiadnu formu, ustálená judikatúra pripúšťa dovolanie sa relatívnej neplatnosti právneho úkonu aj v rámci obrany v súdnom konaní.“
 - *NS SR* [9Cdo/214/2022](judikatura/NS-SR-9Cdo-214-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/cf08a4da-f0ca-49a3-9558-4ea8e508c172)) — 26. 11. 2024, uznesenie, citovaná pasáž
   > „V rozhodnutí sp. zn. 4Cdo/136/2009 najvyšší súd konštatoval, že právny úkon, ktorý má vadu majúcu za následok jeho tzv. relatívnu neplatnosť v zmysle ustanovenia § 40a Občianskeho zákonníka, sa považuje za platný (so všetkými právnymi dôsledkami z neho vyplývajúcimi), pokiaľ ten, na ochranu ktorého je dôvod neplatnosti právneho úkonu určený (oprávnená osoba), sa neplatnosti nedovolá. Ak sa oprávnená osoba relatívnej neplatnosti právneho úkonu dovolá, je právny úkon neplatný od svojho začiatku (ex tunc). To platí i tam, kde na základe tohto relatívne neplatného právneho úkonu vzniklo vkladom do katastra nehnuteľností vecné právo. Pri dovolaní sa neplatnosti ide o jednostranný právny úkon, ktorý sa musí adresovať druhému účastníkovi právneho úkonu, resp. všetkým účastníkom právneho úkonu, ak ten, kto sa dovoláva relatívnej neplatnosti právneho úkonu, nie je účastníkom tohto právneho úkonu.“
-
-### [§ 52](01-chapter.md)
-
-- *NS SR* [1Ndob/35/2025](judikatura/NS-SR-1Ndob-35-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/1dc0e773-2405-42b3-a258-91b95481c0ee)) — 26. 3. 2026, uznesenie, citovaná pasáž
-  > „Z uvedeného preto vyplýva, že v zmysle § 52 ods. 1 Občianskeho zákonníka v znení účinnom do 30. júna 2024 ide o spotrebiteľskú zmluvu, pričom vzťah ňou založený je typickým občianskoprávnym vzťahom, čo vyplýva aj z tretej vety § 52 ods. 2 Občianskeho zákonníka v znení neskorších predpisov, ktorá upravuje pravidlo prednostného použitia Občianskeho zákonníka na právne vzťahy, ktorých účastníkom je spotrebiteľ. To znamená, že ustanoveniami Občianskeho zákonníka sa spravujú aj právne vzťahy založené spotrebiteľskou zmluvou uzatvorenou podľa Obchodného zákonníka, ako aj nároky z nich vzniknuté.“
-
-### [§ 53](02-chapter.md)
-
-- *NS SR* [6Cdo/153/2024](judikatura/NS-SR-6Cdo-153-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/f8ea5d97-4a57-49a0-8c79-0f051357eadf)) — 27. 5. 2026, uznesenie, citovaná pasáž
-  > „Zákon prísne stanovuje kritéria, za akých podmienok môže dôjsť k vyhláseniu predčasnej splatnosti úveru, pričom tieto podmienky musia byť splnené kumulatívne; aj keď vymedzenie konkrétnej splátky pre omeškanie dlžníka, s ktorou veriteľ zvažuje uplatnenie práva zosplatniť úver v upozornení (výzve) na zosplatnenie dlhu neukladá zákonné ustanovenie § 53 ods. 9 a § 565 OZ expressis verbis, ide o bezpodmienečnú náležitosť takejto výzvy. Požiadavka na také vymedzenie vyplýva z účelu predmetného upozornenia (výzvy), ktorým je informovať spotrebiteľa o tom, s ktorou splátkou je v omeškaní a zároveň pre omeškanie, s ktorou splátkou veriteľ zvažuje uplatnenie práva predčasne zosplatniť úver/dlh.“
-
-### [§ 54](02-chapter.md)
-
-- *NS SR* [4Asan/18/2018](judikatura/NS-SR-4Asan-18-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/2694fec3-ad6a-4c8c-a88c-3f3ce23a3050)) — 4. 6. 2019, rozsudok, citovaná pasáž
-  > „Nemožno súhlasiť so sťažovateľom, že táto zákonná výpovedná lehota platí iba v prípade, ak zo zmluvy či zo zákona nevyplýva iná lehota. Na daný prípad je tiež potrebné aplikovať § 54 ods. 1 Občianskeho zákonníka, v zmysle ktorého sa zmluvné podmienky upravené spotrebiteľskou zmluvou nemôžu odchýliť od tohto zákona v neprospech spotrebiteľa.“
-  >
-  > „Pokiaľ ide o výpoveď zmluvy či odstúpenie od nej, kasačný súd uvádza, že aj tieto podmienky stanovené sťažovateľom vo Všeobecných zmluvných podmienkach sú neprijateľné, nakoľko sa odchyľujú od všeobecnej právnej úpravy ustanovenej v § 582 ods. 1 v spojení s § 54 ods. 1 Občianskeho zákonníka.“
-
-### [§ 100](02-chapter.md)
-
-- *NS SR* [8Cdo/75/2025](judikatura/NS-SR-8Cdo-75-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/6c05df39-fb62-4b0b-8c38-cf3757f39185)) — 29. 4. 2026, rozsudok, citovaná pasáž
-  > „Právo záložného veriteľa na výkon záložného práva sa môže premlčať, a to vo všeobecnej trojročnej dobe, ktorá plynie odo dňa, keď sa mohlo vykonať prvý raz (§ 101 OZ), teda po márnom uplynutí lehoty splatnosti zabezpečenej pohľadávky. Toto pravidlo je však modifikované druhou vetou ustanovenia § 100 ods. 2 OZ, podľa ktorej záložné práva sa nepremlčujú skôr než zabezpečená pohľadávka.“
-
-### [§ 101](02-chapter.md)
-
-- *NS SR* [7Cdo/159/2023](judikatura/NS-SR-7Cdo-159-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/f75c8857-9f61-4a7a-82d7-5e8dd62208e8)) — 16. 10. 2025, rozsudok, citovaná pasáž
-  > „Prípadné zvyšovanie intenzity alebo rozsahu zásahu v priebehu času môže ovplyvniť len rozsah uplatňovaného nároku, nie samotný vznik práva na ochranu osobnosti.“
-  >
-  > „Nie je možné automaticky predlžovať alebo skracovať túto lehotu z dôvodu opakovaného sprístupňovania dokumentov, pokiaľ právny poriadok výslovne neustanovuje osobitnú úpravu pre pokračujúci zásah. Výklad žalobcu, podľa ktorého by premlčacia doba plynula podľa jeho subjektívneho vnímania trvania zásahu, nemá oporu v § 101 OZ a viedol by k neprípustnému stavu, v ktorom by právo na ochranu osobnosti bolo fakticky nepremlčateľné, čím by sa narušila samotná idea právnej istoty a predvídateľnosti práva.“
 
 ### [§ 130](02-chapter.md)
 
@@ -103,41 +348,7 @@ Vyťažených bolo 28 judikatúrnych téz z 27 miestnych rozhodnutí.
 - *NS SR* [8Cdo/75/2024](judikatura/NS-SR-8Cdo-75-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/73f6af2f-4dba-484c-aa47-5704593d68b4)) — 22. 10. 2025, uznesenie, citovaná pasáž
   > „Nadväzujúc na uvedené právne závery k posúdeniu nastolenej otázky písomnej dohody ako okolnosti svedčiacej o dobromyseľnosti držiteľa pri vstupe do držby (i), dovolací súd však akcentuje, že pri posudzovaní oprávnenosti držby treba vychádzať zo zásady, že jej predpokladom je presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Vo všeobecnosti platí, že dobromyseľnosť zaniká v okamihu, kedy sa držiteľ zoznámil so skutočnosťami, ktoré objektívne museli vyvolať pochybnosti o tom, že mu vec právom patrí alebo že je subjektom práva, ktorého obsah vykonáva.“
 
-### [§ 132](02-chapter.md)
-
-- *NS SR* [4Sžfk/41/2019](judikatura/NS-SR-4Sžfk-41-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/b604b02c-c3de-4c4f-b754-614a3ee2b3a2)) — 2. 6. 2020, rozsudok, citovaná pasáž
-  > „Vzhľadom na absenciu vymedzenia času a spôsobu nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu v súdom schválenom zmieri, ako rozhodujúce v danej veci možno označiť znenie ustanovenia § 132 ods. 2 Občianskeho zákonníka v zmysle ktorého, ak sa vlastníctvo nadobúda rozhodnutím štátneho orgánu, nadobúda sa vlastníctvo dňom v ňom určeným, a ak určený nie je, dňom právoplatnosti rozhodnutia.“
-  >
-  > „S prihliadnutím na obsah schváleného zmieru, v ktorom absentuje údaj o určení momentu nadobudnutia vlastníckeho práva žalobcom, v kontexte ustanovenia § 132 ods. 2 Občianskeho zákonníka, Najvyšší súd Slovenskej republiky dospel k záveru, že v danom prípade je potrebné za dátum nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu považovať nateraz deň právoplatnosti rozhodnutia o schválení zmieru“
-
-### [§ 134](02-chapter.md)
-
-- *NS SR* [9Cdo/116/2024](judikatura/NS-SR-9Cdo-116-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/8f75bd4e-0745-4d86-8f34-30d62ba8e287)) — 27. 1. 2026, uznesenie, citovaná pasáž
-  > „Právne posúdenie veci odvolacím súdom vychádzalo z ustálenej rozhodovacej praxe dovolacieho súdu, podľa ktorej tvrdenie držiteľa o tom, že mu vec patrí, a že s ňou nakladal ako s vlastnou, musí byť podložené konkrétnymi okolnosťami, z ktorých sa dá usúdiť, že toto presvedčenie držiteľa bolo po celú vydržaciu dobu dôvodné (R 8/91). Posúdenie toho, či držiteľ je so zreteľom na všetky okolnosti v dobrej viere, že mu vec patrí, je nutné hodnotiť nielen podľa subjektívnych predstáv držiteľa, ale i podľa objektívnych hľadísk viažucich sa k právnemu dôvodu (právnemu titulu), z ktorého sa odvodzuje vznik práva. Dobrá viera znamená presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Pri skúmaní existencie dobrej viery treba preto zohľadniť konkrétne právne, ale aj skutkové okolnosti prípadu spojené s prevodom nehnuteľnosti - viažuce sa k nadobúdaciemu titulu (uznesenie najvyššieho súdu z 23. februára 2022 sp. zn. 4Cdo/183/2020).“
-
-### [§ 415](03-chapter.md)
-
-- *NS SR* [6Cdo/76/2024](judikatura/NS-SR-6Cdo-76-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0b8ba16a-5948-4809-8f3a-dc9d037959a0)) — 31. 3. 2026, uznesenie, citovaná pasáž
-  > „Súdna prax využíva ustanovenie § 415 OZ na objektivizovanie zodpovednosti za škodu podľa § 420 OZ v tých prípadoch, ak nemožno zistiť, akú konkrétnu povinnosť vlastne škodca porušil. Použitie ustanovenia § 415 OZ (tzv. generálna prevencia) prichádza preto do úvahy len v prípadoch, ak nie je konkrétna právna úprava vzťahujúca sa na konanie, ktorého protiprávnosť sa posudzuje (napr. R 16/1980, R 5/1981, R 12/1986, R 9/1992).“
-
-### [§ 420](03-chapter.md)
-
-- *NS SR* [4Cdo/21/2022](judikatura/NS-SR-4Cdo-21-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0)) — 27. 3. 2024, rozsudok, citovaná pasáž
-  > „Dovolací súd v zhode so závermi vyslovenými v rozsudku odvolacieho súdu konštatuje, že v konaní neboli naplnené predpoklady pre uplatnenie náhrady škody tak, ako ich vyžaduje ust. § 420 OZ, a to a) porušenie právnej povinnosti, b) existencia škody, c) príčinná súvislosť medzi porušením právnej povinnosti a škodou, d) zavinenie.“
-
 ### [§ 442](03-chapter.md)
 
 - *NS SR* [6Cdo/402/2015](judikatura/NS-SR-6Cdo-402-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/de1d1da1-7836-4c60-9f0d-7110f7766304)) — 28. 4. 2016, rozsudok, citovaná pasáž
   > „Odvolací súd vychádzal správne z úsudku, že zákon č. 58/1969 Zb. nepodáva definíciu pojmu škody, neupravuje rozsah jej náhrady a ani spoluzavinenie poškodeného, a preto v súlade s ustanovením § 20 citovaného zákona treba na právne vzťahy v tomto smere aplikovať príslušné ustanovenia všeobecnej úpravy obsiahnuté v Občianskom zákonníka (§ 442 a § 441 OZ). V dôvodoch jeho rozhodnutia sa správne uvádza aj to, že sa uhrádza skutočná škoda a to, čo poškodenému ušlo a že škodou sa rozumie ujma, ktorá nastala v majetkovej sfére poškodeného spočívajúca v zmenšení jeho majetku a je objektívne vyjadrená peniazmi a napraviteľná poskytnutím peňažného plnenia.“
-
-### [§ 451](03-chapter.md)
-
-- *NS SR* [3Cdo/67/2025](judikatura/NS-SR-3Cdo-67-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/074f9bc0-8faf-4690-954c-08ae6c8d3471)) — 29. 4. 2026, uznesenie, citovaná pasáž
-  > „Dovolací súd zároveň poukazuje na rozsudok Najvyššieho súdu SR z 30. 6. 2010, sp. zn. 4Cdo/46/2009, podľa ktorého „ v ustanovení § 451 Občianskeho zákonníka je bezdôvodné obohatenie vymedzené predovšetkým ako záväzok, z ktorého vzniká tomu, kto sa obohatil, povinnosť vydať všetko, o čo sa bezdôvodne obohatil, a oproti tomu vzniká i právo toho, na úkor ktorého k obohateniu došlo, požadovať vydanie toho, o čo sa druhý zo subjektov tohto záväzku obohatil. V ustanovení § 457 OZ je upravený osobitný spôsob vydania predmetu obohatenia, ak zmluva, podľa ktorej si strany vzájomne plnili, bola neplatná alebo zrušená. Ak plnila podľa zmluvy len jedna strana, ustanovenie § 457 sa neuplatní; v takomto prípade sa povinnosť vydať plnenie z neplatnej alebo zrušenej zmluvy riadi ustanovením § 451 OZ.“
-- *NS SR* [4Obdo/11/2023](judikatura/NS-SR-4Obdo-11-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/6e4f09f9-c428-45dd-b361-bcc73e65b1d6)) — 22. 8. 2024, uznesenie, citovaná pasáž
-  > „Na margo námietky žalobcu o použití Občianskeho zákonníka dovolací súd uvádza, že jeho použitie vyplýva z ustanovenia § 1 ods. 2 ObchZ, podľa ktorého právne vzťahy uvedené v odseku 1 sa spravujú ustanoveniami tohto zákona. Ak niektoré otázky nemožno riešiť podľa týchto ustanovení, riešia sa podľa predpisov občianskeho práva. Ak ich nemožno riešiť ani podľa týchto predpisov, posúdia sa podľa obchodných zvyklostí, a ak ich niet, podľa zásad, na ktorých spočíva tento zákon. Uvedené znamená, že pokiaľ Obchodný zákonník inštitút bezdôvodného obohatenia neupravuje, odvolací súd v súlade s citovaným ustanovením použil Občiansky zákonník, ktorého právna úprava vytvára pre obchodné právo všeobecný a subsidiárny (podporný) základ; ide teda o vzťah osobitného predpisu (Obchodný zákonník) a všeobecného predpisu (Občiansky zákonník).“
-
-### [§ 517](04-chapter.md)
-
-- *NS SR* [5Cdo/29/2024](judikatura/NS-SR-5Cdo-29-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/339ff408-fdc5-4045-bcc3-d63bca461769)) — 30. 4. 2025, rozsudok, citovaná pasáž
-  > „Právo veriteľa odstúpiť od zmluvy, zakotvené v § 517 ods. 1 Občianskeho zákonníka je právom majetkovým, ktoré sa premlčuje v trojročnej premlčacej dobe podľa § 101 Občianskeho zákonníka. Tento záver je v rozhodovacej praxi súdov prijímaný jednoznačne. Ak dlžník dôvodne namietne premlčanie tohto práva veriteľa, účinky odstúpenia od zmluvy voči nemu nenastanú.“

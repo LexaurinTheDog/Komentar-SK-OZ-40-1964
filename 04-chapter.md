@@ -22,6 +22,15 @@ Toto ustanovenie určuje aktívne legitimovanú osobu, ktorej sa má bezdôvodn�
 
 Ide o jedno z najčastejšie aplikovaných ustanovení o bezdôvodnom obohatení, ktoré upravuje tzv. reštitúciu ex tunc pri neplatných alebo zrušených zmluvách. Ak je zmluva neplatná (absolútne alebo relatívne, s účinkami od počiatku) alebo ak bola následne zrušená (napríklad odstúpením), právny dôvod plnení, ktoré si strany navzájom poskytli, odpadá a vzniká im vzájomná reštitučná povinnosť vrátiť si všetko, čo na základe takejto zmluvy nadobudli. Judikatúra túto povinnosť dôsledne chápe ako dva samostatné synallagmatické vzťahy bezdôvodného obohatenia (každá strana vydáva to, čo dostala od druhej), nie ako jeden vzájomný zápočet, hoci v praxi sa súdy prikláňajú k súčasnému plneniu oboch reštitúcií (tzv. quid pro quo). Toto ustanovenie má mimoriadny praktický dosah v obchodnoprávnych vzťahoch, keďže neplatnosť či zrušenie zmluvy o prevode nehnuteľnosti, kúpnej zmluvy alebo inej dvojstrannej zmluvy uzavretej medzi podnikateľmi sa spravidla vyporadúva práve podľa tohto ustanovenia Občianskeho zákonníka, keďže Obchodný zákonník má vlastnú, len čiastočne odlišnú úpravu vrátenia plnení pri odstúpení od zmluvy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/245/2022](https://obcan.justice.sk/content/public/item/b9c55088-b62a-4b5c-a7d1-7bfc3e39b4c2) — 28. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-245-2022.md)
+  > „Dovolací súd poukazuje na právnu vetu uznesenia Veľkého senátu občianskoprávneho kolégia Najvyššieho súdu Slovenskej republiky z 17. októbra 2022 sp. zn. 1VCdo/3/2022 podľa ktorej:“
+  >
+  > „Z absolútne neplatnej kúpnej zmluvy, z ktorej si zmluvné strany vzájomne plnili (predávajúci prevzal aspoň časť kúpnej ceny a kupujúci bol zapísaný ako vlastník), vznikol synalagmatický záväzok zo zákona v zmysle § 457 Občianskeho zákonníka. Rozhodujúce je vždy, čo bolo podľa zmluvy plnené a o čo sa teda každý z nich obohatil v čase, keď bezdôvodné obohatenie vzniklo. Na synalagmatickom charaktere ich záväzkového vzťahu nič nemení ani skutočnosť, že predmet kúpy bol kupujúcim vrátený nie predávajúcemu, ale skutočnému vlastníkovi. Vrátením predmetu kúpy si kupujúci zároveň splnil svoju povinnosť vyplývajúcu zo synalagmatického záväzku s predávajúcim“
+- *NS SR* [2Cdo/83/2024](https://obcan.justice.sk/content/public/item/001129b5-ed62-4973-9d63-62191bee9a92) — 26. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-83-2024.md)
+  > „Je potrebné zdôrazniť, že toto ustanovenie nebolo novelizované od prijatia Občianskeho zákonníka; pôvodne ako ustanovenie týkajúce sa zodpovednosti za majetkový prospech; po zmene spoločenských pomerov ako bezdôvodné obohatenie.“
+
 ### § 458
 
 **Doslovné znenie:**
@@ -51,6 +60,15 @@ Ustanovenie zavádza sankčný exekučný mechanizmus voči nepoctivému, teda n
 > Dedičstvo sa nadobúda smrťou poručiteľa.
 
 Toto ustanovenie zakotvuje zásadnú, tzv. ipso iure koncepciu nadobúdania dedičstva – dedičstvo prechádza na dediča priamo zo zákona v okamihu smrti poručiteľa (delačný a nadobúdací okamih splývajú), a nie až rozhodnutím súdu o dedičstve, ktoré má len deklaratórny, potvrdzujúci charakter. Právne dôsledky tejto konštrukcie sú značné: dedič sa stáva vlastníkom zdedeného majetku, ako aj nositeľom prevzatých práv a povinností poručiteľa, so spätnou účinnosťou k okamihu smrti, aj keby dedičské konanie prebiehalo mesiace či roky. To znamená, že plody a úžitky z dedičstva, ako aj zodpovednosť za škodu na zdedenom majetku, prislúchajú dedičovi už od smrti poručiteľa, hoci sa o svojom dedičskom práve ešte nemusí ani dozvedieť. Zásada okamžitého prechodu má aj svoje výnimky a spresnenia v ďalších ustanoveniach (napríklad pri odmietnutí dedičstva sa má za to, že dedič nikdy dedičom nebol), no ako základné pravidlo predstavuje pilier slovenského dedičského práva.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/16/2025](https://obcan.justice.sk/content/public/item/363ea468-9bec-4f31-96e7-b9c44c10a109) — 27. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-16-2025.md)
+  > „Dovolací súd zhodne so súdmi nižších inštancií uvádza, že skutočnosťou určujúcou pre prechod práv a povinností tvoriacich predmet dedičstva je v zmysle § 460 OZ okamih smrti poručiteľa resp. deň, ktorý súd v konaní o vyhlásenie za mŕtveho v rozsudku určil za deň smrti nezvestného, prípadne deň, ktorý nezvestný neprežil. Rozhodnutie súdu (§ 481 až 484 OZ), ktorým potvrdí nadobudnutie dedičstva alebo schváli dohodu dedičov o vyporiadaní dedičstva, len deklaruje to, čo už nastalo smrťou poručiteľa. Dovolací súd upozorňuje na svoju ustálenú rozhodovaciu prax, v zmysle ktorej v období medzi nadobudnutím dedičstva (§ 460 OZ) a potvrdením nadobudnutia dedičstva (§ 482 a 483 OZ) sú z právnych úkonov týkajúcich sa vecí (majetkových práv) z dedičstva povinní a oprávnení voči iným osobám všetci dedičia poručiteľa, ktorí dedičstvo dosiaľ neodmietli, spoločne a nerozdielne.“
+- *NS SR* [1Sžr/75/2014](https://obcan.justice.sk/content/public/item/d9be9af1-cfe8-4340-9df7-c4c4b2a53f3d) — 19. 5. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-75-2014.md)
+  > „Najvyšší súd Slovenskej republiky, považuje za potrebné úvodom zdôrazniť, že v danom prípade je nesporné, že nehnuteľnosti, ktoré boli predmetom prevodu vlastníckeho práva na základe darovacej zmluvy patria do dedičstva po poručiteľovi“
+  >
+  > „a to s poukazom na ustanovenie § 460 Občianskeho zákonníka, nakoľko rozhodnutie o povolení vkladu vlastníckeho práva v prospech obdarovanej - navrhovateľky v tomto konaní - do katastra nehnuteľností nenadobudlo za jeho života právoplatnosť.“
 
 ### § 461
 
@@ -617,6 +635,13 @@ Toto stručné, ale prakticky významné ustanovenie rieši osud úrokovej povin
 
 Ustanovenie otvára úpravu štvrtého oddielu o zmene v osobe veriteľa alebo dlžníka a zakotvuje základný inštitút postúpenia pohľadávky (cesie), teda zmluvného prevodu pohľadávky z pôvodného veriteľa (postupcu) na nového veriteľa (postupníka). Odsek 1 zdôrazňuje kľúčovú vlastnosť cesie – nevyžaduje sa súhlas dlžníka, keďže identita veriteľa je pre dlžníka v zásade právne irelevantná (dlžník musí plniť rovnaký dlh bez ohľadu na to, kto je jeho veriteľom), pričom jediným ochranným mechanizmom v prospech dlžníka je požiadavka písomnej formy postupnej zmluvy a osobitný režim oznámenia či preukázania postúpenia podľa § 526. Táto konštrukcia robí z pohľadávok relatívne obchodovateľný majetkový statok, čo má mimoriadny hospodársky význam napríklad pri faktoringu, sekuritizácii pohľadávok alebo pri bežnom obchodnom styku, kde sa pohľadávky často prevádzajú na tretie osoby na účely financovania alebo vymáhania. Odsek 2 potvrdzuje zásadu akcesority – spolu s hlavnou pohľadávkou prechádza na postupníka aj jej príslušenstvo (napríklad úroky, úroky z omeškania, zmluvné pokuty naviazané na pohľadávku) a všetky ďalšie práva s ňou spojené (napríklad zabezpečovacie práva ako záložné právo alebo ručenie, ak nie sú akcesoricky viazané výlučne na osobu pôvodného veriteľa), čím sa postupníkovi zabezpečuje rovnaké právne postavenie, aké mal pôvodný veriteľ.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/109/2024](https://obcan.justice.sk/content/public/item/642302de-d1aa-4051-92a2-e5d029d8580e) — 30. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-109-2024.md)
+  > „Podľa dovolacieho súdu je jednoznačne nositeľom práv a povinností zo spotrebiteľskej zmluvy zo dňa 29. júna 2012 žalovaná, pretože“
+  >
+  > „bola uzavretá zmluva o postúpení pohľadávky, na základe ktorej prešla na žalovanú najmä pohľadávka z citovanej zmluvy o úvere a práva s ňou spojené (t. j. aj zabezpečenie pohľadávky z predmetnej zmluvy - dohoda o zrážkach zo mzdy) a práva z rozhodcovskej doložky, ktoré boli súčasťou predmetnej zmluvy.“
+
 ### § 525
 
 **Doslovné znenie:**
@@ -972,6 +997,19 @@ Ustanovenie chráni dobromyseľného dlžníka, ktorý plní osobe odlišnej od 
 > Ak čas splnenia nie je dohodnutý, ustanovený právnym predpisom alebo určený v rozhodnutí, je dlžník povinný splniť dlh prvého dňa po tom, čo ho o plnenie veriteľ požiadal.
 
 Toto ustanovenie rieši subsidiárne určenie času splnenia záväzku pre prípad, že čas plnenia nebol určený žiadnym z primárnych spôsobov – ani dohodou strán, ani právnym predpisom, ani rozhodnutím (napríklad súdnym). V takejto situácii zákon stanovuje, že dlžník je povinný splniť dlh prvého dňa po tom, čo ho o plnenie veriteľ požiadal (tzv. záväzok splatný na požiadanie, tzv. de dato in diem) – ide teda o veriteľom iniciovanú splatnosť, ktorá vzniká jeho jednostrannou výzvou dlžníkovi, po ktorej má dlžník ešte jeden deň na to, aby si svoju povinnosť splnil, než sa dostane do omeškania podľa § 517. Toto pravidlo poskytuje riešenie pre prípady, keď strany pri uzatváraní zmluvy opomenuli výslovne dohodnúť čas plnenia, čím sa zabraňuje neistote o tom, kedy má dlžník plniť a kedy sa môže dostať do omeškania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/96/2024](https://obcan.justice.sk/content/public/item/6e4d0a2b-8323-4378-b040-67d693a33007) — 27. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-96-2024.md)
+  > „Citované ustanovenie § 563 Občianskeho zákonníka sa týka tých prípadov, keď čas splnenia nebol určený žiadnym z uvedených spôsobov. Právo určiť čas plnenia má podľa tohto ustanovenia veriteľ. Ak čas splnenia nebol dohodnutý a nebol daný ani na voľbu dlžníka, veriteľ môže kedykoľvek, hoci aj na druhý deň po uzavretí zmluvy, vyzvať dlžníka, aby plnil. Dlžník je povinný predmet záväzku splniť v nasledujúci deň po obdržaní výzvy (upomienky).“
+  >
+  > „Ak má veriteľ možnosť sám vyvolať splatnosť dlhu, má právo aj vykonať svoje právo vyplývajúce zo záväzku. Pre účely premlčania je preto významný prvý objektívny okamih, kedy tak môže urobiť a požiadať o plnenie. Rozhodujúcim je preto bezpochyby deň bezprostredne nasledujúci po dni, v ktorom dlh vznikol.“
+- *NS SR* [2Cdo/242/2021](https://obcan.justice.sk/content/public/item/58bf1c71-79ba-41fd-87b6-5ee13cccb85f) — 30. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-242-2021.md)
+  > „Za „kvalifikované požiadanie“ možno v zmysle vyššie uvedenej judikatúry k ustanoveniu § 78 OZ, resp. § 563 OZ považovať aj žalobu odo dňa jej doručenia škodcovi (žalovanému). Dovolací súd dospel k záveru, že: Aj samotná žaloba o plnenie, (až) doručením ktorej má nastať splatnosť škody, a ktorú podľa okolností možno považovať za náhradu kvalifikovanej výzvy na plnenie“
+  >
+  > „musí spĺňať požiadavky kladené na výzvu samotnú. To znamená, že aj žaloba o plnenie musí byť „kvalifikovaná“
+  >
+  > „musí z nej byť zrejmé nielen to, z akého dôvodu sa žalobca náhrady škody domáha, ale aj to, v akej výške požaduje zaplatiť takú náhradu, teda v danom prípade tak výšku uplatňovanej skutočnej škody ako aj výšku uplatňovaného ušlého zisku. Splatnosť náhrady škody potom nastáva až doručením „kvalifikovanej žaloby“.“
 
 ### § 564
 

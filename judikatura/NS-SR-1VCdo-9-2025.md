@@ -17,6 +17,11 @@
 
 *Poznámka:* Právna veta veľkého senátu k začiatku premlčacej doby (§ 104) pri nároku podľa § 13 ods. 2 uplatnenom priamo proti poisťovateľovi podľa zákona č. 381/2001 Z. z. v znení účinnom do 31. 7. 2024.
 
+**K § 106:**
+
+> „Veľký senát preto dospel k záveru, že až na základe novelizácie zákona č. 381/2001 Z.z. zákonom č. 177/2024 Z.z. s účinnosťou od 01. 08. 2024, je potrebné ustanovenie § 15 ods. 3 tohto zákona, podľa ktorého na premlčanie nároku na náhradu škody vrátane inej ujmy proti poisťovateľovi platí rovnaká úprava ako na premlčanie nároku proti osobe, ktorá škodu vrátane inej ujmy spôsobila, vykladať tak, že touto rovnakou úpravou premlčania je ustanovenie § 106 OZ. Z uvedeného a contrario vyplýva, že ustanovenie § 15 ods. 2 ZoPZP v znení účinnom do 31. 07. 2024 je potrebné vykladať tak, že rovnaká úprava premlčania nároku proti poisťovateľovi a proti osobe, ktorá škodu spôsobila, sa vzťahuje len na nárok na náhradu škody a nie aj na nárok na náhradu nemajetkovej ujmy.“
+
 ## Citované v komentári
 
 - § 13 — [01-chapter.md](../01-chapter.md)
+- § 106 — [02-chapter.md](../02-chapter.md)

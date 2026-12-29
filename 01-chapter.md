@@ -201,6 +201,13 @@ Právnické osoby
 
 Ustanovenie rozširuje kategóriu subjektov práva o právnické osoby a v odseku 2 podáva ich základnú typológiu podľa substrátu, na ktorom sú založené. Písmeno a) zahŕňa korporácie — združenia osôb (napríklad obchodné spoločnosti, občianske združenia, družstvá), písmeno b) nadačné, účelové typy právnických osôb založené na účelovom majetku (napríklad nadácie, neinvestičné fondy), písmeno c) jednotky územnej samosprávy (obce a vyššie územné celky) ako verejnoprávne korporácie a písmeno d) je otvorená zvyšková kategória, ktorá umožňuje zákonodarcovi priznať status právnickej osoby aj ďalším subjektom mimo tejto klasickej typológie. Výpočet je nutné čítať v spojení so zásadou numerus clausus právnických osôb — právnickou osobou môže byť len subjekt, ktorému tento status priznáva zákon; súkromnou dohodou nemožno vytvoriť právnickú osobu, ktorú zákon nepozná. Vo vzťahu k obchodným spoločnostiam a družstvám coby najčastejšie sa vyskytujúcim právnickým osobám v hospodárskom styku platí táto všeobecná úprava subsidiárne popri osobitnej úprave Obchodného zákonníka.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/52/2023](https://obcan.justice.sk/content/public/item/d5213213-e064-45d8-87e2-1f6b03c85069) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-52-2023.md)
+  > „V zmysle § 21 ods. 1 zákona č. 523/2004 Z. z. v ktoromkoľvek znení platí, že rozpočtová organizácia je právnickou osobou, pričom preddavková organizácia ňou v zmysle § 22 ods. 2 zákona č. 523/2004 Z. z. v ktoromkoľvek znení nie je. Z uvedeného možno vyvodiť, že žalovaný nemá právnu subjektivitu, teda spôsobilosť na práva a povinnosti, ktorú pri právnických osobách možno vyvodiť z § 18 ods. 1 zákona č. 40/1964 Zb. Občiansky zákonník v znení neskorších predpisov“
+  >
+  > „Ustanovenie § 61 CSP však ustanovuje výnimku z pravidla, že stranou sporu ako subjektom procesného práva je subjekt hmotného práva ako subjekt s právnou subjektivitou.“
+
 ### § 19
 
 **Doslovné znenie:**
@@ -356,6 +363,13 @@ Ustanovenie otvára všeobecnú úpravu zastúpenia definíciou zástupcu a zák
 
 Ustanovenie vymedzuje dva základné druhy zastúpenia podľa právneho dôvodu ich vzniku — zákonné zastúpenie, ktoré vzniká priamo zo zákona alebo na základe rozhodnutia štátneho (typicky súdneho) orgánu bez ohľadu na vôľu zastúpeného (typicky u maloletých alebo osôb s obmedzenou spôsobilosťou), a zmluvné zastúpenie na základe dohody o plnomocenstve, ktoré je prejavom autonómie vôle zastúpeného, ktorý si dobrovoľne zvolí svojho zástupcu. Toto rozlíšenie sa premieta do ďalšej štruktúry úpravy zastúpenia v zákone — Zákonné zastúpenie (§ 26 a nasl.) a Zastúpenie na základe plnomocenstva (§ 31 a nasl.) sú upravené ako samostatné pododdiely.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžr/118/2012](https://www.nsud.sk/data/att/b8a/664115.3ade97.pdf) — 13. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžr-118-2012.md)
+  > „Právny vzťah zastúpenia, pokiaľ ide o dôvody jeho vzniku, vzniká buď priamo zo zákona, na základe rozhodnutia súdu alebo iného orgánu, alebo na základe zmluvy. Podľa toho rozlišujeme: 1. zákonné zastúpenie, ktoré vzniklo priamo zo zákona alebo na základe rozhodnutia súdu či iného štátneho orgánu, 2. zmluvné zastúpenie (splnomocnenie). Pri zmluvnom zastúpení rozlišujeme: a) zmluvu, ktorou sa zakladá právny vzťah zastúpenia. Občiansky zákonník nazýva takúto zmluvu dohodou o plnomocenstve (§ 23).“
+  >
+  > „b) právny vzťah zastúpenia ako vzťah medzi zástupcom a zastúpeným, ktorý je daný predmetom a obsahom (vzájomnými právami a povinnosťami) zastúpenia; c) plnomocenstvo ako osvedčenie o existencii právneho vzťahu zastúpenia.“
+
 ### § 24
 
 **Doslovné znenie:**
@@ -426,6 +440,17 @@ Zastúpenie na základe plnomocenstva
 
 Ustanovenie otvára úpravu zmluvného zastúpenia na základe plnomocenstva, ktoré je najčastejšou formou zastúpenia v bežnom aj obchodnom styku. Zastúpiť sa možno dať tak fyzickou, ako aj právnickou osobou; podstatnou náležitosťou plnomocenstva je vymedzenie rozsahu splnomocnencovho oprávnenia, ktoré určuje hranice, v rámci ktorých zastúpenie pôsobí voči splnomocniteľovi. Odsek 2 rieši technickú otázku, kto v mene splnomocnenej právnickej osoby fakticky vykonáva oprávnenie zo zastúpenia — je to jej štatutárny orgán, prípadne osoba, ktorej štatutárny orgán plnomocenstvo ďalej udelí. Odsek 3 pripúšťa spoločné plnomocenstvo pre viacerých splnomocnencov s dispozitívnym pravidlom, že títo musia konať spoločne, ak splnomocniteľ neurčí inak (napríklad možnosť konať samostatne). Odsek 4 upravuje formálne požiadavky na plnomocenstvo — písomná forma je potrebná vtedy, keď ju vyžaduje samotný právny úkon, ktorý sa má na základe plnomocenstva urobiť, a tiež vtedy, keď plnomocenstvo nie je obmedzené len na jeden konkrétny úkon (tzv. generálne alebo druhovo vymedzené plnomocenstvo). Tento inštitút má v hospodárskom styku mimoriadny praktický význam napríklad pri udeľovaní prokúry a iných obchodných splnomocnení podľa Obchodného zákonníka, ktorý na všeobecnú občianskoprávnu úpravu plnomocenstva nadväzuje a v niektorých aspektoch ju modifikuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/44/2025](https://obcan.justice.sk/content/public/item/250237d7-befb-485a-b29f-fe0930e813ed) — 26. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-44-2025.md)
+  > „Takéto plnomocenstvo, keďže sa malo týkať písomného právneho úkonu, t. j. písomne realizovanej ponuky na realizáciu predkupného práva k nehnuteľnostiam, muselo mať v zmysle § 31 OZ písomnú formu.“
+- *NS SR* [5Obdo/57/2019](https://obcan.justice.sk/content/public/item/8b22924c-022c-4309-bdab-19f37d8466db) — 22. 10. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-57-2019.md)
+  > „V zmysle citovaného ust. § 31 ods. 1 OZ je pre platnosť plnomocenstva rozhodujúce vymedzenie rozsahu splnomocnencovho oprávnenia konať za splnomocniteľa.“
+  >
+  > „Citované ustanovenie síce uvádza, že právne úkony právnickej osoby vo všetkých veciach robia štatutárne orgány, avšak táto konštrukcia je použitá práve pre vymedzenie univerzálneho oprávnenia konať v mene právnickej osoby a nepredstavuje preto obmedzenie, resp. vylúčenie zastúpenia právnickej osoby.“
+  >
+  > „Z hľadiska osoby splnomocnenca, základné požiadavky na jeho osobu ako zástupcu vyplývajú zo spoločnej úpravy zastúpenia, pričom splnomocnencom nemôže byť osoba, ktorá nie je sama spôsobilá na právny úkon, o ktorý ide, ani osoba, ktorej záujmy sú v rozpore so záujmami splnomocniteľa (§ 22 ods. 2 OZ).“
+
 ### § 32
 
 **Doslovné znenie:**
@@ -488,6 +513,17 @@ Ustanovenie komplexne upravuje zánik plnomocenstva a s ním spojené ochranné 
 
 PRÁVNE ÚKONY
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/207/2022](https://obcan.justice.sk/content/public/item/9f49cde6-4952-49db-86f8-49b172c4d838) — 30. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-207-2022.md)
+  > „Je zrejmé, že pri predaji nehnuteľností dochádza k viacerým právnym úkonom v rôznom čase. Vykonaním každého z týchto právnych úkonov samostatne v zmysle § 33b ods. 1 písm. a) Občianskeho zákonníka zaniká plnomocenstvo na tento konkrétny právny úkon, aj keď ide o spoločné plnomocenstvo na neurčitý počet právnych úkonov týkajúcich sa toho istého cieľa vymedzeného v plnomocenstve (predaj nehnuteľností a s tým súvisiace úkony). Teda podpisom kúpnej zmluvy zaniklo plnomocenstvo na podpis kúpnej zmluvy a prevzatím kúpnej ceny zaniklo plnomocenstvo na prevzatie kúpnej ceny.“
+- *NSS SR* [1Svk/64/2022](https://obcan.justice.sk/content/public/item/bca6cff6-9645-43d2-ba59-63aadd495049) — 29. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-1Svk-64-2022.md)
+  > „Podľa kasačného súdu predmetné plnomocenstvo už bolo konzumované tým, že na jeho podklade bola uzatvorená jednak kúpna zmluva (12.12.2011) ako i vyhotovený návrh na vklad (24.1.2012). Samotná skutočnosť, že do smrti predávajúceho ešte nebol formálne doručený návrh na vklad na orgán katastra, nemala žiaden dopad na obsah uvedených právnych úkonov teda kúpnej zmluvy a návrhu na vklad. Fyzicky doručiť v písomnej podobe spísaný návrh na vklad ako i kúpnu zmluvu na orgán katastra (priamo alebo prostredníctvom pošty či iného doručovateľa) môže totiž nielen účastník zmluvy, resp. podávateľ návrhu na vklad ale ktorákoľvek iná nimi poverená osoba.“
+- *NSS SR* [8Sfk/26/2023](https://obcan.justice.sk/content/public/item/ef714d83-3f50-4b2c-93c1-ffca5bb48be6) — 25. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-26-2023.md)
+  > „Navyše kasačný súd dodáva, že podľa odbornej literatúry“
+  >
+  > „ako aj podľa rozhodovacej činnosti Najvyššieho súdu Slovenskej republiky (rozhodnutie sp. zn. 3 MCdo 18/2009 zo dňa 21. októbra 2010) je potrebné rozlišovať medzi ukončením dohody o zastúpení (titulu pre zastúpenie) a ukončením splnomocnenia/plnomocenstva (plnej moci).“
+
 ### § 34
 
 **Doslovné znenie:**
@@ -495,6 +531,15 @@ PRÁVNE ÚKONY
 > Právny úkon je prejav vôle smerujúci najmä k vzniku, zmene alebo zániku tých práv alebo povinností, ktoré právne predpisy s takýmto prejavom spájajú.
 
 Ustanovenie podáva legálnu definíciu právneho úkonu, ktorý je ústredným pojmom celej štvrtej hlavy a jedným z najvýznamnejších pojmov súkromného práva vôbec. Definičnými znakmi sú prejav vôle (vonkajšie, poznateľné vyjadrenie vnútorného rozhodnutia) a jeho smerovanie k právnym následkom — vzniku, zmene alebo zániku práv a povinností, ktoré s takýmto prejavom spája právny predpis. Slovo „najmä" naznačuje, že právny úkon môže smerovať aj k iným než k týmto trom klasickým následkom (napríklad k určeniu obsahu už existujúceho práva). Právny úkon je tak potrebné odlišovať od iných právnych skutočností, ktoré právne následky vyvolávajú nezávisle od vôle konajúceho subjektu (napríklad plynutie času, škodová udalosť). Pojem právneho úkonu je základom pre všetky ďalšie ustanovenia štvrtej hlavy — o forme, platnosti, neplatnosti a výklade právnych úkonov, ako aj pre osobitnú kategóriu zmlúv, ktoré predstavujú dvoj- alebo viacstranný právny úkon.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7CdoPr/7/2025](https://obcan.justice.sk/content/public/item/23b28a8f-c9e5-4f40-aed9-9bed47b7291f) — 30. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7CdoPr-7-2025.md)
+  > „I keď súd v konaní o žalobe na určenie neplatnosti výpovede danej z dôvodu podľa § 63 ods. 1 písm. b) ZP neskúma platnosť rozhodnutia zamestnávateľa o organizačnej zmene [také rozhodnutie nie je právnym úkonom v zmysle § 34 Občianskeho zákonníka (platí tu subsidiárna pôsobnosť Občianskeho zákonníka)], ale iba skutočnosťou (faktickým úkonom), ktorá je hmotnoprávnym predpokladom pre samotný právny úkon (skončenie pracovného pomeru), zaoberá sa však s ním ako jedným z predpokladov, ktoré zákon ustanovuje pre platnosť výpovede“
+- *NS SR* [8CdoPr/1/2025](https://obcan.justice.sk/content/public/item/961b3f22-371f-40f8-9fe7-186cfb3af0b0) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-1-2025.md)
+  > „Dovolací súd konštatuje, že „Oznámenie o skončení pracovného pomeru“ nemožno považovať za právny úkon v zmysle § 15 Zákonníka práce ani § 34 Občianskeho zákonníka.“
+  >
+  > „V súdenom prípade právnou skutočnosťou na základe, ktorej pracovný pomer skončil bola v zmysle § 59 ods.2 Zákonníka práce právna udalosť - uplynutie pracovného pomeru na dobu určitú.“
 
 ### § 35
 
@@ -672,6 +717,18 @@ Odporovateľné právne úkony
 
 Ustanovenie upravuje inštitút odporovateľnosti (actio Pauliana) — nástroj ochrany veriteľa proti dlžníkovým právnym úkonom, ktorými dlžník zmenšuje svoj majetok na úkor veriteľovej vymáhateľnej pohľadávky. Odsek 1 vymedzuje základné oprávnenie veriteľa domáhať sa súdneho určenia, že konkrétny dlžníkov úkon je voči nemu (nie voči tretím osobám všeobecne) právne neúčinný, pričom toto právo má veriteľ nezávisle od toho, či je jeho pohľadávka voči dlžníkovi už vymáhateľná, alebo dokonca už bola uspokojená (napríklad z iného majetku). Odseky 2 až 5 vymedzujú jednotlivé skutkové podstaty odporovateľných úkonov podľa miery blízkosti medzi dlžníkom a osobou, s ktorou (alebo v prospech ktorej) úkon urobil — pri úkonoch s nespriaznenými osobami sa vyžaduje preukázanie úmyslu ukrátiť veriteľa, ktorý musel byť druhej strane známy (odsek 2), zatiaľ čo pri úkonoch s osobami blízkymi alebo majetkovo či personálne prepojenými právnickými osobami (odseky 3 a 4) sa úmysel ukrátenia predpokladá a dôkazné bremeno sa obracia — druhá strana sa zbaví zodpovednosti, len ak preukáže, že úmysel dlžníka ani pri náležitej starostlivosti nemohla poznať. Táto konštrukcia má osobitný praktický význam v obchodnom styku, kde majetkové a personálne prepojenia medzi dlžníkom a spriaznenými právnickými osobami (napríklad cez spoločníkov, štatutárne orgány alebo prokuristov) sú časté a predstavujú typický nástroj vyvádzania majetku pred veriteľmi. Odsek 5 dopĺňa samostatnú skutkovú podstatu pre prevzatie záväzku bez primeraného protiplnenia, ktoré vedie k platobnej neschopnosti dlžníka alebo je vedené úmyslom poškodiť veriteľa, čo rozširuje ochranu veriteľa aj na situácie, keď dlžník síce formálne nekoná v prospech blízkej osoby, ale svojím konaním fakticky znevýhodňuje existujúcich veriteľov v prospech nového záväzku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2024.md)
+  > „Veriteľ svoje právo odporovať, ktoré uplatnil pred vyhlásením konkurzu na majetok dlžníka a vedie sa o ňom osobitné súdne konanie odlišné od konania konkurzného, nestráca. Samotné určenie neúčinnosti odporovaného právneho úkonu rovnako nepredstavuje uspokojenie ukrátenej pohľadávky veriteľa-žalobcu a preto ním nemôže prísť k ukráteniu ostatných veriteľov, ktorí prihlásili svoje pohľadávky do konkurzu.“
+  >
+  > „vyhlásenie konkurzu na majetok dlžníka podľa zákona o konkurze a reštrukturalizácii v znení účinnom do 31. decembra 2015 na konanie o odporovacej žalobe podľa § 42a Občianskeho zákonníka smerujúcej proti tretej osobe, s ktorou urobil dlžník pred vyhlásením konkurzu odporovaný právny úkon nemá žiadny vplyv a konajúci súd môže o takejto odporovacej žalobe veriteľa meritórne rozhodnúť.“
+  *Poznámka:* Záver sa týka zákona o konkurze a reštrukturalizácii v znení účinnom do 31. decembra 2015.
+- *NS SR* [6Cdo/49/2024](https://obcan.justice.sk/content/public/item/af238afc-5ee5-4887-aa57-89f7c1fd68c6) — 28. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-49-2024.md)
+  > „Zásadnou podmienkou odporovateľnosti právneho úkonu v zmysle ustanovenia § 42a ods. 1 OZ je to, že právny úkon ukracuje uspokojenie veriteľovej pohľadávky a že pohľadávka, ktorej uspokojenie bolo ukrátené, je vymáhateľná.“
+- *NS SR* [3Obdo/25/2024](https://obcan.justice.sk/content/public/item/df9e76e7-4014-4528-b3f7-df828d8d4b46) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-25-2024.md)
+  > „Súčasťou rozhodovania súdu o návrhu na určenie neplatnosti právneho úkonu nie je rozhodovanie o prípadnej neúčinnosti právneho úkonu, súd ani nemá povinnosť posudzovať neúčinnosť právneho úkonu v zmysle § 42a OZ z úradnej povinnosti. Nešlo preto len o zmenu formulácie petitu zo strany žalobkyne, ale žalobkyňa svojím podaním zmenila právny dôvod podanej žaloby, čím uplatnila odlišný právny nárok.“
+
 ### § 42b
 
 **Doslovné znenie:**
@@ -812,6 +869,18 @@ Ustanovenie upravuje osobitný režim účinnosti zmlúv, ktorých zverejnenie v
 > (2) Odstúpením od zmluvy sa zmluva od začiatku zrušuje, ak nie je právnym predpisom ustanovené alebo účastníkmi dohodnuté inak.
 
 Ustanovenie upravuje všeobecný inštitút odstúpenia od zmluvy ako jednostranného práva ukončiť zmluvný vzťah. Odsek 1 zdôrazňuje, že odstúpenie nie je voľne dostupným prostriedkom — jeho uplatnenie predpokladá buď zákonný dôvod (Občiansky zákonník aj osobitné predpisy priznávajú právo odstúpiť v celom rade konkrétnych situácií, napríklad pri podstatnom porušení zmluvy, pri omyle, pri tiesni a nápadne nevýhodných podmienkach podľa § 49), alebo zmluvné dojednanie účastníkov (odstupné právo dohodnuté v zmluve, napríklad viazané na určitú skutočnosť alebo lehotu). Odsek 2 upravuje účinky odstúpenia, ktoré pôsobí zásadne ex tunc — zmluva sa zrušuje od počiatku, akoby vôbec nebola uzavretá, s dôsledkom povinnosti vrátiť si vzájomne poskytnuté plnenia. Táto zásada je dispozitívna, právny predpis alebo dohoda účastníkov môžu určiť odlišný (ex nunc) účinok, čo je typické najmä pri zmluvách s postupným (napríklad nájomným alebo iným trvajúcim) plnením, kde by spätné zrušenie viedlo k neprimeraným komplikáciám pri vyporiadaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/43/2023](https://obcan.justice.sk/content/public/item/c9917eee-7087-47dd-b8f8-c35df1b0e903) — 30. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-43-2023.md)
+  > „Podľa právnej vety rozsudku Najvyššieho súdu Slovenskej republiky z 29. februára 2012, sp. zn. 1Cdo/48/2010 „predpokladom (podmienkou) platnosti a účinnosti hmotnoprávneho úkonu odstúpenia od zmluvy“
+  >
+  > „smerujúceho k právnemu dôsledku podľa § 48 ods. 2 Občianskeho zákonníka, ktorým je zrušenie zmluvy, je, že zmluva, ku ktorej sa odstúpenie vzťahuje, nie je absolútne neplatnou; inak je odstúpenie od zmluvy neplatné pre rozpor so zákonom.“
+- *NS SR* [8Cdo/146/2024](https://obcan.justice.sk/content/public/item/89980d9c-e460-42a2-97cf-3fd7f4aaae4b) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-146-2024.md)
+  > „Odstúpenie od zmluvy je jednostranný, adresovaný právny úkon, ktorý sa stáva účinným tým, že dôjde do dispozičnej sféry adresáta. V zmysle § 48 ods. 1 Občianskeho zákonníka možno odstúpiť od zmluvy, len ak je to v Občianskom zákonníku alebo v inom zákone pre konkrétny prípad stanovené, alebo ak bolo odstúpenie dohodnuté medzi účastníkmi zmluvy. Dohoda o odstúpení pritom nemusí byť viazaná na existenciu nejakého dôvodu. Pre odstúpenie od zmluvy tam, kde zmluva bola uzavretá písomne, platí, že aj odstúpenie musí byť písomné; inak zákon pre odstúpenie od zmluvy nevyžaduje žiadnu zvláštnu formu, preto odstúpiť od zmluvy možno písomne aj ústne“
+  *Poznámka:* Ide o citát z uznesenia NS SR sp. zn. 4Cdo/111/2008, na ktorý dovolací súd v tomto rozhodnutí poukazuje.
+- *NS SR* [1Sžr/51/2013](https://obcan.justice.sk/content/public/item/b9148568-9e1b-4636-81cf-118bc4ed6832) — 10. 6. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-51-2013.md)
+  > „katastrálny zákon v poznámke pod 10d/ (v ustanovení § 31b ods. 1 písm. b/) odkazuje na ustanovenie § 48 Občianskeho zákonníka, ktorý v žiadnom prípade nepripúšťa akési „oživenie" zmluvy po tom, čo od nej raz účastníci odstúpili.“
 
 ### § 49
 
