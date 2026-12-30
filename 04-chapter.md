@@ -356,6 +356,13 @@ Ustanovenie rozširuje pôsobnosť ochrany oprávneného dediča podľa § 485 a
 
 Toto ustanovenie otvára ôsmu časť Občianskeho zákonníka upravujúcu záväzkové právo a poskytuje legálnu definíciu základného pojmu tejto oblasti – záväzkového právneho vzťahu. Definícia je postavená na klasickej rímskoprávnej koncepcii obligácie ako relatívneho právneho vzťahu medzi dvoma (alebo viacerými) presne určenými subjektmi – veriteľom, ktorému vzniká subjektívne právo na plnenie (pohľadávka), a dlžníkom, ktorému vzniká zodpovedajúca povinnosť (dlh) toto plnenie poskytnúť. Na rozdiel od vecných práv, ktoré pôsobia voči každému (erga omnes), záväzkové vzťahy majú relatívny charakter – zaväzujú len konkrétne určené strany tohto vzťahu. Táto úvodná definícia má systematický význam, keďže vymedzuje predmet celej ôsmej časti zákona a slúži ako interpretačné východisko pre výklad ďalších ustanovení upravujúcich vznik, obsah, zmeny a zánik záväzkov, ktoré sa uplatňujú aj v obchodnoprávnych vzťahoch v rozsahu, v akom Obchodný zákonník neobsahuje osobitnú úpravu alebo výslovne odkazuje na Občiansky zákonník.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/73/2024](https://obcan.justice.sk/content/public/item/b5eb2d2c-888e-4178-b8e1-8646d5dc29e8) — 18. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-73-2024.md)
+  > „Nemožno však prisvedčiť názoru, že by miestom plnenia peňažného dlhu mal byť podľa dohody účastníkov bankový účet nie tretej osoby, ale samotného dlžníka. Dojednanie takéhoto miesta plnenia odporuje podstate záväzkového vzťahu, v ktorom má veriteľ právo na plnenie (pohľadávka) od dlžníka a dlžníkovi vzniká povinnosť splniť záväzok“
+  >
+  > „Spôsob plnenia, čas plnenia i miesto plnenia sú len jednotlivé atribúty riadneho a včasného splnenia dlhu, ako spôsobu zániku záväzku a žiadnemu tomuto atribútu nemožno pripisovať význam, ktorý by viedol k popretiu práva veriteľa na plnenie.“
+
 ### § 489
 
 **Doslovné znenie:**
@@ -907,6 +914,11 @@ Toto ustanovenie upravuje osobitný zabezpečovací inštitút dohody o zrážka
 > Pohľadávku možno zabezpečiť aj záložnou zmluvou. Ako sa zabezpečuje pohľadávka zálohom veci alebo práva, je upravené v časti o vecných právach.
 
 Ustanovenie stručne pripomína existenciu záložného práva ako ďalšieho, systematicky odlišne umiestneného zabezpečovacieho inštitútu a odkazuje na jeho podrobnú úpravu v časti Občianskeho zákonníka venovanej vecným právam. Táto legislatívno-technická konštrukcia odráža skutočnosť, že záložné právo má na rozdiel od ostatných zabezpečovacích inštitútov upravených v tomto oddiele (zmluvná pokuta, ručenie, zabezpečovací prevod práva) povahu vecného práva pôsobiaceho voči tretím osobám (erga omnes), a preto jeho komplexná úprava systematicky patrí do časti zákona upravujúcej vecné práva, nie do záväzkového práva, hoci funkčne slúži tomu istému účelu ako ostatné zabezpečovacie inštitúty v tomto oddiele – zabezpečeniu splnenia pohľadávky. Toto ustanovenie tak plní najmä orientačnú, prierezovú funkciu v systematike zákona.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/46/2025](https://obcan.justice.sk/content/public/item/608ddf70-01fb-43de-b137-f986c0ac773e) — 29. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-46-2025.md)
+  > „Podľa judikatúry najvyššieho súdu disimulované zmluvné dojednanie, účelom ktorého bolo, aby pohľadávka veriteľa bola uspokojená tak, že na neho prejde vlastnícke právo k veci slúžiacej (podľa ich skutočnej vôle ako záloh) na zabezpečenie pohľadávky, predstavuje dojednanie spôsobu realizácie záložného práva spôsobom, ktorý nie je zákonom dovolený a prieči sa § 552 OZ v spojení s § 151a až § 151j OZ (sp. zn. 3Cdo/144/2010). Obdobne podľa judikatúry najvyššieho súdu zmluva, ktorej skutočným účelom je uspokojenie pohľadávky záložného veriteľa tým, že založená vec prechádza do jeho vlastníctva, je v rozpore s účelom záložného práva (§ 552 OZ v spojení s § 151a až § 151j OZ) a je neplatná, lebo obchádza zákon [(§ 39 OZ), (sp. zn. 2MCdo/2/2006)].“
 
 ### § 553
 

@@ -239,6 +239,18 @@ Druhá hlava
 
 Prechodné a zrušovacie ustanovenia k úpravám účinným od 1. apríla 1964 (zákon č. 40/1964 Zb.)
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/31/2023](https://obcan.justice.sk/content/public/item/3b2f73a0-0a1e-46fc-bfa4-d6039312f2d2) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-31-2023.md)
+  > „Podstatou analógie zákona je, že ak sa vyskytne faktická situácia zákonom neriešená, tzv. medzera v zákone, posúdi sa podľa ustanovení zákona, ktoré upravujú faktickú situáciu podobnú.“
+  >
+  > „Týmto spôsobom možno však postupovať len v prípade, že sa jedná o tzv. medzeru v zákone teda, že otázka vylúčenia podielového spoluvlastníka z užívania spoločného bytu, domu je zákonom neriešená, pretože takúto situáciu zákonodarca nepredpokladal, nepomyslel na ňu, a preto ju ani v zákone nemohol upraviť. O takýto prípad tu však nejde. 35.1. Dovolací súd tento názor plne podporuje“
+  *Poznámka:* Dovolací súd si výslovne osvojil právny názor súdov nižšej inštancie o podmienkach analógie zákona.
+- *NS SR* [1Cdo/119/2024](https://obcan.justice.sk/content/public/item/12bb149b-6c79-4b1d-9da7-ec995ad1ddc4) — 24. 6. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-119-2024.md)
+  > „Aj dovolací súd v rozhodnutiach sp. zn. 5Cdo/163/2021 a 7Cdo/164/2023 uviedol, že na právne vzťahy medzi záložnými veriteľmi a vlastníkom bytu alebo rodinného domu pri zániku jeho vlastníctva na základe uplatnenia záložného práva nie je v zmysle § 853 ods. 2 Občianskeho zákonníka možná aplikácia ustanovenia § 3 Občianskeho zákonníka o rozpore výkonu práva s dobrými mravmi. Toto ustanovenie bolo doplnené do Občianskeho zákonníka s účinnosťou od 11. 09. 1999 novelou vykonanou zákonom č. 252/1999 Z.z. v záujme "rozbehnutia" hypotekárnych obchodov a právnej istoty (viď. dôvodová správa k zákonu).“
+  >
+  > „Uvedené však neznamená, že pri výkone záložného práva predajom predmetu zálohu na dobrovoľnej dražbe nie je možné skúmať primeranosť, rozumej proporcionalitu. Princíp proporcionality/ primeranosti patrí medzi základné princípy právneho štátu. Ak sa pri výkone záložného práva má na dobrovoľnej dražbe predať nehnuteľnosť slúžiaca na bývanie, dochádza tým k stretu dvoch základných práv, a to práva záložného veriteľa vlastniť majetok (čl. 20 Ústavy) a práva vlastníka predmetu zálohu na obydlie (čl. 21 Ústavy).“
+
 ### § 854
 
 **Doslovné znenie:**

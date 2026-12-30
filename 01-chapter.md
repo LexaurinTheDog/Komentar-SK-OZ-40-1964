@@ -12,6 +12,11 @@
 
 Úvodné ustanovenie vymedzuje účel a predmet celého kódexu. Ústavnoprávny rámec (ochrana osobnosti, nedotknuteľnosť vlastníctva) je tu zdôraznený zámerne — Občiansky zákonník sa chápe ako predpis, ktorý napĺňa a rozvíja ústavou garantované práva fyzických a právnických osôb v rovine súkromného práva. Odsek 2 vymedzuje predmet úpravy pomerne široko: majetkové vzťahy fyzických a právnických osôb navzájom, ich majetkové vzťahy so štátom, ako aj vzťahy vyplývajúce z práva na ochranu osobnosti. Kľúčová je subsidiarita vyjadrená slovným spojením „pokiaľ tieto občianskoprávne vzťahy neupravujú iné zákony" — Občiansky zákonník tak plní úlohu všeobecného predpisu (lex generalis) vo vzťahu k osobitným kódexom, predovšetkým k Obchodnému zákonníku, ktorý upravuje obchodné záväzkové vzťahy medzi podnikateľmi. Tam, kde osobitný predpis mlčí alebo priamo odkazuje na Občiansky zákonník (čo je typické najmä pri všeobecných inštitútoch ako premlčanie, zodpovednosť za škodu, či základné pojmy právneho úkonu), nastupuje subsidiárna aplikácia tohto kódexu. Odsek 3 rozširuje pôsobnosť zákona aj na duševné vlastníctvo, opäť len subsidiárne voči osobitným predpisom (autorský zákon, predpisy o priemyselnom vlastníctve).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/14/2021](https://obcan.justice.sk/content/public/item/f8158a51-ec8a-493f-9d4c-2cbc00843b87) — 27. 7. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-14-2021.md)
+  > „Z § 1 Občianskeho zákonníka vyplýva, že tento právny predpis upravuje občianskoprávne vzťahy, pod ktoré spadajú primárne majetkové, osobné a osobnomajetkové vzťahy. Pôsobnosť Obchodného zákonníka sa v zmysle § 1 ods. 1 tohto právneho predpisu týka postavenia podnikateľov, obchodných záväzkových vzťahov a iných vzťahov súvisiacich s podnikaním. 19. Právne vzťahy medzi colnou správou a žalobcom majú osobitnú právnu úpravu v Colnom zákone a zákone o DPH, kde je upravené účastníctvo konania. Preto rozširujúco nemožno túto právnu úpravu meniť s poukazom na právne normy, ktoré sa týkajú súkromnoprávnych vzťahov.“
+
 ### § 2
 
 **Doslovné znenie:**
@@ -94,6 +99,13 @@ Fyzické osoby
 > (2) Smrťou táto spôsobilosť zanikne. Ak smrť nemožno preukázať predpísaným spôsobom, súd fyzickú osobu vyhlási za mŕtvu, ak zistí jej smrť inak. Za mŕtvu súd vyhlási aj nezvestnú fyzickú osobu, ak so zreteľom na všetky okolnosti možno usúdiť, že už nežije.
 
 Toto ustanovenie upravuje právnu subjektivitu (spôsobilosť na práva a povinnosti) fyzickej osoby, ktorá vzniká narodením a je nescudziteľná a nezrieknuteľná po celý život. Osobitne významná je tzv. nasciturová fikcia v druhej vete odseku 1 — počaté, ale ešte nenarodené dieťa (nasciturus) sa považuje za nositeľa práv, avšak túto spôsobilosť nadobúda len podmienečne, pod rozväzovacou podmienkou, že sa narodí živé; ak sa dieťa nenarodí živé, hľadí sa naň, akoby právnu subjektivitu nikdy nemalo. Praktický význam má táto úprava predovšetkým v dedičskom práve, kde sa počaté dieťa zohľadňuje ako dedič. Odsek 2 upravuje zánik spôsobilosti smrťou a inštitút vyhlásenia za mŕtveho, ktorý rieši situácie, keď smrť nemožno preukázať štandardným spôsobom (napríklad úmrtným listom), ale okolnosti nasvedčujú, že osoba už nežije, ako aj prípad nezvestnosti, keď sa osoba dlhodobo nenachádza a všetky okolnosti nasvedčujú jej smrti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Svk/23/2023](https://obcan.justice.sk/content/public/item/bbb6b6bf-6137-4218-90f6-631ceec063ad) — 14. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Svk-23-2023.md)
+  > „Spôsobilosť žalobkyne 2/ ako fyzickej osoby mať práva a povinnosti a spôsobilosť vlastnými právnymi úkonmi nadobúdať práva a brať na seba povinnosti (procesná spôsobilosť) smrťou zanikla“
+  >
+  > „Vzhľadom k tomu, že predmetom preskúmavacieho súdneho konania v danej veci je preskúmanie zákonnosti rozhodnutia žalovaného správneho orgánu, ktoré rozhodnutie podmieňovalo majetkové nároky zomrelej žalobkyne 2/, ktoré jej smrťou ako po poručiteľke patria do dedičstva, do práv a povinností žalobkyne 2/ v dôsledku jej smrti na základe univerzálnej sukcesie vstúpili dedičia a to nielen do jej majetkových práv vyplývajúcich z hmotnoprávnych predpisov, ale aj do jej práv vyplývajúcich z procesnoprávnych predpisov, keďže ide o konanie, ktoré bolo začaté na základe aj jej žaloby.“
 
 ### § 8
 
@@ -282,6 +294,11 @@ Ustanovenie upravuje konanie právnickej osoby navonok, ktoré sa uskutočňuje 
 Ustanovenie zrkadlovo k § 19 upravuje zánik právnickej osoby, opäť s rozlíšením dvoch fáz — zrušenia (rozhodnutie alebo skutočnosť, ktorá vedie k ukončeniu činnosti) a zániku (okamih straty právnej subjektivity, ktorý pri registrovaných právnických osobách nastáva výmazom z registra). Medzi zrušením a zánikom prebieha spravidla likvidácia, ktorej účelom je vyporiadať majetok a záväzky právnickej osoby predtým, než definitívne zanikne; likvidácia sa nevyžaduje, ak celé imanie prechádza na právneho nástupcu (napríklad pri zlúčení alebo splynutí) alebo ak osobitný zákon ustanovuje inak. Odsek 4 explicitne odkazuje na Obchodný zákonník ako na predpis, ktorého ustanovenia o likvidácii obchodných spoločností sa subsidiárne, primerane použijú aj na likvidáciu iných právnických osôb, ktoré nemajú vlastnú podrobnú úpravu likvidácie — ide o typický príklad legislatívnej techniky odkazu, ktorý zabraňuje duplicitnej úprave rovnakého inštitútu vo viacerých kódexoch.
 
 Záujmové združenia právnických osôb
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/13/2020](https://obcan.justice.sk/content/public/item/252a36d2-4568-4213-957e-11806fbd8a75) — 30. 3. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-13-2020.md)
+  > „Konanie o odvolaní likvidátora alebo jeho nahradení inou osobou sa začína len na návrh. V právomoci súdu je odvolať likvidátora a nahradiť ho inou osobou: - podľa § 71 ods. 1 Obchodného zákonníka v spojení s § 20a ods. 4 Občianskeho zákonníka na návrh likvidátora, ak nemožno od neho spravodlivo požadovať, aby funkciu vykonával, pričom takýto návrh na odvolanie z funkcie môže podať iba likvidátor, ktorému hmotné právo neumožňuje, aby z funkcie odstúpil vlastným prejavom vôle, - podľa § 71 ods. 6 Obchodného zákonníka v spojení s § 20a ods. 4 Občianskeho zákonníka na návrh osoby, ktorá na tom osvedčí právny záujem, ak likvidátor porušuje svoje povinnosti“
 
 ### § 20f
 
@@ -766,6 +783,17 @@ Ustanovenie upravuje procesné a účinkové aspekty odporovateľnosti. Odsek 1 
 
 Zmluvy
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/90/2019](https://www.nsud.sk/data/att/452/511493.ce89ca.pdf) — 24. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-90-2019.md)
+  > „Záver, že by sa veriteľ nemohol domáhať určenia neúčinnosti právneho úkonu dlžníka voči tretej osobe, z ustanovenia § 42b ods. 4 Občianskeho zákonníka nevyplýva.“
+  >
+  > „V kontexte rozhodovanej veci je nesprávnosť záverov súdov nižšej inštancie zvýraznená tým, že žalobca by pri ich akceptácii nemal žiadnu možnosť brániť sa proti ukracujúcemu právnemu úkonu dlžníka … v dôsledku čoho bolo vylúčené aj právo žalobcu domáhať sa voči uvedenej spoločnosti aj nároku na náhradu podľa § 42b ods. 4 Občianskeho zákonníka, keďže toto je podmienené existenciou právoplatného rozsudku, ktorým bola vyslovená neúčinnosť právneho úkonu dlžníka, a súčasná nemožnosť uspokojenia sa veriteľa z toho, čo ušlo z dlžníkovho majetku neúčinným právnym úkonom.“
+- *NS SR* [4Cdo/208/2019](https://www.nsud.sk/data/att/ac7/507482.63823a.pdf) — 25. 11. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-208-2019.md)
+  > „Odporovateľné právne úkony sú také právne úkony, ktoré ukracujú uspokojenie vymáhateľnej pohľadávky veriteľa a sú dlžníkom urobené s takýmto ukracujúcim úmyslom (in fraudem creditoris).“
+  >
+  > „Dovolací súd preto uzatvára, že podľa § 42a a § 42b Občianskeho zákonníka možno úspešne odporovať aj ekvivalentným právnym úkonom. Názor, v zmysle ktorého úspešné odporovanie takýmto právnym úkonom je bez ďalšieho vylúčené, lebo objektívne nevedú k zmenšeniu majetku dlžníka, a tak nimi k ukráteniu veriteľa z povahy veci ani nemôže dôjsť, nie je správny.“
+
 ### § 43
 
 **Doslovné znenie:**
@@ -855,6 +883,13 @@ Ustanovenie zakotvuje všeobecný recipientný princíp účinnosti jednostrann�
 
 Ustanovenie konkretizuje pre oblasť zmlúv všeobecnú úpravu formy právnych úkonov z § 40. Písomná forma je kogentne vyžadovaná predovšetkým pre zmluvy o prevode nehnuteľností, čo zodpovedá osobitnému významu evidencie a preukázateľnosti prevodov vlastníctva k nehnuteľnostiam (súvisiacim s katastrálnym konaním a zásadou publicity katastra), a ďalej pre všetky zmluvy, pri ktorých túto formu vyžaduje osobitný zákon alebo samotní účastníci. Odsek 2 zjednodušuje požiadavku na písomnú formu pre bežné zmluvy tak, že postačuje, ak boli písomné návrh a prijatie, aj keď nejde o jedinú listinu podpísanú oboma stranami súčasne (napríklad výmena písomností). Pri prevode nehnuteľností je však táto výnimka vylúčená — zákon tu vyžaduje zvýšenú formálnu istotu v podobe jedinej listiny, na ktorej sú prejavy oboch (všetkých) účastníkov, čo uľahčuje kataster nehnuteľností pri overovaní pravosti a úplnosti zmluvy predloženej na zápis vkladu vlastníckeho práva.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/133/2017](https://obcan.justice.sk/content/public/item/d3604f13-10f6-44c7-9112-a3fe68e5bcab) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-133-2017.md)
+  > „Medzi podstatné zložky kúpnej zmluvy patrí nielen údaj o predmete kúpy, ale aj uvedenie kúpnej ceny. Ak má mať kúpna zmluva písomnú formu, musí byť písomne zachytená, teda aj kúpna cena v tejto zmluve dojednaná“
+  >
+  > „Neuzatvorenie kúpnych zmlúv v písomnej forme znamenalo nemožnosť vzniku platných kúpnych zmlúv. Úvaha súdov nižších inštancií o platnosti kúpnych zmlúv by bola správna v prípade, ak by zákon nevyžadoval písomnú formu zmluvy a k jej uzavretiu by postačovala neformálna zhoda účastníkov na jej obsahu.“
+
 ### § 47
 
 **Doslovné znenie:**
@@ -866,6 +901,13 @@ Ustanovenie konkretizuje pre oblasť zmlúv všeobecnú úpravu formy právnych 
 Ustanovenie rieši situáciu, keď zákon podmieňuje účinnosť zmluvy súhlasným rozhodnutím príslušného (spravidla správneho alebo iného verejného) orgánu — typicky ide o prípady, keď zmluva zasahuje do verejného záujmu, ktorý si vyžaduje osobitnú kontrolu (napríklad prevody vybraných druhov majetku, ktoré podliehajú schváleniu). V takom prípade je samotné uzavretie zmluvy medzi účastníkmi (existencia konsenzu) odlíšené od jej účinnosti, ktorá nastáva až vydaním rozhodnutia príslušného orgánu. Odsek 2 stanovuje časovú hranicu, do ktorej musí byť návrh na také rozhodnutie podaný — ak sa tak nestane do troch rokov od uzavretia zmluvy, nastupuje zákonná fikcia odstúpenia účastníkov od zmluvy, čím sa predchádza dlhodobej právnej neistote v prípade, keď účastníci nekonajú aktívne smerom k naplneniu podmienky účinnosti.
 
 Účinnosť povinne zverejňovaných zmlúv
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/67/2018](https://www.nsud.sk/data/att/26d/505542.649199.pdf) — 27. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-67-2018.md)
+  > „Nie je totiž podstatné, kedy došlo k uhradeniu kúpnej ceny, ale z akého dôvodu. V danom prípade to bolo plnenie zo zmluvy ako následok obligačného účinku účinnej zmluvy“
+  >
+  > „Vychádzajúc z kontinentálnej teórie o titule a moduse, ktorá našla vyjadrenia v ustanovení § 133 ods. 2 Občianskeho zákonníka obligátne treba oddeliť záväzkovo právne (obligačné) účinky zmluvy od vecnoprávnych (translačných) účinkov vkladu vlastníckeho práva do katastra nehnuteľností. Zmluvou vzniká nadobúdateľovi nárok na prevedenie vlastníckeho práva k predmetu prevodu voči scudzovateľovi a povinnosť zaplatiť predávajúcemu dohodnutú kúpnu cenu. Vlastnícke právo k nehnuteľnej veci sa konštituuje až na základe rozhodnutia katastrálneho úradu o vklade do katastra nehnuteľností.“
 
 ### § 47a
 
@@ -968,6 +1010,12 @@ Ustanovenie zakotvuje zásadu zmluvnej voľnosti v jej najvšeobecnejšej podobe
 Piata hlava
 
 SPOTREBITEĽSKÉ ZMLUVY
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžr/148/2016](https://obcan.justice.sk/content/public/item/13d839c0-f2c9-444b-b59a-2f817de0e8fb) — 31. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžr-148-2016.md)
+  > „Podľa názoru odvolacieho súdu z obsahu predloženej zmluvy účastníkov spolu s návrhom na vklad predkupného práva v danej veci vyplýva, že účastníci uzatvorili zmluvu, ktorú Občiansky zákonník upravuje a to zmluvu o zriadení predkupného práva. Nemožno preto súhlasiť s tvrdením navrhovateľa, že účastníci zmluvy uzatvorili nepomenovaný záväzok podľa § 51 OZ. Občiansky zákonník podmienky vzniku predkupného práva ustanovuje v § 602 ods. 1 tak, že účastníci môžu uzatvoriť kúpnopredajnú zmluvu s výhradou predkupného práva a podľa odseku 2 možno predkupné právo dohodnúť aj pre prípad iného scudzenia veci než predajom.“
+  *Poznámka:* Najvyšší súd tu rozhodoval ako odvolací súd v správnom súdnictve.
 
 ### § 52
 

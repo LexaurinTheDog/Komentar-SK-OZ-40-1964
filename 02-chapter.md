@@ -235,6 +235,11 @@ Ustanovenie upravuje osobitný desaťročný premlčací režim pre práva zodpo
 
 Toto ustanovenie predlžuje premlčaciu dobu na desať rokov v dvoch situáciách, ktoré posilňujú právnu istotu už raz potvrdeného nároku: pri právach priznaných právoplatným rozhodnutím súdu alebo iného orgánu (od momentu splatnosti podľa rozhodnutia) a pri právach, ktoré dlžník písomne uznal čo do dôvodu aj výšky (od momentu uznania, prípadne od uplynutia dodatočnej lehoty na plnenie určenej v uznaní). Zmyslom je, že po autoritatívnom potvrdení nároku súdom alebo po jeho dobrovoľnom písomnom uznaní dlžníkom odpadá dôvod na krátku premlčaciu dobu, keďže spor o existenciu a rozsah nároku je už vyriešený. Odsek 2 rozširuje tento desaťročný režim aj na jednotlivé splátky, na ktoré bolo plnenie rozvrhnuté rozhodnutím alebo uznaním, s analogickým pravidlom pre stratu výhody splátok ako pri § 103. Odsek 3 obsahuje dôležitú výnimku: samotné úroky a opakujúce sa plnenia (napríklad nájomné) sa aj v týchto prípadoch premlčujú v skrátenej trojročnej dobe, avšak len pokiaľ ide o tie úroky a opakujúce sa plnenia, ktorých splatnosť nastala až po právoplatnosti rozhodnutia alebo po uznaní – teda predĺženie na desať rokov sa vzťahuje na istinu, nie na priebežne narastajúce príslušenstvo vznikajúce až následne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/239/2022](https://obcan.justice.sk/content/public/item/13888b9b-fc81-4515-9b9b-237920b469e1) — 28. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-239-2022.md)
+  > „Pokiaľ nebolo preukázané, že žalovaní v čase tvrdeného uznania dlhu disponovali informáciami o jeho premlčaní, uznanie dlhu o premlčaní ktorého žalovaní vedomosť nemali, nemohlo vyvolať právne dôsledky predpokladané ustanovením § 110 ods. 1 OZ, spočívajúce v začatí plynutia novej desaťročnej premlčacej doby na uplatnenie práva na vrátenie spornej pôžičky; pre premlčanie uplatneného nároku tak platila všeobecná trojročná premlčacia doba opierajúca sa o ustanovenie § 101 OZ. Vedomosť žalovanej strany ako dlžníka(-ov) o premlčaní dlhu nemožno preukazovať domnienkou znalosti právneho predpisu zverejneného v Zbierke zákonov.“
+
 ### § 111
 
 **Doslovné znenie:**
@@ -248,6 +253,17 @@ Ustanovenie zakotvuje zásadu kontinuity plynutia premlčacej doby bez ohľadu n
 > Ak veriteľ v premlčacej dobe uplatní právo na súde alebo u iného príslušného orgánu a v začatom konaní riadne pokračuje, premlčacia doba od tohto uplatnenia po dobu konania neplynie. To platí aj o práve, ktoré bolo právoplatne priznané a pre ktoré bol na súde alebo u iného príslušného orgánu navrhnutý výkon rozhodnutia.
 
 Ustanovenie upravuje inštitút tzv. stavenia (nie prerušenia) premlčacej doby v dôsledku uplatnenia práva na súde alebo inom príslušnom orgáne. Ak veriteľ podá žalobu alebo iný návrh na začatie konania v rámci ešte bežiacej premlčacej doby a v konaní riadne pokračuje (teda ho neopustí nečinnosťou), premlčacia doba od okamihu podania návrhu po celú dobu trvania konania neplynie – po skončení konania (napríklad ak žaloba nebola úspešná z procesných dôvodov) pokračuje plynutie tam, kde sa zastavilo, nie odznova. Rovnaký účinok stavenia sa uplatní aj pri návrhu na výkon rozhodnutia (exekúciu) v prípade práva, ktoré už bolo právoplatne priznané. Zmyslom ustanovenia je zabrániť tomu, aby dĺžka súdneho alebo exekučného konania, ktorú veriteľ objektívne nemôže ovplyvniť, sama osebe spôsobila premlčanie jeho nároku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/75/2025](https://obcan.justice.sk/content/public/item/6c05df39-fb62-4b0b-8c38-cf3757f39185) — 29. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2025.md)
+  > „Ustanovenie § 112 Občianskeho zákonníka jasne uvádza, že premlčacia doba neplynie pri uplatnení práva na súde alebo iného príslušného orgánu a riadnom pokračovaní v konaní pred týmito orgánmi samotným veriteľom (teda nie iným subjektom, akým je napr. dražobník). Pokiaľ potom záložný veriteľ svoje právo riadne uplatnil, a svojimi úkonmi nebránil náležitému priebehu dražobného konania (čo v danom prípade nenastalo) a teda bol pri vykonávaní úkonov dražobného konania vždy súčinný, aj keby nastali pri vykonávaní dražby okolnosti prechodnej nečinnosti z dôvodov na strane dražobníka, tieto by nemohli byť pripisované na ťarchu tohto veriteľa.“
+- *NSS SR* [19SVs/1/2025](https://obcan.justice.sk/content/public/item/808ced75-1669-4f45-8e80-239a03436840) — 26. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-19SVs-1-2025.md)
+  > „Všetky tieto ustanovenia podľa veľkého senátu vylučujú záver, že by chýbajúci odkaz na ustanovenie § 112 Občianskeho zákonníka v zákone o sociálnom poistení bol nezamýšľanou (pravou) medzerou v zákone a že by ho teda bolo treba vyplniť analógiou. Z toho potom vyplýva, že podľa tohto ustanovenia nemožno posudzovať ani účinky začatia konania o vymáhanie pohľadávky na poistné alebo penále na premlčanie práva vymáhať poistné podľa § 147 ods. 3 cit. zák.“
+  *Poznámka:* Rozsudok veľkého senátu Najvyššieho správneho súdu SR.
+- *NS SR* [6Cdo/82/2023](https://obcan.justice.sk/content/public/item/73880326-5d5d-4fb5-a3a5-0c1e461c3125) — 11. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-82-2023.md)
+  > „Vo vzťahu k nej premlčacia doba plynie, pretože jej spočívanie v zmysle § 112 Občianskeho zákonníka môže nastať iba v prípade jej uplatnenia na súde, resp. v rozhodcovskom konaní, pretože iba tieto orgány majú kompetenciu uložiť povinnosť povinnej osobe pohľadávku zaplatiť veriteľovi, teda zabezpečiť exekučný titul, ktorý môže oprávnený vykonať v exekúcii. Ako už však ale bolo uvedené, pre výkon záložného práva exekučný titul nie je potrebný a záložný veriteľ sa môže uspokojiť alebo domáhať sa uspokojenia zo zálohu aj vtedy, keď je zabezpečená pohľadávka premlčaná.“
+  *Poznámka:* Ide o pohľadávku zabezpečenú záložným právom; pasáž nadväzuje na skoršie rozhodnutie najvyššieho súdu, ktoré dovolací súd označil za ustálenú judikatúru.
 
 ### § 113
 
@@ -552,6 +568,12 @@ Ustanovenie otvára Druhú hlavu zákona upravujúcu spoluvlastníctvo a zavádz
 
 Ustanovenie definuje pojem spoluvlastníckeho podielu ako abstraktné vyjadrenie miery účasti jednotlivého spoluvlastníka na právach a povinnostiach súvisiacich so spoločnou vecou – nejde teda o fyzicky vymedzenú časť veci, ale o ideálny (matematický) zlomok vyjadrujúci rozsah spoluvlastníckeho oprávnenia, ktorý sa premieta napríklad do rozsahu práva na plody a úžitky, do rozsahu hlasovacieho práva pri hospodárení so spoločnou vecou (§ 139 ods. 2) alebo do rozsahu zodpovednosti za náklady spojené s vecou. Odsek 2 stanovuje vyvrátiteľnú domnienku rovnosti podielov, ktorá sa uplatní subsidiárne, ak zákon alebo dohoda účastníkov neurčuje podiely inak (napríklad podľa výšky finančného vkladu jednotlivých spoluvlastníkov pri nadobudnutí veci).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/79/2024](https://obcan.justice.sk/content/public/item/b155ee4f-2fe5-4c72-81bc-8e81ae284624) — 25. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-79-2024.md)
+  > „Najvyšší súd v uvedenom rozhodnutí výslovne konštatoval, že ak sa podielový spoluvlastník domáha náhrady vo forme peňažného plnenia za to, že neužíva spoločnú vec v rozsahu svojho spoluvlastníckeho podielu, ide o nárok vyplývajúci z § 137 ods. 1 OZ, nie o nárok z bezdôvodného obohatenia, pričom takýto nárok je majetkovej povahy a podlieha trojročnej premlčacej dobe podľa § 101 OZ.“
+  *Poznámka:* Ide o rozhodnutie sp. zn. 4Cdo/55/2009, ktoré podľa dovolacieho súdu potvrdzuje správnosť záveru odvolacieho súdu.
+
 ### § 139
 
 **Doslovné znenie:**
@@ -655,6 +677,11 @@ Ustanovenie zakotvuje princíp spoločného užívania vecí patriacich do BSM o
 > (2) Z právnych úkonov týkajúcich sa spoločných vecí sú oprávnení a povinní obaja manželia spoločne a nerozdielne.
 
 Ustanovenie upravuje rozsah oprávnenia jednotlivého manžela konať právne úkony týkajúce sa spoločného majetku bez potreby súhlasu druhého manžela. Odsek 1 rozlišuje medzi bežnými záležitosťami (ktoré môže samostatne vybaviť ktorýkoľvek z manželov, napríklad každodenné nákupy alebo drobná údržba) a ostatnými, teda nebežnými, závažnejšími úkonmi, pri ktorých je nevyhnutný súhlas oboch manželov – ak taký súhlas chýba, je právny úkon neplatný (relatívna neplatnosť, ktorej sa môže dovolávať dotknutý manžel). Toto rozlíšenie chráni oboch manželov pred jednostrannými, závažnými majetkovými dispozíciami druhého manžela (napríklad predaj nehnuteľnosti alebo zaťaženie majetku úverom) bez jeho vedomia a súhlasu. Odsek 2 zavádza rovnaký princíp solidárnej zodpovednosti ako pri podielovom spoluvlastníctve (§ 139 ods. 1): z právnych úkonov týkajúcich sa spoločných vecí sú manželia voči tretím osobám oprávnení a povinní spoločne a nerozdielne, čo je významné najmä pre veriteľov manželov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/25/2024](https://obcan.justice.sk/content/public/item/df9e76e7-4014-4528-b3f7-df828d8d4b46) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-25-2024.md)
+  > „Najvyšší súd konštatuje, že namietaná okolnosť absencie súhlasu žalobkyne ako manželky s prevodom obchodných podielov, ktorých hodnota mala patriť do bezpodielového spoluvlastníctva manželov, je v zmysle § 145 ods. 1 OZ okolnosťou, ktorá môže založiť relatívnu neplatnosť právneho úkonu podľa § 40a OZ. Nejde teda o dôvod, ktorý by zakladal absolútnu neplatnosť právneho úkonu v zmysle § 39 OZ“
 
 ### § 146
 
