@@ -161,6 +161,13 @@ Toto ustanovenie upravuje inštitút vydedenia, ktorým poručiteľ jednostrann�
 
 Ustanovenie upravuje zodpovednosť dediča za dlhy poručiteľa, ktorá je jedným z najvýznamnejších praktických dôsledkov univerzálnej sukcesie v dedičskom práve. Kľúčovým princípom je obmedzená zodpovednosť dediča (tzv. cum viribus hereditatis) – dedič zodpovedá za dlhy poručiteľa a za primerané náklady jeho pohrebu len do výšky ceny nadobudnutého dedičstva, teda jeho vlastný majetok nadobudnutý mimo dedičstva zostáva chránený pred veriteľmi poručiteľa. Táto úprava sa výrazne líši od niektorých iných právnych poriadkov, ktoré poznajú neobmedzenú zodpovednosť dediča (ultra vires hereditatis), a predstavuje jednu z podstatných ochranných funkcií slovenského dedičského práva. Odsek 2 rieši pomerné rozdelenie zodpovednosti medzi viacerých dedičov podľa toho, akú pomernú časť z celého dedičstva každý z nich reálne nadobudol – dedič, ktorý zdedil menší podiel, zodpovedá za dlhy v menšom rozsahu než dedič s väčším podielom, čo zodpovedá zásade proporcionality medzi právami a povinnosťami dediča.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/37/2016](https://obcan.justice.sk/content/public/item/0af51425-c612-4436-9efb-4b247df35164) — 23. 8. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obdo-37-2016.md)
+  > „Z princípu univerzálnej sukcesie vyplýva, že na dedičov prechádzajú všetky povinnosti a záväzky poručiteľa, ktoré nezanikli jeho smrťou a nie je pritom rozhodujúce, či záväzok bol v čase smrti poručiteľa splatný alebo nie, rozhodujúce je iba to, či dlh (záväzok) vznikol za života poručiteľa a či ide o záväzok majetkovej alebo osobnej povahy.“
+  >
+  > „Stotožňujúc sa s argumentom navrhovateľa v dovolaní, že poručiteľovými dlhmi, ktoré v zmysle § 470 OZ prechádzajú na dedičov, nie sú len povinnosti, ktoré sa zakladajú na dôvodoch, ktoré nastali ešte za života poručiteľa, ale aj povinnosti (záväzky), ktoré majú svoj pôvod v právnom úkone, v protiprávnom úkone alebo v inej právnej skutočnosti, z ktorých by mal plniť svojmu veriteľovi samotný poručiteľ, keby tomu nezabránila jeho smrť, aj dovolací súd konštatuje, že okolnosť, kedy na základe takejto povinnosti vzniklo veriteľovi právo na plnenie, je právne irelevantná a rovnako je právne irelevantné, či sú poručiteľove záväzky a ich rozsah známe dedičom už v čase nadobudnutia dedičstva, alebo vyjdú najavo až neskôr (Rcz 38/2012 civ.).“
+
 ### § 471
 
 **Doslovné znenie:**
@@ -549,6 +556,19 @@ Toto ustanovenie objasňuje vzťah medzi zodpovednosťou za vady a všeobecnou z
 > (3) Ak dlžník v rozsahu uplatneného nároku dlh sám splnil, je oprávnený požadovať náhradu od ostatných podľa ich podielov. Pokiaľ nemôže niektorý z dlžníkov svoj podiel splniť, rozvrhne sa tento podiel rovnakým dielom na všetkých ostatných.
 
 Ustanovenie upravuje inštitút solidárnych (spoločných a nerozdielnych) záväzkov na strane dlžníkov, ktorý predstavuje pre veriteľa významné posilnenie jeho postavenia. Odsek 1 vymedzuje tri pramene vzniku solidarity dlžníkov – právny predpis, rozhodnutie súdu, dohodu účastníkov, alebo samotnú povahu plnenia (napríklad pri nedeliteľnom plnení) – a priznáva veriteľovi kľúčové oprávnenie žiadať celé plnenie od ktoréhokoľvek z dlžníkov podľa vlastnej voľby, pričom splnením jedným z dlžníkov zanikajú záväzky všetkých ostatných voči veriteľovi. Táto konštrukcia výrazne znižuje riziko veriteľa spojené s insolventnosťou niektorého z dlžníkov, keďže sa môže obrátiť na toho, u koho je vymoženie najisté. Odsek 2 rieši vnútorný vzťah medzi solidárnymi dlžníkmi (tzv. regres) – v pomere medzi sebou navzájom majú v pochybnostiach rovnaké podiely na dlhu, pričom dlžník, od ktorého veriteľ požadoval viac, než zodpovedá jeho vnútornému podielu, má povinnosť informovať ostatných dlžníkov a umožniť im uplatniť námietky proti pohľadávke, ako aj právo žiadať od nich príspevok zodpovedajúci ich podielom. Odsek 3 dopĺňa regresný nárok dlžníka, ktorý dlh v rozsahu uplatneného nároku sám splnil, o právo na náhradu od ostatných dlžníkov podľa ich podielov, pričom riziko platobnej neschopnosti niektorého zo spoludlžníkov sa rozvrhne rovnakým dielom medzi zostávajúcich solventných dlžníkov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VCdo-9-2025.md)
+  > „Pre účely preskúmavanej veci treba preto zdôrazniť, že súd nie je oprávnený uložiť žalovaným povinnosť splniť záväzok spoločne a nerozdielne iba na základe vlastnej úvahy a bez zákonnej legitimácie. To platí pre konštitutívne, ale aj pre deklaratórne rozhodnutia“
+  >
+  > „Dovolateľka preto dôvodne namieta, že zo zákonnej možnosti uplatniť nárok poškodeného na náhradu škody v rozsahu a za podmienok daných právnym predpisom aj voči poisťovateľovi nemožno vyvodiť, že ide o solidárnu zodpovednosť spolu so škodcom, pretože táto nevyplýva z právneho predpisu, ani z ďalších dôvodov upravených v § 511 ods. 1 OZ. Samotné ustanovenie § 15 ods. 1 ZoPZP umožňuje síce uplatniť na súde nárok aj voči poisťovateľovi, avšak v prípade nárokov uplatnených voči škodcovi aj poisťovateľovi ide o samostatné nároky poškodeného proti viacerým subjektom, ale voči každému z nich z iného právneho dôvodu, čomu zodpovedá vyjadrenie povinnosti na plnenie tak, že plnením jedného zo žalovaných zaniká v rozsahu tohto plnenia povinnosť druhého žalovaného.“
+- *NS SR* [8Cdo/149/2018](https://obcan.justice.sk/content/public/item/597c186f-c39b-4ea6-8d3a-a506e57dcdfb) — 20. 3. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-149-2018.md)
+  > „Z princípu solidarity zároveň vyplýva, že dôsledky takejto zodpovednosti treba posudzovať podľa § 511 ods. 1 Občianskeho zákonníka“
+  >
+  > „ktorý upravuje vzťah solidárnych dlžníkov voči veriteľovi. Podľa tohto ustanovenia môže veriteľ požadovať celé plnenie od ktoréhokoľvek solidárneho dlžníka. Ak splní dlh jeden z dlžníkov, povinnosť ostatných zanikne“
+  >
+  > „Z hľadiska vzťahu medzi poškodeným a viacerými škodcami to znamená, že poškodený môže požadovať náhradu škody v plnom rozsahu od ktoréhokoľvek škodcu, pričom má možnosť vybrať si toho, koho považuje za finančne najzdatnejšieho a ktorý pravdepodobne bude schopný nahradiť celú škodu.“
 
 ### § 512
 

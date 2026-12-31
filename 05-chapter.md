@@ -563,6 +563,15 @@ Ustanovenie upravuje osobitný, výrazne miernejší režim zodpovednosti darcu 
 
 Ustanovenie zavádza inštitút odvolania daru pre nevďak, ktorý predstavuje výnimku zo zásady neodvolateľnosti už splneného darovania a je prejavom osobitného morálneho očakávania spätého s bezodplatnou povahou daru. Podmienkou úspešného uplatnenia tohto práva je kvalifikované porušenie – nestačí akékoľvek nevhodné správanie obdarovaného, zákon vyžaduje hrubé porušenie dobrých mravov, teda konanie výraznej intenzity, ktoré zásadným spôsobom popiera vzťah dôvery a vďačnosti, ktorý mal byť darovaním posilnený (typicky ide o násilie, hrubé urážky, neposkytnutie pomoci v núdzi či iné závažné prejavy nevďaku). Zákon rozširuje okruh chránených osôb aj na členov rodiny darcu, nielen na darcu samotného, čím reflektuje skutočnosť, že hrubé porušenie dobrých mravov voči blízkej osobe darcu môže rovnako závažne poškodiť vzťah dôvery, na ktorom bolo darovanie založené. Právnym dôsledkom úspešného uplatnenia tohto práva je vznik nároku darcu na vrátenie daru, pričom podľa ustálenej judikatúry ide o jednostranný právny úkon darcu adresovaný obdarovanému, ktorým sa s účinnosťou od jeho doručenia obnovuje vlastnícke právo darcu k darovanej veci.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/76/2023](https://obcan.justice.sk/content/public/item/9eddc57e-38f7-4649-a4ae-a790a4d39d9e) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-76-2023.md)
+  > „Z citovaného zákonného ustanovenia vyplýva, že predpokladom úspešného uplatnenia práva darcu na vrátenie daru nie je akékoľvek nevhodné správanie sa obdarovaného alebo len samotná jeho nevďačnosť, ale také správanie sa, ktoré s ohľadom na všetky okolnosti konkrétneho prípadu možno kvalifikovať ako hrubé porušenie dobrých mravov. Pri posudzovaní, či určité konkrétne správanie sa obdarovaného možno považovať za hrubé porušenie dobrých mravov, treba pritom vychádzať z princípu vzájomnosti.“
+  >
+  > „O také správanie ide spravidla v prípade porušenia dobrých mravov spôsobom vyznačujúcim sa značnou intenzitou alebo sústavnosťou (opakovanosťou), pričom jeho vonkajším prejavom môžu byť fyzické násilie, hrubé urážky, neposkytnutie potrebnej pomoci, hrubý nezáujem a pod.“
+  >
+  > „V súlade s § 630 Občianskeho zákonníka možno za právne relevantné považovať len také správanie sa obdarovaného, ktoré sa objektívne prejavilo. Pritom nie je rozhodujúci subjektívny pocit a úsudok darcu (R 61/1997).“
+
 ### § 631
 
 **Doslovné znenie:**

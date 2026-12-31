@@ -165,6 +165,13 @@ Ustanovenie upravuje osobitný začiatok plynutia premlčacej doby pre práva, k
 
 Toto ustanovenie rieši špecifiká premlčania pri splátkových záväzkoch. Základným pravidlom je, že každá splátka má vlastný samostatný beh premlčacej doby, ktorý začína dňom jej zročnosti (splatnosti) – premlčanie sa teda posudzuje individuálne pre každú splátku, nie jednotne pre celý dlh. Druhá veta rieši situáciu tzv. straty výhody splátok podľa § 565: ak sa v dôsledku nesplnenia niektorej splátky stane splatným celý zvyšok dlhu naraz, premlčacia doba pre celý tento zročný dlh začína plynúť odo dňa zročnosti tej splátky, ktorá nebola splnená a ktorá aktivovala stratu výhody splátok. Praktický význam má toto ustanovenie najmä pri spotrebiteľských a iných úverových zmluvách so splátkovým kalendárom, kde presné určenie začiatku plynutia premlčania jednotlivých splátok rozhoduje o tom, ktoré časti pohľadávky sú ešte vymáhateľné.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/4/2024](https://obcan.justice.sk/content/public/item/5de2fc73-2065-43f4-b248-49b7d49a899f) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-4-2024.md)
+  > „Podľa § 103 Občianskeho zákonníka plynie pri strate výhody splátok premlčacia doba celého zvyšného dlhu už od splatnosti splátky, pre nesplnenie ktorej sa stal splatný celý dlh. Zákonodarca týmto zákonným ustanovením mienil modifikovať, aby sa pri strate výhody splátok počítala premlčacia doba celého dlhu už odo dňa splatnosti splátky, pre nesplnenie ktorej sa stal splatným celý dlh, čo je v súlade s cieľom, resp. zámerom inštitútu premlčania ako stimulácie veriteľa k rýchlemu (včasnému) uplatneniu jeho práv (podľa zásady vigilantibus iura)“
+- *NS SR* [5Cdo/48/2023](https://obcan.justice.sk/content/public/item/8253be03-632a-431e-83bf-6361046fe8d6) — 28. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-48-2023.md)
+  > „Najvyšší súd po zhrnutí významných právnych hľadísk vzťahujúcich sa na danú vec uzatvára, že podľa § 103 Občianskeho zákonníka plynie pri strate výhody splátok premlčacia doba celého zvyšného dlhu už od splatnosti splátky, pre nesplnenie ktorej sa stal splatný celý dlh. Inak je tomu ale pri strate výhody splátok v spotrebiteľských vzťahoch, v ktorých podľa § 53 ods. 9 Občianskeho zákonníka (všeobecne) začne premlčacia doba plynúť prvý deň nasledujúci po uplynutí troch mesiacov od omeškania so splnením splátky, pre nesplnenie ktorej sa stal splatným celý dlh za podmienky, že v lehote uvedených 3 mesiacov od omeškania uplynula tiež 15-dňová lehota na upozornenie spotrebiteľa. Až vtedy sa totiž môže veriteľ s úspechom obrátiť na súd po prvýkrát (§ 101 OZ), (R 29/2023).“
+
 ### § 104
 
 **Doslovné znenie:**
@@ -322,6 +329,13 @@ Ustanovenie otvára oddiel zákona vymedzujúci pojem veci a práv a stanovuje o
 
 Ustanovenie zavádza základné delenie vecí na hnuteľné a nehnuteľné, ktoré je jedným z najdôležitejších triedení v celom občianskom práve, keďže od neho sa odvíjajú odlišné pravidlá nadobúdania vlastníctva (napríklad § 133), vydržania (§ 134), formy právnych úkonov (písomná forma a vklad do katastra pri nehnuteľnostiach) a mnohé ďalšie inštitúty. Nehnuteľnosťou sú výlučne pozemky a stavby pevne spojené so zemou základom; iné veci sú hnuteľné. Odsek 3 zakotvuje osobitné postavenie živého zvieraťa: hoci sa naň z praktických (najmä majetkovoprávnych) dôvodov subsidiárne vzťahujú ustanovenia o hnuteľných veciach, zákon zdôrazňuje, že zviera nie je vecou v tradičnom zmysle, ale živým tvorom schopným vnímania, a ustanovenia o hnuteľných veciach sa naň neuplatnia, ak by to odporovalo jeho povahe (napríklad pri otázkach starostlivosti, spôsobu nakladania so zvieraťom pri exekúcii či pri rozvodovom vyporiadaní spoločného majetku).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/72/2019](https://www.nsud.sk/data/att/84e/524760.6f29c4.pdf) — 22. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-72-2019.md)
+  > „V niektorých medzných prípadoch nemožno stanoviť jednoznačné hľadiská na určenie, kedy pôjde o samostatnú vec a kedy o súčasť pozemku. V každom prípade je potrebné zvažovať, či stavba môže byť samostatným predmetom práv a povinností, a to s prihliadnutím na všetky okolnosti veci, najmä na to, či podľa zvyklostí v právnom styku je účelné, aby stavba ako samostatná vec bola predmetom právnych vzťahov (napr. kúpa, predaj, nájom) a tiež na jej stavebné prevedenie. Významným hľadiskom je, či možno vymedziť, kde končí pozemok a kde začína stavba; ak takéto vymedzenie nie je možné, spravidla ide o súčasť pozemku. Podľa § 119 ods. 2 Občianskeho zákonníka je nehnuteľnosťou iba taká stavba, ktorá je spojená so zemou pevným základom.“
+  >
+  > „Nemožno však vylúčiť, že konštrukcia tenisových dvorcov môže byť takej povahy, že ich možno v danom prípade považovať za stavbu v zmysle § 119 ods. 2 Občianskeho zákonníka (typicky kryté tenisové dvorce alebo tenisové dvorce s flexibilným či inak vymeniteľným povrchom, resp. niektoré typy tenisových dvorcov s vystavaným hľadiskom).“
+
 ### § 119a
 
 **Doslovné znenie:**
@@ -339,6 +353,19 @@ Toto novšie ustanovenie reaguje na modernizáciu spotrebiteľského a záväzko
 > (2) Stavby, vodné toky a podzemné vody nie sú súčasťou pozemku.
 
 Ustanovenie definuje pojem súčasti veci, ktorý sa odlišuje od pojmu príslušenstva (§ 121). Súčasťou je taká zložka veci, ktorá s ňou tvorí neoddeliteľný funkčný a hodnotový celok – jej oddelenie by viedlo k znehodnoteniu hlavnej veci (napríklad motor v aute, okná v budove, kolesá na vozidle). Súčasť veci zdieľa právny osud hlavnej veci a nemôže byť samostatným predmetom vlastníckych alebo iných majetkových dispozícií oddelene od nej. Odsek 2 obsahuje dôležitú výnimku zo zásady superficies solo cedit (stavba súčasťou pozemku): podľa slovenského práva stavby, vodné toky a podzemné vody nie sú súčasťou pozemku, ale sú samostatnými vecami, ktoré môžu mať odlišného vlastníka než pozemok, na ktorom sa nachádzajú. Táto koncepcia sa historicky odlišuje od úpravy v mnohých iných právnych poriadkoch a má zásadný praktický dopad napríklad pri prevodoch nehnuteľností, zriaďovaní vecných bremien pri stavbe na cudzom pozemku (§ 135c) alebo pri záložnom práve.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/5/2023](https://obcan.justice.sk/content/public/item/6b1f9fb0-a7d4-4abf-b87e-c7675f411e4c) — 26. 11. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-5-2023.md)
+  > „Súčasť veci nie je samostatnou vecou v právnom zmysle; zdieľa právny režim veci, ku ktorej patrí. Ak patrí k pozemku, musí byť na ňom umiestnená. Súčasť veci preto nemôže byť spôsobilým predmetom občianskoprávnych vzťahov, pokiaľ zákonom nie je stanovené inak. To okrem iného znamená, že súčasť veci prechádza na nového nadobúdateľa aj vtedy, ak v zmluve o prevode takéto veci nie sú vôbec uvedené.“
+  >
+  > „Stavebné základy ( bez nadzemnej stavebnej konštrukcie) postavené na pozemku nie sú samostatným predmetom občianskoprávnych vzťahov vo forme rozostavanej stavby, ale ide o súčasť stavebného pozemku“
+- *NS SR* [3Cdo/49/2024](https://obcan.justice.sk/content/public/item/f1fa7ee1-c045-4735-89ea-a994792ae2a1) — 23. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-49-2024.md)
+  > „Nadobudnutie vlastníctva k „spracovanej“ stavbe je možné len pokiaľ pôvodná stavba zanikla, pričom za zánik stavby v zmysle práva treba považovať takú deštrukciu pôvodnej stavby, po ktorej prestalo byť poznateľné dispozičné riešenie prvého nadzemného podlažia (porovnaj napr. R 29/1999)... Z ustanovenia § 120 Občianskeho zákonníka vyplýva, že prístavba (nadstavba), ani iné stavebné zmeny (a už vôbec nie stavebné opravy a úpravy) zásadne nemenia nič na vlastníctve nehnuteľnej veci (porovnaj napr. R 29/1989).“
+- *NS SR* [5Sžr/6/2014](https://www.nsud.sk/data/att/dd6/612824.a77a34.pdf) — 9. 9. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžr-6-2014.md)
+  > „Spoločné časti domu možno teda označiť za súčasť jednotky v zmysle § 120 Občianskeho zákonníka s tým, že na rozdiel od súčasti iných vecí musí byť vždy pri nakladaní s jednotkou vymedzený aj tento spoluvlastnícky podiel na spoločných častiach domu, lebo sa jedná o jednu z obligatórnych náležitostí jednak identifikujúcu jednotku samotnú, jednak o ukazovateľa miery práv a povinností vlastníka konkrétnej jednotky.“
+  >
+  > „V zmysle uvedeného sa najvyšší súd stotožňuje s právnym záverom obsiahnutým v odôvodnení krajského súdu, že lodžia nemôže byť samostatným predmetom občianskoprávnych vzťahov v zmysle § 118 Občianskeho zákonníka, ale je súčasťou predmetov právnych vzťahov - bytu.“
 
 ### § 121
 
@@ -366,6 +393,14 @@ Na rozdiel od súčasti veci (§ 120), ktorá je s vecou fyzicky a funkčne neod
 > (3) Ak posledný deň lehoty pripadne na sobotu, nedeľu alebo sviatok, je posledným dňom lehoty najbližší nasledujúci pracovný deň.
 
 Toto ustanovenie obsahuje všeobecné pravidlá počítania času, ktoré sa uplatňujú v celom súkromnom práve (vrátane obchodnoprávnych vzťahov, pokiaľ Obchodný zákonník neupravuje otázku odlišne) a majú mimoriadny praktický dosah, keďže nesprávny výpočet lehoty môže znamenať premeškanie práva. Podľa odseku 1 sa pri lehotách určených v dňoch nezapočítava deň, keď nastala rozhodujúca udalosť (dies a quo), ale počíta sa až odo dňa nasledujúceho; polovica mesiaca sa pre tieto účely paušálne stanovuje na pätnásť dní. Odsek 2 upravuje počítanie lehôt určených v týždňoch, mesiacoch alebo rokoch: koniec lehoty pripadá na deň, ktorý sa číselne alebo pomenovaním zhoduje s dňom rozhodujúcej udalosti (napríklad mesačná lehota od 15. dňa v mesiaci končí 15. dňa nasledujúceho mesiaca); ak taký deň v poslednom mesiaci neexistuje (napríklad lehota od 31. januára pri februárovej lehote), koniec lehoty pripadá na posledný deň tohto mesiaca. Odsek 3 obsahuje pravidlo o posune konca lehoty pripadajúceho na sobotu, nedeľu alebo sviatok na najbližší nasledujúci pracovný deň, ktoré chráni adresáta lehoty pred nemožnosťou úkon v tento deň reálne vykonať (napríklad podať návrh na súde alebo poštovú zásielku).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/65/2019](https://www.nsud.sk/data/att/6a1/509206.94d1be.pdf) — 24. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-65-2019.md)
+  > „Inými slovami, už tradičná judikatúra sa prikláňala k názoru, že začiatok plynutia premlčacej doby pri nedohodnutom čase plnenia začína plynúť dňom nasledujúcim po vzniku dlhu, čo však nie je prejednávaný prípad, kedy bol čas plnenia dohodnutý konkrétnym dátumom.“
+  >
+  > „Začiatok premlčania sa viaže v danom prípade na deň splatnosti, ktorý je rozhodnou udalosťou, od ktorej sa lehota začína počítať v zmysle § 122 ods. 2 Občianskeho zákonníka.“
+  *Poznámka:* Rozhodnutie sa týka počítania premlčacej doby podľa § 392 ods. 1 Obchodného zákonníka.
 
 ### § 123
 
@@ -776,6 +811,11 @@ Ustanovenie uzatvára hlavu o bezpodielovom spoluvlastníctve manželov úpravou
 > Záložné právo slúži na zabezpečenie pohľadávky a jej príslušenstva tým, že záložného veriteľa oprávňuje uspokojiť sa alebo domáhať sa uspokojenia pohľadávky z predmetu záložného práva (ďalej len „záloh"), ak pohľadávka nie je riadne a včas splnená.
 
 Toto ustanovenie otvára Tretiu hlavu Druhej časti zákona (Práva k cudzím veciam), konkrétne oddiel o záložnom práve, a podáva jeho legálnu definíciu. Záložné právo je zabezpečovací inštitút vecnoprávnej povahy, ktorý slúži na zabezpečenie pohľadávky (a jej príslušenstva, teda úrokov, úrokov z omeškania a nákladov spojených s uplatnením – pozri § 121 ods. 3) tým, že v prípade nesplnenia zabezpečeného záväzku riadne a včas oprávňuje záložného veriteľa uspokojiť sa, respektíve domáhať sa uspokojenia, priamo z predmetu záložného práva (zálohu), a to spravidla bez ohľadu na to, kto je v danom čase vlastníkom zálohu. Záložné právo je typickým vecnoprávnym zabezpečovacím prostriedkom, ktorý sa v praxi hojne využíva tak v občianskoprávnych, ako aj obchodnoprávnych vzťahoch (napríklad pri hypotekárnych a iných úveroch poskytovaných bankami podľa Obchodného zákonníka), pričom práve Občiansky zákonník obsahuje jeho všeobecnú hmotnoprávnu úpravu, ktorá sa použije aj pre obchodnoprávne záväzky, ak Obchodný zákonník neustanovuje osobitne inak.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/46/2025](https://obcan.justice.sk/content/public/item/608ddf70-01fb-43de-b137-f986c0ac773e) — 29. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-46-2025.md)
+  > „Podľa judikatúry najvyššieho súdu disimulované zmluvné dojednanie, účelom ktorého bolo, aby pohľadávka veriteľa bola uspokojená tak, že na neho prejde vlastnícke právo k veci slúžiacej (podľa ich skutočnej vôle ako záloh) na zabezpečenie pohľadávky, predstavuje dojednanie spôsobu realizácie záložného práva spôsobom, ktorý nie je zákonom dovolený a prieči sa § 552 OZ v spojení s § 151a až § 151j OZ (sp. zn. 3Cdo/144/2010). Obdobne podľa judikatúry najvyššieho súdu zmluva, ktorej skutočným účelom je uspokojenie pohľadávky záložného veriteľa tým, že založená vec prechádza do jeho vlastníctva, je v rozpore s účelom záložného práva (§ 552 OZ v spojení s § 151a až § 151j OZ) a je neplatná, lebo obchádza zákon“
 
 ### § 151b
 

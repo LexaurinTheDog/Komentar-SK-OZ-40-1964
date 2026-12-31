@@ -279,6 +279,13 @@ Sídlo je popri názve ďalšou obligatórnou identifikačnou náležitosťou pr
 
 Ustanovenie upravuje konanie právnickej osoby navonok, ktoré sa uskutočňuje prostredníctvom fyzických osôb. Odsek 1 zakotvuje inštitút štatutárneho orgánu — osoby alebo osôb, ktoré sú oprávnené konať za právnickú osobu vo všetkých veciach na základe zakladateľského dokumentu alebo zákona, bez potreby osobitného plnomocenstva. Odsek 2 upravuje tzv. faktické konanie iných pracovníkov alebo členov právnickej osoby, ktoré je odvodené buď od vnútorných predpisov, alebo od obvyklosti vzhľadom na ich pracovné zaradenie (napríklad vedúci predajne pri bežných obchodných úkonoch). Toto ustanovenie ďalej rieši dôsledky prekročenia oprávnenia takýchto osôb — v záujme ochrany dobrej viery tretích osôb v obchodnom styku platí, že aj prekročenie oprávnenia zaväzuje právnickú osobu, pokiaľ úkon súvisí s predmetom jej činnosti a druhá strana o prekročení nemohla vedieť. Táto konštrukcia je typovo blízka úprave konania štatutárnych orgánov a prokuristov v Obchodnom zákonníku, ktorý pre obchodné spoločnosti stanovuje podobné pravidlá ochrany dobrej viery tretích osôb, avšak s vlastnými špecifikami (napríklad väzba na zápis v obchodnom registri).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/57/2019](https://obcan.justice.sk/content/public/item/8b22924c-022c-4309-bdab-19f37d8466db) — 22. 10. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-57-2019.md)
+  > „Dovolací súd zastáva názor, že ustanovenie § 20 ods. 1 OZ predstavuje všeobecné vymedzenie subjektov, prostredníctvom ktorých robí právnická osoba právne úkony navonok, keďže právna úprava vychádza z toho, že právny úkon štatutárneho orgánu za právnickú osobu nie je konaním v zastúpení, ale priamym - osobným konaním právnickej osoby. Citované ustanovenie síce uvádza, že právne úkony právnickej osoby vo všetkých veciach robia štatutárne orgány, avšak táto konštrukcia je použitá práve pre vymedzenie univerzálneho oprávnenia konať v mene právnickej osoby a nepredstavuje preto obmedzenie, resp. vylúčenie zastúpenia právnickej osoby.“
+- *NS SR* [5Obdo/18/2018](https://obcan.justice.sk/content/public/item/c77078de-f096-4473-bfdd-772d21d66dc0) — 12. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-18-2018.md)
+  > „Dovolateľ deformuje interpretáciu ustanovenia § 20 Občianskeho zákonníka spôsobom, ktorý má viesť k úvahe, že aj interné obmedzenia konania štatutárneho orgánu vo vzťahu k súkromnoprávnej entite, ktorou bez pochýb občianske združenie je, by malo mať dôsledky obdobné, ako je to v úprave konania verejnoprávnych entít, predovšetkým obcí. Takáto interpretácia je však v príkrom rozpore s právnou teóriou a základnými princípmi celkom jasne definovanými zákonnými ustanoveniami obsiahnutými v základnej právnej úprave právnických osôb v Občianskom zákonníku.“
+
 ### § 20a
 
 **Doslovné znenie:**
@@ -501,6 +508,16 @@ Ustanovenie upravuje kľúčové účinky zastúpenia na základe plnomocenstva 
 
 Ustanovenie rieši dôsledky prekročenia oprávnenia splnomocnencom, ako aj situáciu tzv. falsus procurator (konanie za iného bez akéhokoľvek plnomocenstva). Základným pravidlom je, že splnomocniteľa neviaže konanie presahujúce udelené oprávnenie, pokiaľ ho dodatočne neschváli — schválenie (ratihabícia) môže byť výslovné, alebo konkludentné formou mlčania, keďže odsek 1 zavádza fikciu schválenia, ak splnomocniteľ bez zbytočného odkladu po tom, čo sa o prekročení dozvedel, neoznámi svoj nesúhlas druhej strane. Ak k schváleniu nedôjde, zaväzuje sa z takéhoto konania podľa odseku 2 sám splnomocnenec (resp. osoba, ktorá konala bez plnomocenstva), pričom druhá strana má na výber medzi požadovaním splnenia záväzku alebo náhrady škody. Odsek 3 túto ochranu druhej strany vylučuje, ak táto o nedostatku plnomocenstva (či už úplnom, alebo v podobe prekročenia rozsahu) vedela — v takom prípade sa nemôže dovolávať ochrany podľa odseku 2, keďže konala vedome s neoprávnenou osobou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/65/2020](https://www.nsud.sk/data/att/546/507414.134813.pdf) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-65-2020.md)
+  > „Ak v prípade konania jedného člena štatutárneho orgánu právnickej osoby nebol dodržaný predpísaný spôsob konania v jej mene (napr. vyžadovalo sa spoločné konanie dvoch členov štatutárneho orgánu), sa musí vychádzať z tohto stavu a nie je prípustné prihliadať na skutočnosti, ktoré nastanú neskôr (napr. keď druhý člen štatutárneho orgánu konanie iného člena dodatočne schváli). Keďže ide o priame konanie v mene právnickej osoby, neprichádza - na rozdiel od zastúpenia (k tomu viď § 33 ods. 2 Občianskeho zákonníka“
+  >
+  > „do úvahy ratihabícia tohto konania.“
+- *NS SR* [6Sžo/17/2012](https://obcan.justice.sk/content/public/item/873db06a-34fe-4031-8e8e-b93020e669a3) — 12. 12. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Sžo-17-2012.md)
+  > „S argumentáciou súdu prvého stupňa, v zmysle ktorej inštitút dodatočného schválenia právneho úkonu (ratihabícia) v zmysle § 33 ods. 1 Občianskeho zákonníka je použiteľný iba v súkromnoprávnych vzťahoch upravených normami súkromného práva a týka sa plnomocenstva na hmotnoprávne úkony, pričom ustanovenie § 9 ods. 3 zákona č. 511/1992 Zb. upravuje procesné zastupovanie v právnych vzťahoch upravených normami verejného práva, ako aj, že ustanovenie § 15 Obchodného zákonníka upravuje špeciálny druh zákonného splnomocnenia a rovnako aj tu ide o úpravu splnomocnenia vyplývajúceho zo zákona na hmotnoprávne úkony a teda ide o zákonnú úpravu normy patriacej do súkromného práva, sa odvolací súd v celom rozsahu stotožňuje a súčasne na ňu poukazuje.“
+  *Poznámka:* Rozhodnutie sa týka zastúpenia podľa zákona č. 511/1992 Zb. o správe daní a poplatkov, ktorý bol neskôr nahradený daňovým poriadkom.
+
 ### § 33a
 
 **Doslovné znenie:**
@@ -714,6 +731,13 @@ Ustanovenie upravuje inštitút čiastočnej (parciálnej) neplatnosti právneho
 > (2) Ak právnym úkonom má byť zastretý iný právny úkon, platí tento iný úkon, ak to zodpovedá vôli účastníkov a ak sú splnené všetky jeho náležitosti. Neplatnosti takého právneho úkonu sa nemožno dovolávať voči účastníkovi, ktorý ho považoval za nezastretý.
 
 Ustanovenie upravuje dva samostatné konverzné inštitúty. Odsek 1 zakotvuje tzv. konverziu neplatného právneho úkonu — ak neplatný úkon spĺňa náležitosti iného, platného typu právneho úkonu, možno sa naň odvolať namiesto pôvodne zamýšľaného (ale neplatného) úkonu, pokiaľ je z okolností zrejmé, že takto konvertovaný úkon skutočne vyjadruje vôľu konajúcej osoby — cieľom je zachovať aspoň čiastočne zamýšľaný právny následok tam, kde to zodpovedá skutočnej vôli strán. Odsek 2 upravuje simuláciu (predstieraný, zastierajúci právny úkon) — ak účastníci navonok predstierajú jeden právny úkon (simulovaný úkon), pričom ich skutočnou vôľou je uzavrieť iný, zastretý (disimulovaný) úkon, platí práve tento skutočne zamýšľaný úkon, ak zodpovedá vôli účastníkov a spĺňa všetky svoje zákonné náležitosti. Druhá veta chráni dobromyseľnú tretiu osobu, ktorá simulovaný úkon považovala za skutočný (nezastretý) — voči takejto osobe sa nemožno dovolávať neplatnosti simulovaného úkonu v jej neprospech, čím sa chráni dôvera tretích osôb v navonok deklarovaný právny stav.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/133/2017](https://obcan.justice.sk/content/public/item/d3604f13-10f6-44c7-9112-a3fe68e5bcab) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-133-2017.md)
+  > „Neuzatvorenie kúpnych zmlúv v písomnej forme znamenalo nemožnosť vzniku platných kúpnych zmlúv. Úvaha súdov nižších inštancií o platnosti kúpnych zmlúv by bola správna v prípade, ak by zákon nevyžadoval písomnú formu zmluvy a k jej uzavretiu by postačovala neformálna zhoda účastníkov na jej obsahu. V danom prípade tak ale nebolo. Na základe uvedeného potom predmetné zmluvy nespĺňali náležitosti platných kúpnych zmlúv pre nedostatok formy ako obligatórnej zákonnej náležitosti v zmysle § 40 ods. l Občianskeho zákonníka a nie je v súlade s § 41a ods. 2 Občianskeho zákonníka záver súdov nižších inštancií, že išlo o platný predaj spoluvlastníckych podielov k nehnuteľnosti.“
+- *NS SR* [7Cdo/303/2019](https://www.nsud.sk/data/att/c02/638670.20ef3b.pdf) — 28. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-303-2019.md)
+  > „Vo veci sp. zn. 5MCdo/11/2009 subjekty uzavreli naoko kúpnu zmluvu, hoci im v skutočnosti išlo o darovaciu zmluvu. Ak však subjekty uzavreli zastieranú darovaciu zmluvu, musela byť táto vyjadrená v písomnej forme, pretože inak darovacia zmluva nevznikne. Z uvedeného možno potom dôvodiť, že kúpna zmluva nebola urobená vážne (§ 37 OZ) a rovnako disimulovaný právny úkon (darovacia zmluva) nemohol byť pre nedostatok formy platný“
 
 ### § 42
 
@@ -952,6 +976,13 @@ Ustanovenie upravuje všeobecný inštitút odstúpenia od zmluvy ako jednostran
 > Účastník, ktorý uzavrel zmluvu v tiesni za nápadne nevýhodných podmienok, má právo od zmluvy odstúpiť.
 
 Ustanovenie priznáva samostatné odstupné právo účastníkovi, ktorý uzavrel zmluvu v tiesni (teda pod tlakom mimoriadnych okolností, ktoré objektívne obmedzujú slobodu jeho vôľového rozhodovania, napríklad naliehavá finančná či existenčná núdza) za nápadne nevýhodných podmienok. Na rozdiel od úžery podľa § 39a, ktorá vyžaduje preukázanie zneužitia tiesne druhou stranou a hrubý nepomer plnení a vedie k absolútnej neplatnosti, toto ustanovenie stanovuje miernejší štandard — samotné objektívne naplnenie znakov tiesne a nápadnej nevýhodnosti podmienok (bez potreby preukazovať úmysel alebo vedomosť druhej strany o zneužití) postačuje na vznik práva postihnutého účastníka zmluvu jednostranne zrušiť odstúpením, pričom zmluva až do odstúpenia zostáva platná a účinná.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/43/2023](https://obcan.justice.sk/content/public/item/c9917eee-7087-47dd-b8f8-c35df1b0e903) — 30. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-43-2023.md)
+  > „Pokiaľ v uvedenom smere dospeli k záveru o platnosti sporného právneho úkonu, aj napriek námietkam žalovaných, s ktorými sa riadne vysporiadali a k záveru, že kúpna zmluva sa v dôsledku odstúpenia od zmluvy“
+  >
+  > „od počiatku zrušila (§ 48 ods. 2 Občianskeho zákonníka), a preto bolo povinnosťou zmluvných strán vrátiť si vzájomné plnenia (§ 451 Občianskeho zákonníka), povinnosťou žalovaných bolo teda vrátiť to, čo už na kúpnej cene žalobkyňa uhradila, vec správne právne posúdili“
 
 ### § 49a
 

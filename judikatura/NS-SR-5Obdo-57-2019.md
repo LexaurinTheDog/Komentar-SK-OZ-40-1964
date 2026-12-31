@@ -19,6 +19,11 @@
 >
 > „Z hľadiska osoby splnomocnenca, základné požiadavky na jeho osobu ako zástupcu vyplývajú zo spoločnej úpravy zastúpenia, pričom splnomocnencom nemôže byť osoba, ktorá nie je sama spôsobilá na právny úkon, o ktorý ide, ani osoba, ktorej záujmy sú v rozpore so záujmami splnomocniteľa (§ 22 ods. 2 OZ).“
 
+**K § 20:**
+
+> „Dovolací súd zastáva názor, že ustanovenie § 20 ods. 1 OZ predstavuje všeobecné vymedzenie subjektov, prostredníctvom ktorých robí právnická osoba právne úkony navonok, keďže právna úprava vychádza z toho, že právny úkon štatutárneho orgánu za právnickú osobu nie je konaním v zastúpení, ale priamym - osobným konaním právnickej osoby. Citované ustanovenie síce uvádza, že právne úkony právnickej osoby vo všetkých veciach robia štatutárne orgány, avšak táto konštrukcia je použitá práve pre vymedzenie univerzálneho oprávnenia konať v mene právnickej osoby a nepredstavuje preto obmedzenie, resp. vylúčenie zastúpenia právnickej osoby.“
+
 ## Citované v komentári
 
 - § 31 — [01-chapter.md](../01-chapter.md)
+- § 20 — [01-chapter.md](../01-chapter.md)

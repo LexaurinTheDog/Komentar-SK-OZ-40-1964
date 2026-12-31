@@ -21,7 +21,14 @@
 
 > „Veľký senát preto dospel k záveru, že až na základe novelizácie zákona č. 381/2001 Z.z. zákonom č. 177/2024 Z.z. s účinnosťou od 01. 08. 2024, je potrebné ustanovenie § 15 ods. 3 tohto zákona, podľa ktorého na premlčanie nároku na náhradu škody vrátane inej ujmy proti poisťovateľovi platí rovnaká úprava ako na premlčanie nároku proti osobe, ktorá škodu vrátane inej ujmy spôsobila, vykladať tak, že touto rovnakou úpravou premlčania je ustanovenie § 106 OZ. Z uvedeného a contrario vyplýva, že ustanovenie § 15 ods. 2 ZoPZP v znení účinnom do 31. 07. 2024 je potrebné vykladať tak, že rovnaká úprava premlčania nároku proti poisťovateľovi a proti osobe, ktorá škodu spôsobila, sa vzťahuje len na nárok na náhradu škody a nie aj na nárok na náhradu nemajetkovej ujmy.“
 
+**K § 511:**
+
+> „Pre účely preskúmavanej veci treba preto zdôrazniť, že súd nie je oprávnený uložiť žalovaným povinnosť splniť záväzok spoločne a nerozdielne iba na základe vlastnej úvahy a bez zákonnej legitimácie. To platí pre konštitutívne, ale aj pre deklaratórne rozhodnutia“
+>
+> „Dovolateľka preto dôvodne namieta, že zo zákonnej možnosti uplatniť nárok poškodeného na náhradu škody v rozsahu a za podmienok daných právnym predpisom aj voči poisťovateľovi nemožno vyvodiť, že ide o solidárnu zodpovednosť spolu so škodcom, pretože táto nevyplýva z právneho predpisu, ani z ďalších dôvodov upravených v § 511 ods. 1 OZ. Samotné ustanovenie § 15 ods. 1 ZoPZP umožňuje síce uplatniť na súde nárok aj voči poisťovateľovi, avšak v prípade nárokov uplatnených voči škodcovi aj poisťovateľovi ide o samostatné nároky poškodeného proti viacerým subjektom, ale voči každému z nich z iného právneho dôvodu, čomu zodpovedá vyjadrenie povinnosti na plnenie tak, že plnením jedného zo žalovaných zaniká v rozsahu tohto plnenia povinnosť druhého žalovaného.“
+
 ## Citované v komentári
 
 - § 13 — [01-chapter.md](../01-chapter.md)
 - § 106 — [02-chapter.md](../02-chapter.md)
+- § 511 — [04-chapter.md](../04-chapter.md)
