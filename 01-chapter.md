@@ -53,6 +53,46 @@ Toto ustanovenie zakotvuje tri základné charakteristiky súkromnoprávnych vz�
 
 Ustanovenie zakotvuje generálny korektív výkonu subjektívnych práv — zákaz zneužitia práva a rozpor s dobrými mravmi. Ide o jednu z najvýznamnejších generálnych klauzúl súkromného práva, ktorú súdy aplikujú tam, kde formálne korektný výkon práva vedie k výsledku, ktorý je v danom kontexte neprijateľný. Kategória „dobrých mravov" nie je zákonom definovaná a jej obsah dotvára judikatúra na základe všeobecne uznávaných etických a spoločenských noriem. Odsek 2 formuluje preventívnu a zmierovaciu funkciu — účastníci aj verejné orgány majú predchádzať sporom a riešiť ich predovšetkým dohodou, čo koresponduje s modernými trendmi mimosúdneho riešenia sporov (mediácia, zmierovacie konanie).
 
+**Dĺžka trestného stíhania a možnosť včas uplatniť nárok.** Krajský súd pri prvom zrušení zamietavého rozsudku žiadal zistiť, prečo stíhanie trvalo tak dlho a ako to ovplyvnilo možnosť poškodeného včas uplatniť náhradu škody. Posúdenie námietky premlčania z hľadiska dobrých mravov vyžadovalo objasniť aj prípadný podiel poškodeného na dĺžke konania.
+
+*Krajský súd Žilina, uznesenie zo dňa 18. 6. 2014, [7Co/320/2014](https://obcan.justice.sk/content/public/item/23c64fae-4151-4d72-ab73-1e59503e9f89), ECLI:SK:KSZA:2014:5613205401.1.*
+
+**Čie konanie ovplyvnilo priebeh stíhania.** Pri druhom zrušení rozsudku krajský súd vysvetlil, že zistenie, že štát konanie bezdôvodne nepredlžoval, samo neodpovedalo na otázku zavineného správania poškodeného. Okresnému súdu uložil preskúmať konkrétne okolnosti, napríklad potrebu opakovaných výziev na výsluch.
+
+*Krajský súd Žilina, uznesenie zo dňa 27. 1. 2016, [7Co/550/2015](https://obcan.justice.sk/content/public/item/74cd00af-ee6f-40e8-80ee-0b6f24e097ce), ECLI:SK:KSZA:2016:5613205401.1.*
+
+**Zamietnutie po druhom vrátení veci.** Okresný súd považoval za významné aj to, že žalobca v trestnom konaní využil právnu pomoc pri žiadosti o vrátenie zaistených vecí. Na námietku premlčania prihliadol a žalobu zamietol. Tento výsledok následne zmenil odvolací súd.
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 6. 6. 2017, [5C/126/2013](https://obcan.justice.sk/content/public/item/eb5d294c-66d5-42d3-8534-687d7c01d510), ECLI:SK:OSLM:2017:5613205401.4.*
+
+**Odlišné posúdenie námietky v odvolacom konaní.** Podľa bodov 2 až 2.2 uznesenia Najvyššieho súdu odvolací súd v apríli 2018 napriek uplynutiu objektívnej doby na námietku premlčania neprihliadol. Okolnosti, ktorými okresný súd vysvetľoval dĺžku stíhania, podľa neho nevylučovali použitie odseku 1. Najvyšší súd riešil prípustnosť dovolania pre namietanú procesnú vadu.
+
+*NS SR, uznesenie zo dňa 22. 11. 2018, [3Cdo/198/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133730), ECLI:SK:NSSR:2018:5613205401.1.*
+
+**Dobrá viera kupujúcich a dobré mravy.** Kupujúci sa spoliehali na uistenie starostu, že zastupiteľstvo prevod schválilo. Okresný súd ich dobrú vieru zohľadnil pri opise okolností predaja, no odmietol ňou odôvodniť zamietnutie návrhu obce na určenie vlastníctva. Použitie odseku 1 by v tomto prípade zachovalo účinky zmluvy založenej na pozmenenom uznesení napriek jej absolútnej neplatnosti.
+
+*Okresný súd Martin, rozhodnutie zo dňa 3. 5. 2016, [11C/122/2015](https://obcan.justice.sk/content/public/item/48126831-74cd-464f-a308-359d8dde065e), ECLI:SK:OSMT:2016:5715215364.5.*
+
+**Dobré mravy pri námietke premlčania.** Súd oddelil okolnosti vzniku ujmy od okolností, za ktorých štát namietol premlčanie. Skúmal, či by išlo o zneužitie práva pri nezavinenom zmeškaní lehoty s neprimerane tvrdým dôsledkom. Pri dlhodobej nečinnosti poškodeného napriek znaleckému vyčísleniu a bez objektívnej prekážky takú výnimku nezistil.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 21. 10. 2014, [5Co/365/2013](https://obcan.justice.sk/content/public/item/f034af20-850c-4d06-a4cf-a0ce45f95eba), ECLI:SK:KSBA:2014:1111229731.1.*
+
+**Dobré mravy pri symbolickej cene.** Pri cene 1 € za spoluvlastnícky podiel súd skúmal, či dohodu sprevádzalo konanie odporujúce dobrým mravom. Vyžadoval posúdenie vzťahu strán a okolností uzavretia zmluvy v ich súvislostiach. Samotná suma na taký záver nestačila (body 18.1 až 18.3).
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 6. 2019, [3Cdo/244/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130434), ECLI:SK:NSSR:2019:3716201455.1.*
+
+**Očakávanie budúcej nadobúdateľky.** Žalobkyňa pristúpila k právam zo zmluvy o výstavbe až po založení stavby. Súd prihliadol aj na skoršiu zmluvu o budúcej zmluve, z ktorej záložca vedel o zamýšľanom nadobudnutí priestorov. Pri hodnotení jeho konania zohľadnil splnenie záväzkov žalobkyne aj chýbajúci súhlas ďalších stavebníkov (bod 16).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 22. 2. 2022, [8Co/50/2020](https://obcan.justice.sk/content/public/item/ca022f3c-b871-45b3-b43e-340d54d84f35), ECLI:SK:KSBA:2022:1107205981.1.*
+
+**Poctivosť voči budúcim vlastníkom.** Súd zohľadnil, že budúci nadobúdatelia poskytli dohodnuté finančné prostriedky na výstavbu. Za nezlučiteľné s poctivosťou považoval, aby ich budúci majetok ohrozilo záložné právo zriadené inými osobami bez ich vedomia a súhlasu či dohody umožňujúcej zohľadniť zaťaženie (body 17 a 18).
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 6. 2018, [6Cdo/137/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136964), ECLI:SK:NSSR:2018:1104899626.1.*
+
+**Dobré mravy pri požiadavke ručiteľa na náhradu.** Väčšina senátu vychádzala z toho, že ručiteľ úver sprostredkoval, mal prístup k účtu a peniaze spotreboval sám bez vedomia dlžníčky. Za týchto okolností považovala za rozporné s dobrými mravmi, aby po splatení úveru požadoval rovnaké plnenie od nej (body 19 až 21).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 6. 2017, [4Cob/62/2016](https://obcan.justice.sk/content/public/item/bb0d0de6-faf7-4821-adbb-9d018590c12e), ECLI:SK:KSPO:2017:8107227526.6.*
+
 ### § 4
 
 **Doslovné znenie:**
@@ -117,6 +157,10 @@ Toto ustanovenie upravuje právnu subjektivitu (spôsobilosť na práva a povinn
 
 Ustanovenie zavádza kľúčové rozlíšenie medzi spôsobilosťou na práva a povinnosti (§ 7) a spôsobilosťou na právne úkony, teda spôsobilosťou vlastným konaním nadobúdať práva a zaväzovať sa. Kým prvá spôsobilosť vzniká narodením v plnom rozsahu, druhá sa nadobúda postupne a v plnom rozsahu až plnoletosťou, teda dovŕšením osemnásteho roku veku. Výnimkou je uzavretie manželstva pred dosiahnutím plnoletosti (čo pripúšťajú predpisy rodinného práva len výnimočne, so súhlasom súdu), ktoré plnoletosť zakladá; táto raz nadobudnutá plnoletosť sa už nestráca, ani keby manželstvo neskôr zaniklo rozvodom, smrťou druhého manžela alebo bolo vyhlásené za neplatné. Toto pravidlo chráni právnu istotu osoby, ktorá už nadobudla plnú spôsobilosť konať v právnom styku.
 
+**Spôsobilosť na právne úkony a konanie pred súdom.** Pri námietke chýbajúceho zastúpenia Najvyšší súd v bodoch 13 až 16 vychádzal zo vzťahu § 8 OZ a § 67 CSP. Zo spisu nezistil nedostatok procesnej spôsobilosti a dovolateľka sama uviedla, že je spôsobilá na právne úkony. Jedna z dvoch potrebných podmienok vady podľa § 420 písm. c) CSP tak chýbala.
+
+*NS SR, uznesenie zo dňa 31. 8. 2020, [2Cdo/39/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123774), ECLI:SK:NSSR:2020:2106217085.1.*
+
 ### § 9
 
 **Doslovné znenie:**
@@ -156,6 +200,38 @@ Ustanovenie zakotvuje generálne osobnostné právo fyzickej osoby, ktoré tvor�
 - *NS SR* [2Cdo/188/2021](https://obcan.justice.sk/content/public/item/e65e6cd9-4f18-4da3-bb76-406351a80354) — 26. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-188-2021.md)
   > „Dovolací súd v tejto súvislosti poznamenáva, že vychádzajúc z § 11 OZ peňažný nárok na náhradu nemajetkovej ujmy predstavuje nárok za zásah do osobnosti fyzickej osoby, ktorá má právo na ochranu svojej osobnosti, najmä života a zdravia, občianskej cti a ľudskej dôstojnosti, ako aj súkromia, svojho mena a prejavov osobnej povahy. Logickým výkladom § 11 OZ je potrebné dospieť k záveru, že právo na ochranu osobnosti predstavuje právo vzťahujúce sa k tej ktorej individuálnej fyzickej osobe, na to nadväzujúci nárok na náhradu nemajetkovej ujmy v peniazoch predstavuje individuálny nárok konkrétnej fyzickej osoby. Preto súdom priznaný nárok na náhradu nemajetkovej ujmy nie je len nárokom jedinečným individuálne určeným na základe okolností prípadu, ale individuálne určeným aj vo vzťahu ku konkrétnej osobe.“
 
+**Pravdivosť údajov a potreba identifikácie osoby.** Krajský súd v bodoch 12 a 13 porovnal ochranu súkromia so záujmom na informovaní o dôsledkoch marenia výkonu rozhodnutia. Upozornenie na možný trestný postih sa dalo dosiahnuť aj anonymizovaným trestným rozkazom. Pravdivosť údajov preto sama osebe neospravedlnila ich zverejnenie.
+
+*Krajský súd Prešov, uznesenie zo dňa 28. 5. 2019, [24Co/2/2018](https://obcan.justice.sk/content/public/item/721e898b-b2c5-450b-8da2-806e55090e18), ECLI:SK:KSPO:2019:8715212838.2.*
+
+**Súkromie a dobrá povesť ako odlišné predmety ochrany.** V bodoch 22 až 24 krajský súd oddelil preukázaný zásah do súkromia od tvrdeného poškodenia dobrej povesti. Na priznanie ospravedlnenia postačovala objektívna spôsobilosť zásahu ohroziť chránené právo. Preukázanie konkrétneho narušenia osobných vzťahov na tento účel nevyžadoval.
+
+*Krajský súd Prešov, rozsudok zo dňa 25. 8. 2020, [13Co/15/2020](https://obcan.justice.sk/content/public/item/7d877791-9914-4530-85e3-4f39f41ef663), ECLI:SK:KSPO:2020:8715212838.3.*
+
+**Prejavy na rokovaní akciovej spoločnosti.** Pri námietke proti prehratiu záznamu súd prijal argument prokurátora, že vystúpenia na rokovaní označenom ako mimoriadne valné zhromaždenie sa týkali obchodnej činnosti a nemali osobnú povahu. Posudzoval konkrétny obsah a účel vystúpení. Záver o použiteľnosti záznamu preto nemožno bez ďalšieho preniesť na súkromné rozhovory účastníkov.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
+**Identifikovateľnosť osoby a spôsob podania správy.** Ústavný súd pripustil, že časť čitateľov mohla osobu spoznať. Pri hodnotení zásahu však prihliadol aj na verejný záujem, zdroj informácií a ich význam v čase uverejnenia. Vydavateľ predstavil osobu iba ako podozrivú, nepripísal jej spáchanie trestného činu. Za týchto okolností neobstál záver o neprípustnom zásahu do osobnostných práv.
+
+*Ústavný súd SR, nález zo dňa 28. 10. 2010, [IV. ÚS 107/2010](https://www.ustavnysud.sk/docDownload/d2d64e91-ef03-49e2-9c6a-7f06796d8648).*
+
+**Ochrana osobnosti po zrušujúcom náleze.** Žalobca spochybnil najmä hodnotenie osoby, obsahu, miesta a času zverejnenia správy. Najvyšší súd vysvetlil, že práve tieto otázky už v tejto veci podrobne vyriešil nález IV. ÚS 107/2010. Odvolací súd pri zamietnutí návrhu v konaní 15 Co 460/2010 vychádzal zo záväzných záverov nálezu. Dovolanie žalobcu najvyšší súd zamietol.
+
+*NS SR, rozsudok zo dňa 13. 8. 2015, [3 Cdo 53/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=46180).*
+
+**Význam zdroja a kontextu výroku.** Odvolací súd odlíšil tvrdenie o tom, že žalobca niečo urobil, od výpovede, že o tom žalovanému rozprával sám žalobca. Pri posúdení spôsobilosti výroku zasiahnuť do osobnostných práv prihliadol aj na predmet obžaloby a priebeh dokazovania. V danom kontexte nezistil vybočenie z medzí procesného oprávnenia.
+
+*Krajský súd v Trnave, rozsudok zo dňa 25. 10. 2016, [10Co/776/2015](https://obcan.justice.sk/content/public/item/bd3554a4-045d-45b7-92a9-87b4033ba936), ECLI:SK:KSTT:2016:8409200430.1.*
+
+**Informácia sprostredkovaná spoluobvineným.** V bode 38 najvyšší súd posudzoval výpoveď, ktorou spoluobvinený na podnet súdu uviedol, čo sa dozvedel od iného obvineného. Za rozhodujúce nepovažoval, či tak urobil až pri záverečnej výzve na doplnenie výpovede. Výpoveď hodnotil ako celok. V tomto prípade nezistil exces, keďže nebolo príslušným trestnoprávnym postupom ustálené, že vypovedajúci vedome uviedol nepravdu s úmyslom poškodiť dotknutú osobu.
+
+*NS SR, rozsudok zo dňa 25. 10. 2018, [7Cdo/65/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134802), ECLI:SK:NSSR:2018:8409200430.1.*
+
+**Hluk a tvrdené následky na zdraví.** Krajský súd odlíšil protiprávnosť konkrétneho zásahu od jeho objektívnej spôsobilosti privodiť ujmu. Žalobca podľa neho nepreukázal tvrdené zásahy ani to, že práve hluk spôsobil zhoršenie jeho zdravotného stavu (body 14 až 17).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 30. 3. 2022, [15Co/222/2019](https://obcan.justice.sk/content/public/item/77148e03-86e6-4d41-9c37-56029bb59917), ECLI:SK:KSBA:2022:1116220762.3.*
+
 ### § 12
 
 **Doslovné znenie:**
@@ -167,6 +243,14 @@ Ustanovenie zakotvuje generálne osobnostné právo fyzickej osoby, ktoré tvor�
 > (3) Podobizne, obrazové snímky a obrazové a zvukové záznamy sa môžu bez privolenia fyzickej osoby vyhotoviť alebo použiť primeraným spôsobom tiež na vedecké a umelecké účely a pre tlačové, filmové, rozhlasové a televízne spravodajstvo. Ani také použitie však nesmie byť v rozpore s oprávnenými záujmami fyzickej osoby.
 
 Ustanovenie konkretizuje ochranu osobnosti vo vzťahu k tzv. osobnostným atribútom zachyteným na nosičoch — písomnostiam osobnej povahy (napríklad súkromnej korešpondencii, denníkom), podobizniam, fotografickým, obrazovým a zvukovým záznamom. Základným pravidlom je privolenie (súhlas) dotknutej osoby, bez ktorého vyhotovenie alebo použitie takýchto záznamov nie je prípustné. Zákon však stanovuje dve kategórie zákonných výnimiek: úradné účely na základe zákona (odsek 2), kde verejný záujem prevažuje nad individuálnym súhlasom, a spravodajská, vedecká a umelecká licencia (odsek 3), ktorá umožňuje primerané použitie záznamov v tlači, filme, rozhlase a televízii, ako aj na vedecké a umelecké účely bez potreby súhlasu. Aj v rámci tejto licencie však platí korektív primeranosti a zákaz rozporu s oprávnenými záujmami dotknutej osoby — ide teda o test proporcionality medzi slobodou prejavu, resp. spravodajstva, a ochranou súkromia, ktorý v konkrétnych prípadoch dotvára judikatúra.
+
+**Predloženie vlastnej korešpondencie v trestnom konaní.** Okresný súd sa výslovne zaoberal aj odsekom 1. Pri správach dobrovoľne predložených adresátkou z jej telefónu prihliadol na jej právo disponovať prijatou komunikáciou a chrániť vlastné záujmy. Záver sa týkal použitia správ v trestnom konaní, bez posúdenia ich verejného šírenia.
+
+*Okresný súd Levice, rozsudok zo dňa 15. 11. 2018, [4T/54/2016](https://obcan.justice.sk/content/public/item/ec9f137e-8b61-4c00-bd9a-179d28010b5d), ECLI:SK:OSLV:2018:4316010387.9.*
+
+**Zvukový záznam pre notársku zápisnicu.** Súd pri posúdení námietky obhajoby zdôraznil, že obžalovaný sám opakovane žiadal notárku o presné osvedčenie prednesov. Prítomní poznali jej úlohu a notárka rokovanie nezaznamenávala skryte. Súd zohľadnil potrebu presného záznamu pri výkone jej povolania aj neosobnú povahu zachytených prejavov. Prípad neposkytuje všeobecné oprávnenie na tajné nahrávanie.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
 
 ### § 13
 
@@ -187,6 +271,58 @@ Ustanovenie upravuje prostriedky ochrany osobnosti, ktoré tvoria typickú žalo
 - *NS SR* [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VCdo-9-2025.md)
   > „Pri nárokoch na náhradu nemajetkovej ujmy pozostalých po obetiach dopravných nehôd podľa § 13 ods. 2 Občianskeho zákonníka uplatnených podľa § 15 ods. 1 zákona č. 381/2001 Z. z. o povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla v znení účinnom do 31.07.2024, priamo poškodeným proti poisťovateľovi, začína premlčacia doba plynúť v zmysle § 104 Občianskeho zákonníka rok po poistnej udalosti.“
   *Poznámka:* Právna veta veľkého senátu k začiatku premlčacej doby (§ 104) pri nároku podľa § 13 ods. 2 uplatnenom priamo proti poisťovateľovi podľa zákona č. 381/2001 Z. z. v znení účinnom do 31. 7. 2024.
+
+<a name="judex-13"></a>
+
+#### Judikatúra k odsekom 2 a 3 — Kedy vzniká povinnosť zaplatiť
+
+**Voľba formy zadosťučinenia.** Pri zásahu do osobnostných práv treba oddeliť dve otázky. Postačuje vzhľadom na konkrétne následky zásahu morálne zadosťučinenie? Ak sú splnené podmienky na priznanie peňažnej náhrady, aká suma zodpovedá závažnosti ujmy a okolnostiam zásahu? Súd môže zvoliť aj kombináciu oboch foriem. Pri peňažnej náhrade rozhoduje aj o tom, či ju vôbec prizná. Samotný zásah preto ešte neurčuje peňažný dlh, z ktorého by plynuli úroky z omeškania.
+
+ÚS SR v náleze I. ÚS 22/2024 z 12. júna 2024 ([ECLI:SK:USSR:2024:1.US.22.2024.2](https://www.ustavnysud.sk/docDownload/6baa07f8-25f0-4e46-89e1-df8d88aed0a9), body 45 až 52) nevyhovel sťažnosti proti rozsudku NS SR 4Cdo/174/2021. Pri posúdení konštitutívnych účinkov rozsudku odlíšil osobitný režim zodpovednosti pri výkone verejnej moci podľa zákona č. 514/2003 Z. z. Zdôraznil aj vertikálny vzťah účastníkov a povinnosť predbežného prerokovania nároku. Samotné označenie plnenia ako náhrady nemajetkovej ujmy preto nestačí na určenie začiatku omeškania.
+
+**Dôsledky pre ďalšie nároky.** K lehote na plnenie pozri [§ 517](04-chapter.md#judex-517). Ak povinný už zaplatil a rozsudok bol následne zrušený, treba skúmať, či plnenie malo aj samostatný právny základ. Pozri [§ 451](03-chapter.md#judex-451) a [§ 107](02-chapter.md#judex-107).
+
+#### Judikatúra k ochrane osobnosti — Titulok a obsah článku
+
+Pri posudzovaní zásahu do cti treba čítať titulok spolu s článkom. V spore o kritiku pripravovanej novelizácie Trestného zákona ÚS SR pripustil, že titulok sám osebe mal difamujúci účinok. Krajský súd však posudzoval titulok izolovane. Článok sa týkal legislatívnych prác, za ktoré minister niesol politickú zodpovednosť. Obsahoval prevažne hodnotiace úsudky o otázke verejného záujmu. ÚS SR zohľadnil aj vyššiu mieru kritiky, ktorú musí v tejto súvislosti zniesť verejný činiteľ.
+
+ÚS SR zrušil rozsudok krajského súdu a vec mu vrátil na ďalšie konanie (nález II. ÚS 340/09 z 18. septembra 2012, časti II.2 a II.4, výrok 2). Samostatnou otázkou bolo vrátenie súm už zaplatených podľa zrušeného rozsudku. K neskoršiemu sporu o premlčanie pozri [§ 107](02-chapter.md#judex-107).
+
+**Dosah ospravedlnenia.** Okresný súd v bode 28 porovnal dostupnosť trestného rozkazu širokému okruhu používateľov webu s dosahom ústneho ospravedlnenia na pojednávaní. Za primerané preto považoval ospravedlnenie v tlači. Odvolací súd neskôr zmenil jeho text.
+
+*Okresný súd Poprad, rozsudok zo dňa 30. 10. 2019, [13C/233/2015](https://obcan.justice.sk/content/public/item/4254cddf-4ffa-4dc3-9750-7505f4e987c8), ECLI:SK:OSPP:2019:8715212838.13.*
+
+**Rozsah nápravy po jednorazovom zverejnení.** Krajský súd zachoval ospravedlnenie v tlači, lebo pôvodná webová stránka už nebola dostupná. Jeho obsah obmedzil na preukázaný zásah. V bodoch 29 až 35 vysvetlil, prečo jednorazové zverejnenie neodôvodňovalo žiadaný rozsiahly zákaz do budúcna a prečo dôkazy nepostačovali na priznanie peňažnej náhrady popri ospravedlnení.
+
+*Krajský súd Prešov, rozsudok zo dňa 25. 8. 2020, [13Co/15/2020](https://obcan.justice.sk/content/public/item/7d877791-9914-4530-85e3-4f39f41ef663), ECLI:SK:KSPO:2020:8715212838.3.*
+
+**Vymedzenie zdroja nemajetkovej ujmy.** Podľa bodu 2.6 uznesenia Najvyššieho súdu odvolací súd vychádzal z toho, že žalobca odvodzoval ujmu od vznesenia obvinenia. Pri hodnotení dopadov na osobnostné práva prihliadol na viac než desaťročné stíhanie aj osobné pomery žalobcu a priznal 3 000 eur. Dovolací súd preskúmal vysvetlenie, prečo odvolací súd neposudzoval samostatný nárok za väzbu.
+
+*NS SR, uznesenie zo dňa 22. 11. 2018, [3Cdo/198/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133730), ECLI:SK:NSSR:2018:5613205401.1.*
+
+**Predpoklad ospravedlnenia a peňažnej náhrady.** Potvrdením rozsudku sa povinnosti vydavateľa ospravedlniť sa a zaplatiť náhradu stali právoplatnými. Ústavný súd však vylúčil neprimeraný zásah do ochrany osobnosti. Preto už podrobne neposudzoval osobitnú námietku proti úprave ospravedlnenia a odôvodneniu peňažného zadosťučinenia. Nález neurčuje primeranú sumu náhrady.
+
+*Ústavný súd SR, nález zo dňa 28. 10. 2010, [IV. ÚS 107/2010](https://www.ustavnysud.sk/docDownload/d2d64e91-ef03-49e2-9c6a-7f06796d8648).*
+
+**Výsledok sporu po vrátení veci.** Žalobca žiadal ospravedlnenie, zdržanie sa zásahov aj náhradu nemajetkovej ujmy v peniazoch. Po náleze IV. ÚS 107/2010 odvolací súd zmenil prvostupňový rozsudok a návrh zamietol. V dovolacom konaní obstál záver, že uverejnenie článku bolo v daných okolnostiach ústavne prípustné. Chýbal tak spoločný predpoklad uplatnených nárokov.
+
+*NS SR, rozsudok zo dňa 13. 8. 2015, [3 Cdo 53/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=46180).*
+
+**Ospravedlnenie a náhrada nemajetkovej ujmy za vyjadrenia pri obhajobe.** Okresný súd pri oboch nárokoch skúmal najprv neoprávnenosť zásahu. Žalovaný sa vyjadril pri výkone práva na obhajobu po tom, čo ho predseda senátu priamo vyzval, aby uviedol aj ďalšie skutočnosti. Súd v tejto situácii nezistil prekročenie medzí jeho oprávnenia a žalobu zamietol.
+
+*Okresný súd Piešťany, rozsudok zo dňa 16. 6. 2015, [6C/67/2015](https://obcan.justice.sk/content/public/item/c791d00a-f85e-4af7-8901-d391544a4758), ECLI:SK:OSPN:2015:8409200430.1.*
+
+**Výpoveď svedkyne a poškodeného v inej trestnej veci.** Ústavný súd nepovažoval za svojvoľný záver všeobecných súdov, že označenie sťažovateľa za páchateľa vo výpovediach nebolo neoprávneným zásahom. Rozlišoval medzi plnením zákonnej povinnosti alebo výkonom oprávnenia a vybočením z ich medzí. Ako príklad vybočenia uviedol krivú výpoveď.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 6. 2016, [II. ÚS 497/2016](https://www.ustavnysud.sk/docDownload/5e50ff0b-9893-46c2-87c2-0dd6be9ef3ef).*
+
+**Dva predpoklady ochrany osobnosti.** V bode 39 najvyšší súd rozlíšil dôvody rozhodnutí oboch nižších súdov. Okresný súd nezistil neoprávnenosť zásahu a krajský súd navyše nezistil ani objektívnu spôsobilosť výroku privodiť ujmu na osobnostných právach. Pri zhodnom posúdení hraníc oprávnenia vypovedajúceho najvyšší súd dovolanie zamietol.
+
+*NS SR, rozsudok zo dňa 25. 10. 2018, [7Cdo/65/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134802), ECLI:SK:NSSR:2018:8409200430.1.*
+
+**Vykonateľnosť zákazu ďalších zásahov.** Okresný súd vyžadoval, aby sa dalo už z výroku určiť, ktorého rušivého konania sa má žalovaný zdržať. Pri všeobecne formulovanom zákaze činností chýbalo vymedzenie spôsobu a miery zásahu. Súd preto nemohol ustáliť ani príčinnú súvislosť s tvrdenou ujmou (body 78 až 80).
+
+*Okresný súd Bratislava I, rozsudok zo dňa 8. 11. 2018, [18C/103/2016](https://obcan.justice.sk/content/public/item/1122bb5d-2607-4e3f-9cdb-34f8e523d3dc), ECLI:SK:OSBA1:2018:1116220762.5.*
 
 ### § 15
 
@@ -286,6 +422,10 @@ Ustanovenie upravuje konanie právnickej osoby navonok, ktoré sa uskutočňuje 
 - *NS SR* [5Obdo/18/2018](https://obcan.justice.sk/content/public/item/c77078de-f096-4473-bfdd-772d21d66dc0) — 12. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-18-2018.md)
   > „Dovolateľ deformuje interpretáciu ustanovenia § 20 Občianskeho zákonníka spôsobom, ktorý má viesť k úvahe, že aj interné obmedzenia konania štatutárneho orgánu vo vzťahu k súkromnoprávnej entite, ktorou bez pochýb občianske združenie je, by malo mať dôsledky obdobné, ako je to v úprave konania verejnoprávnych entít, predovšetkým obcí. Takáto interpretácia je však v príkrom rozpore s právnou teóriou a základnými princípmi celkom jasne definovanými zákonnými ustanoveniami obsiahnutými v základnej právnej úprave právnických osôb v Občianskom zákonníku.“
 
+**Kto konal za dodávateľa.** Okresný súd v bode 5 rozlíšil osobu konajúcu priamo v mene dodávateľa podľa predloženého plnomocenstva a obchodného partnera, ktorý zmluvu so spotrebiteľkou dojednával. Za zmluvnú stranu považoval dodávateľa elektriny.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
 ### § 20a
 
 **Doslovné znenie:**
@@ -380,6 +520,7 @@ Ustanovenie otvára všeobecnú úpravu zastúpenia definíciou zástupcu a zák
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [2Obdo/30/2020](https://www.nsud.sk/data/att/7e4/638627.c4aa25.pdf) — 29. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-30-2020.md)
+  **Rozsudok bol zrušený.** Ústavný súd SR nálezom IV. ÚS 62/2022 z 26. mája 2022 ([ECLI:SK:USSR:2022:4.US.62.2022.2](https://www.ustavnysud.sk/docDownload/1f0b096a-6283-4d1d-8bca-34b774b99375), výrok 2, body 40 až 45) vec vrátil najvyššiemu súdu. Všeobecná úvaha o strete záujmov nedala odpoveď na konkrétnu námietku. Splnomocnenec rozhodoval za jediného spoločníka pri výkone pôsobnosti valného zhromaždenia a následne uzavrel sám so sebou zmluvu, ktorou na seba bezodplatne previedol obchodný podiel. Najvyšší súd mal vysvetliť aj význam týchto okolností pre posúdenie obmedzenia práv spoločníka podľa § 131 ods. 2 Obchodného zákonníka. Z nálezu nemožno vyvodiť, že ústavný súd sám rozhodol o neplatnosti napadnutého rozhodnutia spoločníka.
   > „V prípadoch zastúpenia konanie v rozpore záujmov upravuje ustanovenie § 22 ods. 2 Občianskeho zákonníka, v zmysle ktorého zastupovať iného nemôže ten, koho záujmy sú v rozpore so záujmami zastúpeného. Cieľom negatívneho vymedzenia osoby zástupcu je ochrana zastúpenej osoby pred neželateľnými následkami kolízie záujmov, ktorá hrozí najmä vtedy, ak sám zástupca je treťou stranou (samovstup zástupcu), zástupca koná aj ako zástupca pre tretiu stranu (sluha dvoch pánov) a zástupca je v značnej miere ovplyvnený záujmami tretej strany.“
   >
   > „Ústrednou myšlienkou stretu záujmov je preto ochrana samotného zastúpeného, teda prioritou je sledovanie dobra, práv a záujmov zastúpeného, pričom favorizujú sa záujmy zastúpeného, nie zástupcu.“
@@ -484,6 +625,10 @@ Ustanovenie otvára úpravu zmluvného zastúpenia na základe plnomocenstva, kt
   >
   > „Z hľadiska osoby splnomocnenca, základné požiadavky na jeho osobu ako zástupcu vyplývajú zo spoločnej úpravy zastúpenia, pričom splnomocnencom nemôže byť osoba, ktorá nie je sama spôsobilá na právny úkon, o ktorý ide, ani osoba, ktorej záujmy sú v rozpore so záujmami splnomocniteľa (§ 22 ods. 2 OZ).“
 
+**Advokát bol zároveň konateľom.** Návrh za spoločnosť podal advokát. Podľa okresného súdu mala spoločnosť predložiť udelené plnomocenstvo, hoci ten istý človek bol jej konateľom. Súd odlíšil zastupovanie na základe plnomocenstva od priameho konania štatutárneho orgánu. Predloženie plnomocenstva neskôr posúdil odvolací súd.
+
+*Okresný súd Košice I, uznesenie zo dňa 7. 6. 2016, [33Cb/2/2016](https://obcan.justice.sk/content/public/item/be9194cb-4789-4253-ad40-76afb069687b), ECLI:SK:OSKE1:2016:7116200245.3.*
+
 ### § 32
 
 **Doslovné znenie:**
@@ -509,6 +654,9 @@ Ustanovenie upravuje kľúčové účinky zastúpenia na základe plnomocenstva 
 Ustanovenie rieši dôsledky prekročenia oprávnenia splnomocnencom, ako aj situáciu tzv. falsus procurator (konanie za iného bez akéhokoľvek plnomocenstva). Základným pravidlom je, že splnomocniteľa neviaže konanie presahujúce udelené oprávnenie, pokiaľ ho dodatočne neschváli — schválenie (ratihabícia) môže byť výslovné, alebo konkludentné formou mlčania, keďže odsek 1 zavádza fikciu schválenia, ak splnomocniteľ bez zbytočného odkladu po tom, čo sa o prekročení dozvedel, neoznámi svoj nesúhlas druhej strane. Ak k schváleniu nedôjde, zaväzuje sa z takéhoto konania podľa odseku 2 sám splnomocnenec (resp. osoba, ktorá konala bez plnomocenstva), pričom druhá strana má na výber medzi požadovaním splnenia záväzku alebo náhrady škody. Odsek 3 túto ochranu druhej strany vylučuje, ak táto o nedostatku plnomocenstva (či už úplnom, alebo v podobe prekročenia rozsahu) vedela — v takom prípade sa nemôže dovolávať ochrany podľa odseku 2, keďže konala vedome s neoprávnenou osobou.
 
 **Judikatúra (z miestnych zdrojov):**
+
+
+**Zrušené uznesenie.** Nález Ústavného súdu SR z 27. 10. 2022, [II. ÚS 350/2021](https://www.ustavnysud.sk/docDownload/515d8857-3a21-42e4-9d97-c9f684b33003). Ústavný súd v bodoch 33 až 35 odlíšil vady procesného úkonu od hmotnoprávneho posúdenia konania za spoločnosť. Pri odpore proti platobnému rozkazu mal súd vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa. Vec vrátil najvyššiemu súdu.
 
 - *NS SR* [3Obdo/65/2020](https://www.nsud.sk/data/att/546/507414.134813.pdf) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-65-2020.md)
   > „Ak v prípade konania jedného člena štatutárneho orgánu právnickej osoby nebol dodržaný predpísaný spôsob konania v jej mene (napr. vyžadovalo sa spoločné konanie dvoch členov štatutárneho orgánu), sa musí vychádzať z tohto stavu a nie je prípustné prihliadať na skutočnosti, ktoré nastanú neskôr (napr. keď druhý člen štatutárneho orgánu konanie iného člena dodatočne schváli). Keďže ide o priame konanie v mene právnickej osoby, neprichádza - na rozdiel od zastúpenia (k tomu viď § 33 ods. 2 Občianskeho zákonníka“
@@ -598,8 +746,20 @@ Ustanovenie upravuje formy prejavu vôle a základné výkladové pravidlá prá
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Obdo/5/2022](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7) — 28. 2. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-5-2022.md)
+- *NS SR* [2Obdo/5/2022](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7) — 28. 2. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-5-2022.md)
   > „Dovolací súd uvádza, že platnosť právneho úkonu možno posudzovať s ohľadom na okolnosti, existujúce v čase jeho uskutočnenia. A teda, ak právny úkon, ktorý v čase jeho uskutočnenia zodpovedal všetkým zákonným požiadavkám a bol preto platný, sa v dôsledku skutočností, ktoré nastali po jeho vzniku, nemôže stať dodatočne neplatným a naopak (rovnako aj rozhodnutie sp. zn. 1MObdoV/16/2006). Pokiaľ ide o obsah právneho úkonu, ustanovenie § 35 ods. 2 OZ predpokladá, že o obsahu právneho úkonu môže vzniknúť pochybnosť z hľadiska jeho určitosti, alebo zrozumiteľnosti, a pre tento prípad zákon formuluje výkladové pravidlá, ktoré ukladajú súdu povinnosť tieto pochybnosti odstrániť výkladom založeným na tom, že okrem jazykového vyjadrenia právneho úkonu slovne (nie len konkludentne podľa § 35 ods. 3 OZ) podrobiť skúmaniu i vôľu, resp. úmysel konajúcich osôb.“
+
+**Výklad prejavu a posúdenie platnosti.** V spore o prístup výrobcu elektriny do distribučnej sústavy najvyšší súd odlíšil dve otázky. Platnosť úkonu posudzoval podľa okolností pri jeho uskutočnení. Pri pochybnostiach o obsahu slovného prejavu vyžadoval popri jeho znení skúmať aj vôľu konajúcich osôb. V konkrétnej zmluve identifikoval dohodu o prístupe aj o rezervovanej kapacite. Záver o neplatnosti pre chýbajúcu dohodu o distribúcii odmietol na základe výkladu vtedajšej úpravy energetiky. Oba rozsudky zrušil a vec vrátil na ďalšie konanie.
+
+*NS SR, uznesenie z 28. februára 2023, [2Obdo/5/2022](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7), ECLI:SK:NSSR:2023:7116226313.1, výrok a body 101, 102, 107, 114, 119, 120 a 125 až 126.*
+
+**Čo skúmať pri ústnej dohode podnikateľov.** V spore o tvrdenú ústnu zmluvu o dielo najvyšší súd vysvetlil, ako pravidlá § 266 Obchodného zákonníka dopĺňajú všeobecnú úpravu. Odvolací súd dospel k záveru, že strany platne neuzavreli zmluvu, bez toho, aby pri výklade posúdil ich správanie pred vykonaním prác a po ňom a preskúmal ich prípadnú dovtedajšiu prax. Najvyšší súd zrušil výroky I a II a vec vrátil na ďalšie konanie. Dovolanie proti výroku III odmietol.
+
+*NS SR, uznesenie z 22. augusta 2024, [4Obdo/11/2023](https://obcan.justice.sk/content/public/item/6e4f09f9-c428-45dd-b361-bcc73e65b1d6), ECLI:SK:NSSR:2024:4407209639.1, výroky I a II a body 54 až 58.*
+
+**Názov podnájomnej zmluvy a obsah prejavenej vôle.** Krajský súd skúmal vôľu poskytnúť priestor do užívania, predmet a účel nájmu, výšku a splatnosť nájomného aj spôsob platenia. Napriek názvu listiny súhlasil s jej posúdením podľa obsahu ako nájomnej zmluvy. Právne významné bolo aj skutočné užívanie priestoru a odoberanie služieb (body 19 až 22).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 8. 2016, [43Cob/40/2016](https://obcan.justice.sk/content/public/item/ee4f7de5-0d7d-4097-8478-eea0b5585a6e), ECLI:SK:KSBB:2016:6115200245.1.*
 
 ### § 36
 
@@ -628,6 +788,30 @@ Ustanovenie upravuje inštitút podmienky ako vedľajšieho určenia právneho �
 > (3) Právny úkon nie je neplatný pre chyby v písaní a počítaní, ak je jeho význam nepochybný.
 
 Ustanovenie zakotvuje štyri základné obsahové a vôľové predpoklady platnosti právneho úkonu — slobodu (absenciu donútenia), vážnosť (skutočný úmysel vyvolať právne následky, nie napríklad žartovný prejav), určitosť (jednoznačnosť obsahu) a zrozumiteľnosť (možnosť pochopiť, čo bolo prejavené). Nedostatok ktorejkoľvek z týchto náležitostí spôsobuje neplatnosť právneho úkonu. Odsek 2 upravuje osobitný dôvod neplatnosti — počiatočnú nemožnosť plnenia, teda situáciu, keď predmet plnenia nemožno objektívne uskutočniť už v okamihu vzniku právneho úkonu (na rozdiel od dodatočnej nemožnosti plnenia, ktorá nastáva až počas trvania záväzku a rieši sa inými inštitútmi, napríklad zánikom záväzku pre nemožnosť plnenia). Odsek 3 obsahuje korektív proporcionality — formálne chyby v písaní a počítaní (preklepy, zjavné numerické nepresnosti) samy osebe nespôsobujú neplatnosť, pokiaľ je skutočný význam a obsah úkonu napriek nim nepochybný, čo zabraňuje formalistickému rušeniu inak jasne zamýšľaných právnych úkonov pre bezvýznamné chyby.
+
+**Chýbajúca výzva a počiatočná nemožnosť plnenia.** Veriteľ namietal, že bez písomnej výzvy dlžníkovi nemohol ručiteľ platne plniť. Okresný súd posudzoval možnosť plnenia objektívne v čase právneho úkonu. V okolnostiach dohodnutej a prijatej úhrady nezistil ani nedovolenosť podľa § 39, z ktorej by bolo možné vyvodiť právnu nemožnosť.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
+**Určitosť miesta výkonu práce.** V bode 55 správny súd skúmal, či rozsah územia uvedený v pracovnej zmluve zodpovedal dohodnutej práci a skutočnej potrebe zamestnávateľa v čase uzavretia zmluvy. Pri práci viazanej na prevádzku v jednom meste považoval dojednanie celého kraja za neplatné. Pripustil, že iný druh práce môže vyžadovať činnosť v celom kraji.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 3. 2. 2022, [24S/57/2020](https://obcan.justice.sk/content/public/item/ab94c648-5fa4-4adf-9f4a-31077d69d4f0), ECLI:SK:KSBB:2022:6020200155.2.*
+
+**Vážnosť prejavu pri predaji za euro.** Žalobkyňa tvrdila, že kúpa mala zakryť zabezpečenie dlhu. Podľa súdu symbolická cena sama simuláciu nepreukázala. Za presvedčivejšie považoval vysvetlenie prevodu spojené s užívaním domu a investíciami doň (body 26 a 27).
+
+*Okresný súd Považská Bystrica, rozsudok zo dňa 5. 2. 2018, [5C/22/2016](https://obcan.justice.sk/content/public/item/d4837f51-d46e-43ee-803d-a80b32ce6d00), ECLI:SK:OSPB:2018:3716201455.12.*
+
+**Rozpor v určení platiteľa a účelu odmeny.** Základná mandátna zmluva počítala s odmenou za činnosť mandatára. Dodatok naopak ukladal mandatárovi platiť mandantovi za organizačnú pomoc, pričom platba mala nahrádzať aj nájomné. Súd porovnal obsah oboch listín a vysvetlil, prečo pokladal dojednanie za neurčité a nezrozumiteľné.
+
+*Okresný súd Trenčín, rozsudok zo dňa 12. 5. 2016, [37Cb/335/2015](https://obcan.justice.sk/content/public/item/c89f3e19-c83e-4430-a1e2-27f216b9a6b9), ECLI:SK:OSTN:2016:3115218020.5.*
+
+**Dosah rozporu v dodatku na ostatné nároky.** Odvolací súd prevzal posúdenie vnútorných rozporov dodatku k mandátnej zmluve. Nárok na 600 eur za tri mesiace užívania priestorov však mal samostatný základ v zmluve o podnájme. Potvrdenie zamietavej časti sa týkalo zvyšných uplatnených nárokov (body 19 a 23).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 26. 9. 2017, [16Cob/326/2016](https://obcan.justice.sk/content/public/item/a75d74ec-0001-4374-8905-75c1716c9193), ECLI:SK:KSTN:2017:3115218020.1.*
+
+**Zdôvodnenie záveru o platnosti úkonov.** Odvolaciemu súdu chýbalo vysvetlenie, z čoho okresný súd vyvodil súlad právnych úkonov s ods. 1 a ako otázka podpisového oprávnenia súvisela s vlastníctvom. Vec vrátil na posúdenie jednotlivých námietok a ich právnych následkov (body 14 a 15).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 29. 7. 2021, [12Co/36/2021](https://obcan.justice.sk/content/public/item/21ff9bd2-f300-4ae6-b74b-0dae834e8bf8), ECLI:SK:KSBB:2021:6716206581.1.*
 
 ### § 38
 
@@ -658,6 +842,84 @@ Ustanovenie predstavuje generálnu klauzulu absolútnej neplatnosti právnych ú
 
 - *NS SR* [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2024.md)
   > „Ako už dovolací súd vyššie uviedol, právne úkony dlžníka, ktoré ukracujú uspokojenie vymáhateľnej pohľadávky veriteľa sú podľa okolností konkrétneho prípadu buď absolútne neplatné podľa § 39 Občianskeho zákonníka pre rozpor s účelom zákona alebo pre obchádzanie zákona, alebo síce platné sú, ale ak sú urobené s úmyslom poškodiť veriteľa (in fraudem creditoris) sú odporovateľné. Pre posúdenie toho, o ktorý z uvedených následkov sa v konkrétnom prípade jedná je rozhodujúce, či právny úkon uzatvárali s úmyslom ukrátiť veriteľa obaja účastníci alebo iba dlžník. V prvom prípade možno hovoriť o absolútne neplatnom právnom úkone. Ak ale úmysel ukrátiť veriteľa mal pri právnom úkone len dlžník, jedná sa o úkon odporovateľný. Táto skutočnosť teda nespôsobuje neplatnosť právneho úkonu podľa § 39 Občianskeho zákonníka a jej následkom je len možnosť právnemu úkonu odporovať.“
+
+<a name="jud-sk-39-1cdo-21-2024"></a>
+
+**Koho úmysel súd skúmal?** Pri predaji nehnuteľností medzi blízkymi osobami najvyšší súd odlíšil spoločný úmysel oboch strán ukrátiť veriteľa od úmyslu samotného dlžníka. Zo zistení nižších súdov nevyplývalo, že kupujúci konal s takým úmyslom. Súd preto potvrdil záver o platnosti zmluvy. Veriteľ tak mohol zmluve odporovať. Dovolanie žalovaného najvyšší súd zamietol.
+
+*NS SR, rozsudok [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce) z 25. 2. 2026, ECLI:SK:NSSR:2026:1713217668.1, výrok a body 50 až 55.*
+
+**Neskoršia oprava.** Súd opravil v záhlaví označenie právneho zástupcu žalobcu a adresu žalovaného. Výrok o dovolaní ani úvahy o platnosti zmluvy sa nezmenili.
+
+*NS SR, opravné uznesenie [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/637402c2-9755-4afb-b045-5390a2af2c84) z 6. 5. 2026, ECLI:SK:NSSR:2026:1713217668.2, výrok a body 1 až 5.* · [Karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2024.md)
+
+**Dobré mravy pri posúdení ceny úveru trestným súdom.** Krajský súd porovnal dohodnutú ročnú percentuálnu mieru nákladov 87,50 % s priemerom bankových úverov. Ani vyššie riziko nebankového sektora podľa neho neodôvodňovalo taký rozdiel. V trestnom konaní priznal iba istinu a so zvyškom nároku odkázal poškodenú spoločnosť na civilný proces.
+
+*Krajský súd v Prešove, rozsudok zo dňa 13. 9. 2017, [6To/11/2017](https://obcan.justice.sk/content/public/item/d4202330-ca0f-412b-9411-c4f1b0693663), ECLI:SK:KSPO:2017:8316010274.2.*
+
+**Účel prevodu pri započítaní kúpnej ceny.** Krajský súd v bodoch 13 až 15 odlíšil prípad od situácie, v ktorej by išlo iba o porušenie zákazu nakladať s majetkom. Vychádzal z právoplatného odsúdenia prevodcu za úmyselné poškodzovanie veriteľa. Započítaním ceny proti dlhu voči kupujúcemu prevodca nezískal prostriedky na uspokojenie veriteľa, o svojom ručiteľskom záväzku pritom vedel. Súd preto posúdil zmluvu ako absolútne neplatnú.
+
+*Krajský súd Nitra, rozsudok zo dňa 11. 4. 2017, [15CoKR/13/2015](https://obcan.justice.sk/content/public/item/7e72c9cb-b470-481b-86cc-c9111630a072), ECLI:SK:KSNR:2017:4114215636.2.*
+
+**Kúpna zmluva a skoršie rozhodnutie o darovaní.** V bodoch 21 až 25 Najvyšší súd porovnal námietku, že prevodu možno len odporovať, so záverom vo veci 1Cdo/106/2012. Za rozhodujúci považoval nedovolený účel úkonu, ktorým bol spáchaný trestný čin. Hoci skoršia vec sa týkala darovania, právnu otázku považoval za vyriešenú. Dovolanie odmietol bez skúmania jeho dôvodnosti.
+
+*NS SR, uznesenie zo dňa 31. 7. 2019, [2Obdo/66/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=129963), ECLI:SK:NSSR:2019:4114215636.1.*
+
+**Dosah neplatnosti na vlastníctvo.** Súd zistil, že zastupiteľstvo predaj pozemku neschválilo a listina preukazujúca opak bola pozmenená. Neplatnosť kúpnej zmluvy a jej dodatku pôsobila podľa súdu priamo zo zákona od začiatku. Keďže následky zasiahli aj vlastnícky vzťah, vyhovel návrhu obce na určenie vlastníctva k parcele.
+
+*Okresný súd Martin, rozhodnutie zo dňa 3. 5. 2016, [11C/122/2015](https://obcan.justice.sk/content/public/item/48126831-74cd-464f-a308-359d8dde065e), ECLI:SK:OSMT:2016:5715215364.5.*
+
+**Obídenie zákona pri predaji obecného pozemku.** V bodoch 5 až 9 krajský súd vysvetlil, že aj úkon bez priameho stretu s výslovným zákazom môže viesť k zákonom neprípustnému výsledku. Pri tomto predaji chýbalo potrebné rozhodnutie zastupiteľstva. Vedomosť kupujúcich o nedostatku nebola rozhodujúca. Ich argument založený na dobrých mravoch sa míňal s dôvodom neplatnosti, ktorým bolo obídenie zákona.
+
+*Krajský súd v Žiline, rozsudok zo dňa 12. 10. 2016, [7Co/307/2016](https://obcan.justice.sk/content/public/item/af582224-0bec-425f-8e95-8c5e12c25dc9), ECLI:SK:KSZA:2016:5715215364.1.*
+
+**Dobré mravy pri náhrade ručiteľovi.** Pri hodnotení platby dlžníka ručiteľovi súd prihliadol aj na to, že ručiteľ už uspokojil väčšiu časť pohľadávky žalobcu z pôžičky a dlžník platil aj na ďalšie pohľadávky žalobcu. V tomto postupe nezistil rozpor s dobrými mravmi.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
+**Namietaný rozpor s reštrukturalizačným plánom.** Krajský súd v bode 38 vychádzal zo súhlasu správcu s prevodom aj so súladom ceny s plánom. Zohľadnenie preddavkov podľa zmluvy preto v tomto prípade nepovažoval za rozpor so zákonom. Nešlo o posúdenie následkov preukázaného porušenia plánu.
+
+*Krajský súd v Žiline, rozsudok zo dňa 30. 4. 2020, [14CoKR/10/2019](https://obcan.justice.sk/content/public/item/738a87fa-f516-4b2d-909b-4e89fb4eea0d), ECLI:SK:KSZA:2020:5114208482.3.*
+
+**Hrubý nepomer plnení.** Pri predaji mimo cenovej regulácie súd rozlíšil rozpor so zákonom a rozpor s dobrými mravmi. Zo samotnej ceny 1 € nevyvodil ani jeden dôvod absolútnej neplatnosti. Rozdiel hodnôt nad 90 % uviedla dovolateľka v otázke. Súd takú percentuálnu hranicu neustanovil (body 12 a 17 až 19).
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 6. 2019, [3Cdo/244/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130434), ECLI:SK:NSSR:2019:3716201455.1.*
+
+**Zaťaženie rozostavanej stavby.** Súd vyhodnotil založenie stavby bez súhlasu ďalších stavebníkov za zistených okolností ako konanie proti dobrým mravom. Na absolútnu neplatnosť záložnej zmluvy prihliadol z úradnej povinnosti. Za rozhodujúce nepovažoval financovanie výstavby z úveru ani vedomosť o budúcej neschopnosti úver splatiť (body 16 a 17).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 22. 2. 2022, [8Co/50/2020](https://obcan.justice.sk/content/public/item/ca022f3c-b871-45b3-b43e-340d54d84f35), ECLI:SK:KSBA:2022:1107205981.1.*
+
+**Záložná zmluva a dobré mravy.** Súd posudzoval, ako vlastník pri zaťažení rozostavanej stavby využil svoje oprávnenie voči osobám, ktoré už splnili dohodnuté záväzky z výstavby. Rozpor tohto konania s dobrými mravmi viedol k záveru o neplatnosti záložnej zmluvy. Odvolací rozsudok zrušil a vec vrátil na ďalšie konanie (body 17 až 19).
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 6. 2018, [6Cdo/137/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136964), ECLI:SK:NSSR:2018:1104899626.1.*
+
+**Neplatnosť a odporovateľnosť.** Platnosť napadnutých úkonov strany nespochybnili. V spore o neúčinnosť súd nepovažoval úvahy o špekulatívnosti, dobrých mravoch či obchádzaní zákona za náhradu dôkazu o ukrátení. Otázku neplatnosti odlíšil od účinkov úkonov voči veriteľom (body 44 a 49 až 51).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 5. 2019, [43CoKR/12/2019](https://obcan.justice.sk/content/public/item/8452695a-255b-49f3-9321-8728a2f3fff0), ECLI:SK:KSBB:2019:6117258607.1.*
+
+**Medze žaloby na určenie neúčinnosti.** Krajský súd vysvetlil, že prípadná neplatnosť kúpnych zmlúv by bránila vysloveniu ich odporovateľnosti. Pri viazanosti návrhom na určenie neúčinnosti nemohol sám bez návrhu vysloviť neplatnosť. Úvaha o následkoch prípadného rozporu so zákonom bola podmienená (záver odôvodnenia).
+
+*Krajský súd v Nitre, rozsudok zo dňa 7. 6. 2016, [15Cob/165/2015](https://obcan.justice.sk/content/public/item/c1af38d9-d442-44ad-a1bb-6ef4335d6284), ECLI:SK:KSNR:2016:1305200267.4.*
+
+**Nadväzujúci podnájom po odstúpení od kúpnej zmluvy.** Žalovaný sa bránil tým, že za služby platil inej spoločnosti. Okresný súd preskúmal, od koho táto spoločnosť odvodzovala svoje oprávnenie. Po odstúpení od kúpnej zmluvy nepovažoval pôvodného kupujúceho za oprávneného disponovať nehnuteľnosťou. Záver o neplatnosti nájmu preto premietol aj do posúdenia neskoršej podnájomnej zmluvy.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 12. 11. 2015, [63Cb/5/2015](https://obcan.justice.sk/content/public/item/13b98dcb-2387-4fe6-835e-04ad189a011e), ECLI:SK:OSBB:2015:6115200245.8.*
+
+**Rozpor v predmete prevodu.** Zastupiteľstvo schválilo predaj približne 12 500 m² vrátane nezastavanej plochy. Zmluva o budúcej kúpnej zmluve zahŕňala len 3 780 m² zastavanej plochy. Krajský súd posúdil odchýlku v podstatnej náležitosti v spojení s pravidlami nakladania s majetkom obce ako dôvod neplatnosti (bod 37).
+
+*Krajský súd v Žiline, rozsudok zo dňa 28. 2. 2018, [13Cob/140/2017](https://obcan.justice.sk/content/public/item/9d8b5ca8-1602-4ff3-b0f4-0a9ce922073f), ECLI:SK:KSZA:2018:5611211360.6.*
+
+**Dobré mravy pri predaji zálohu.** Pri kúpnej zmluve z roku 1995 súd skúmal účasť konateľa a spoluvlastníka na ocenení a rokovaniach o cene. Prihliadol aj na to, že žalobcovia nepreukázali oznámenie vhodného kupujúceho banke. Námietku rozporu s dobrými mravmi neuznal.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 3. 2016, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/282e0636-e54b-4c2a-ba4a-f8d9adf8007f), ECLI:SK:KSBA:2016:1095899842.34.*
+
+**Tvrdená výhodnejšia ponuka.** Najvyšší súd ako odvolací súd v bode 31 preskúmal námietku absolútnej neplatnosti a dodržanie podmienok predaja podľa záložnej zmluvy. Výpovede označených záujemcov nepotvrdili, že banka ponechala bez reakcie zabezpečenú vyššiu ponuku. Rozsudok potvrdil.
+
+*Najvyšší súd SR, rozsudok zo dňa 28. 9. 2017, [5Obo/17/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144328), ECLI:SK:NSSR:2017:1095899842.1.*
+
+**Zástupca určený veriteľom v predtlači.** Pri posudzovaní následkov exekúcie krajský súd vychádzal zo záveru exekučných súdov o absolútnej neplatnosti plnomocenstva. Dlžník nemal možnosť vybrať si zástupcu na spísanie notárskej zápisnice. Odvolací súd spojil tento nedostatok s konaním veriteľa už pri uzavretí úverovej zmluvy (body 15 a 18).
+
+*Krajský súd v Žiline, rozsudok zo dňa 31. 5. 2017, [7Co/120/2017](https://obcan.justice.sk/content/public/item/768c52b4-3c47-42da-9f19-a2f7875aadfb), ECLI:SK:KSZA:2017:5113223153.2.*
 
 ### § 39a
 
@@ -690,6 +952,10 @@ Ustanovenie podrobne upravuje formu právnych úkonov a dôsledky jej nedodržan
 - *NS SR* [5Sžo/98/2015](https://obcan.justice.sk/content/public/item/4db19903-d7bb-4c19-8041-4c991c029c49) — 22. 3. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-98-2015.md)
   > „Najvyšší súd v tomto prisvedčil navrhovateľovi, že na splnenie písomnej formy žiadosti o predbežné prerokovanie nároku ako právneho úkonu je potrebné aplikovať ustanovenia § 40 ods. 3 a 4 Občianskeho zákonníka. Krajský súd preto pochybil, keď uviedol, že takúto žiadosť nie je možné podať elektronicky z dôvodu, že zákon o zodpovednosti za škodu takéto podanie nepripúšťa.“
 
+**Ďalší podpis na zmluve.** Podľa bodu 5 zmluvu podpísala aj osoba oprávnená konať priamo za dodávateľa. V tejto situácii súd nepovažoval platnosť písomnej zmluvy za závislú od ďalšieho podpisu obchodného partnera, ktorý ju sprostredkoval.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
 ### § 40a
 
 **Doslovné znenie:**
@@ -706,6 +972,10 @@ Ustanovenie zavádza kategóriu relatívnej neplatnosti ako výnimku zo zásadne
   > „Dovolací súd zdôrazňuje, že dovolanie sa relatívnej neplatnosti právneho úkonu je inštitútom hmotného práva, vyplývajúce z ustanovenia § 40a Občianskeho zákonníka. Citované ustanovenie nepredpisuje dovolaniu sa relatívnej neplatnosti právneho úkonu žiadnu formu, ustálená judikatúra pripúšťa dovolanie sa relatívnej neplatnosti právneho úkonu aj v rámci obrany v súdnom konaní.“
 - *NS SR* [9Cdo/214/2022](https://obcan.justice.sk/content/public/item/cf08a4da-f0ca-49a3-9558-4ea8e508c172) — 26. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-214-2022.md)
   > „V rozhodnutí sp. zn. 4Cdo/136/2009 najvyšší súd konštatoval, že právny úkon, ktorý má vadu majúcu za následok jeho tzv. relatívnu neplatnosť v zmysle ustanovenia § 40a Občianskeho zákonníka, sa považuje za platný (so všetkými právnymi dôsledkami z neho vyplývajúcimi), pokiaľ ten, na ochranu ktorého je dôvod neplatnosti právneho úkonu určený (oprávnená osoba), sa neplatnosti nedovolá. Ak sa oprávnená osoba relatívnej neplatnosti právneho úkonu dovolá, je právny úkon neplatný od svojho začiatku (ex tunc). To platí i tam, kde na základe tohto relatívne neplatného právneho úkonu vzniklo vkladom do katastra nehnuteľností vecné právo. Pri dovolaní sa neplatnosti ide o jednostranný právny úkon, ktorý sa musí adresovať druhému účastníkovi právneho úkonu, resp. všetkým účastníkom právneho úkonu, ak ten, kto sa dovoláva relatívnej neplatnosti právneho úkonu, nie je účastníkom tohto právneho úkonu.“
+
+**Súhlas s kúpnou cenou v historickej veci.** Pri predaji z roku 1995 krajský súd posúdil tvrdený nedostatok súhlasu ministerstva s výškou ceny ako relatívnu neplatnosť. Samostatne skúmal, kedy sa jej žalobcovia dovolali a či protistrana namietla premlčanie.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 3. 2016, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/282e0636-e54b-4c2a-ba4a-f8d9adf8007f), ECLI:SK:KSBA:2016:1095899842.34.*
 
 ### § 41
 
@@ -738,6 +1008,10 @@ Ustanovenie upravuje dva samostatné konverzné inštitúty. Odsek 1 zakotvuje t
   > „Neuzatvorenie kúpnych zmlúv v písomnej forme znamenalo nemožnosť vzniku platných kúpnych zmlúv. Úvaha súdov nižších inštancií o platnosti kúpnych zmlúv by bola správna v prípade, ak by zákon nevyžadoval písomnú formu zmluvy a k jej uzavretiu by postačovala neformálna zhoda účastníkov na jej obsahu. V danom prípade tak ale nebolo. Na základe uvedeného potom predmetné zmluvy nespĺňali náležitosti platných kúpnych zmlúv pre nedostatok formy ako obligatórnej zákonnej náležitosti v zmysle § 40 ods. l Občianskeho zákonníka a nie je v súlade s § 41a ods. 2 Občianskeho zákonníka záver súdov nižších inštancií, že išlo o platný predaj spoluvlastníckych podielov k nehnuteľnosti.“
 - *NS SR* [7Cdo/303/2019](https://www.nsud.sk/data/att/c02/638670.20ef3b.pdf) — 28. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-303-2019.md)
   > „Vo veci sp. zn. 5MCdo/11/2009 subjekty uzavreli naoko kúpnu zmluvu, hoci im v skutočnosti išlo o darovaciu zmluvu. Ak však subjekty uzavreli zastieranú darovaciu zmluvu, musela byť táto vyjadrená v písomnej forme, pretože inak darovacia zmluva nevznikne. Z uvedeného možno potom dôvodiť, že kúpna zmluva nebola urobená vážne (§ 37 OZ) a rovnako disimulovaný právny úkon (darovacia zmluva) nemohol byť pre nedostatok formy platný“
+
+**Dôkaz o pôžičke a účel prevodu.** Svedkyňa objasnila poskytnutie pôžičky a spôsob splácania. Platby prebiehali už pred prevodom podielu. Ani po doplnení dokazovania súd nemal preukázané, že kúpna zmluva zastierala zabezpečovací prevod práva alebo záložnú zmluvu (body 27 až 29).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 8. 8. 2018, [5Co/80/2018](https://obcan.justice.sk/content/public/item/876009c6-ca2c-4e76-9ed9-086aa64b0b91), ECLI:SK:KSTN:2018:3716201455.4.*
 
 ### § 42
 
@@ -791,6 +1065,58 @@ Ustanovenie upravuje inštitút odporovateľnosti (actio Pauliana) — nástroj 
 - *NS SR* [3Obdo/25/2024](https://obcan.justice.sk/content/public/item/df9e76e7-4014-4528-b3f7-df828d8d4b46) — 26. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-25-2024.md)
   > „Súčasťou rozhodovania súdu o návrhu na určenie neplatnosti právneho úkonu nie je rozhodovanie o prípadnej neúčinnosti právneho úkonu, súd ani nemá povinnosť posudzovať neúčinnosť právneho úkonu v zmysle § 42a OZ z úradnej povinnosti. Nešlo preto len o zmenu formulácie petitu zo strany žalobkyne, ale žalobkyňa svojím podaním zmenila právny dôvod podanej žaloby, čím uplatnila odlišný právny nárok.“
 
+<a name="judex-42a"></a>
+
+**Judikatúra k § 42a**
+
+**Kedy je pohľadávka vymáhateľná**
+
+Veľký senát občianskoprávneho kolégia vyslovil, že postačuje pohľadávka, ktorú možno úspešne vymáhať v základnom súdnom konaní. Odporovateľnosť je hmotnoprávny spôsob ochrany veriteľa. Z možnosti neskoršieho uspokojenia v exekúcii nevyplýva požiadavka, aby už veriteľ mal exekučný titul. Po úspešnom odporovaní môže dlžník plniť aj dobrovoľne. Veľký senát preto zrušil rozsudok odvolacieho súdu, ktorý vyžadoval vykonateľnosť, a vec mu vrátil.
+
+*NS SR, 1VCdo/1/2022 z 17. 5. 2022, body 18.1 a 19 až 21.*
+
+**Prečo treba pri staršej judikatúre preveriť výsledok konania**
+
+V tom istom spore veľký senát najskôr vrátil vec senátu 6 C bez vyriešenia rozporu. Ten zotrval na požiadavke vykonateľnosti a dovolanie zamietol. Ústavný súd zrušil uznesenie o vrátení veci aj nadväzujúci rozsudok. Veľkému senátu uložil zjednotiť výklad. Pri hodnotení záveru o vykonateľnosti treba preto odlíšiť zrušený rozsudok z roku 2020 od následného rozhodnutia veľkého senátu z roku 2022.
+
+*NS SR, 1VCdo/4/2019 z 28. 4. 2020, body 34 až 36, zrušené uznesenie. NS SR, 6Cdo/237/2017 z 24. 6. 2020, body 28 až 34, zrušený rozsudok. ÚS SR, II. ÚS 139/2021-53 z 20. 1. 2022, body 34 až 40. NS SR, 1VCdo/1/2022 z 17. 5. 2022, body 5 a 19 až 21.*
+
+**Žalovateľnosť a prebiehajúci spor o zaplatenie**
+
+Ústavný súd rozlíšil splnenie podmienok na úspešné uplatnenie práva a skutočný výsledok sporu. Samotné podanie žaloby úspech nezaručuje. Z výkladu veľkého senátu nemožno odvodiť ani povinnosť súdu vždy vyriešiť existenciu pohľadávky priamo v konaní o odporovacej žalobe. Ak sa táto otázka rieši v konaní o zaplatenie, ústavný súd pripustil prerušenie konania o odporovacej žalobe.
+
+*ÚS SR, II. ÚS 15/2025-15 z 15. 1. 2025, body 25 až 29. ÚS SR, II. ÚS 10/2026-14 z 14. 1. 2026, body 13 a 14. ÚS SR, I. ÚS 574/2026-28 z 22. 10. 2026, bod 15.*
+
+**Časová súvislosť s úkonom dlžníka**
+
+Ústavný súd skúmal, či v čase napadnutého úkonu existoval záväzkový vzťah, z ktorého veriteľ odvodzuje pohľadávku. Od tejto otázky odlíšil jej splatnosť a vykonateľnosť. V konkrétnej veci prihliadol aj na to, že označená pohľadávka už bola vymožená. Opätovné rozhodnutie o zaplatení rovnakej sumy samo osebe nepreukazovalo jej ďalšie trvanie.
+
+*ÚS SR, I. ÚS 574/2026-28 z 22. 10. 2026, body 28 a 31 až 32.*
+
+<a name="jud-sk-42a-1cdo-21-2024"></a>
+
+**Čo sa stalo s odporovacou žalobou po vyhlásení konkurzu?** Veriteľ podal žalobu ešte pred vyhlásením konkurzu. Žaloval tretiu osobu, ktorá mala z prevodu prospech. Nehnuteľnosti už dlžníkovi nepatrili a správca ich nezapísal do súpisu podstaty. Ani úspech veriteľa v tomto spore by nezmenil vlastníka nehnuteľností. Samotné určenie neúčinnosti voči veriteľovi by jeho pohľadávku ešte neuspokojilo.
+
+Najvyšší súd odlíšil právo veriteľa uplatnené podľa § 42a od vlastného práva správcu odporovať úkonu v konkurze. Veriteľ zostal oprávnený viesť spor a súd mohol o žalobe rozhodnúť bez prerušenia. Tento záver sa vzťahuje na konkurz vyhlásený 4. 11. 2014. V bode 48 súd výslovne vychádzal zo zákona o konkurze a reštrukturalizácii v znení účinnom do 31. 12. 2015.
+
+*NS SR, rozsudok [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce) z 25. 2. 2026, ECLI:SK:NSSR:2026:1713217668.1, body 42 až 49.* · [Karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2024.md)
+
+**Odporovateľnosť ako možnosť ďalšieho uspokojenia.** Pri preskúmaní trestnoprávnej povinnosti zaplatiť dlh najvyšší súd spomenul možnosť uspokojenia veriteľa mimo trestného konania po úspešnom odporovaní darovaniu. Išlo o podmienenú úvahu. O úspechu odporovacej žaloby trestný súd nerozhodoval.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Tdo/54/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128723), ECLI:SK:NSSR:2019:1117010150.1.*
+
+**Protiplnenie a dôkaz o úmysle ukrátiť veriteľa.** Žalobca odporoval platbe dlžníka ručiteľovi. Súd videl protiplnenie v tom, že ručiteľ predtým uhradil dlh za dlžníka. Osobitne skúmal aj úmysel ukrátiť žalobcu a vedomosť ručiteľa o takom úmysle. Žalobca podľa súdu nepreukázal ani jednu z týchto okolností.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
+**Dopad prevodov na uspokojenie veriteľov.** Okresný súd pri posúdení kúpnych zmlúv porovnal úbytok aktív s poklesom dlhov a prihliadol aj na súvahu dlžníka. V konkrétnej veci videl zmenu štruktúry majetku a nepovažoval za preukázanú vedomosť kupujúceho o úmysle ukrátiť veriteľov. Návrh na určenie neúčinnosti zamietol (záver odôvodnenia).
+
+*Okresný súd Levice, rozsudok zo dňa 13. 4. 2015, [16Cb/26/2005](https://obcan.justice.sk/content/public/item/dffcf67e-0c40-4788-8c02-b5573c7fccbb), ECLI:SK:OSLV:2015:1305200267.21.*
+
+**Úbytok majetku a možnosť uspokojenia.** Krajský súd pri potvrdení zamietavého rozsudku spojil ukrátenie s dôsledkom prevodu pre možnosť uspokojiť vymáhateľnú pohľadávku z iného majetku dlžníka. Pri dokazovaní vedomosti druhej strany o úmysle dlžníka osobitne odlíšil úkony medzi blízkymi osobami (záver odôvodnenia).
+
+*Krajský súd v Nitre, rozsudok zo dňa 7. 6. 2016, [15Cob/165/2015](https://obcan.justice.sk/content/public/item/c1af38d9-d442-44ad-a1bb-6ef4335d6284), ECLI:SK:KSNR:2016:1305200267.4.*
+
 ### § 42b
 
 **Doslovné znenie:**
@@ -809,7 +1135,7 @@ Zmluvy
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Obdo/90/2019](https://www.nsud.sk/data/att/452/511493.ce89ca.pdf) — 24. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-90-2019.md)
+- *NS SR* [3Obdo/90/2019](https://www.nsud.sk/data/att/452/511493.ce89ca.pdf) — 24. 6. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-90-2019.md)
   > „Záver, že by sa veriteľ nemohol domáhať určenia neúčinnosti právneho úkonu dlžníka voči tretej osobe, z ustanovenia § 42b ods. 4 Občianskeho zákonníka nevyplýva.“
   >
   > „V kontexte rozhodovanej veci je nesprávnosť záverov súdov nižšej inštancie zvýraznená tým, že žalobca by pri ich akceptácii nemal žiadnu možnosť brániť sa proti ukracujúcemu právnemu úkonu dlžníka … v dôsledku čoho bolo vylúčené aj právo žalobcu domáhať sa voči uvedenej spoločnosti aj nároku na náhradu podľa § 42b ods. 4 Občianskeho zákonníka, keďže toto je podmienené existenciou právoplatného rozsudku, ktorým bola vyslovená neúčinnosť právneho úkonu dlžníka, a súčasná nemožnosť uspokojenia sa veriteľa z toho, čo ušlo z dlžníkovho majetku neúčinným právnym úkonom.“
@@ -817,6 +1143,16 @@ Zmluvy
   > „Odporovateľné právne úkony sú také právne úkony, ktoré ukracujú uspokojenie vymáhateľnej pohľadávky veriteľa a sú dlžníkom urobené s takýmto ukracujúcim úmyslom (in fraudem creditoris).“
   >
   > „Dovolací súd preto uzatvára, že podľa § 42a a § 42b Občianskeho zákonníka možno úspešne odporovať aj ekvivalentným právnym úkonom. Názor, v zmysle ktorého úspešné odporovanie takýmto právnym úkonom je bez ďalšieho vylúčené, lebo objektívne nevedú k zmenšeniu majetku dlžníka, a tak nimi k ukráteniu veriteľa z povahy veci ani nemôže dôjsť, nie je správny.“
+
+<a name="judex-42b"></a>
+
+**Judikatúra k § 42b**
+
+**Ukrátenie veriteľa a účinky úspešného odporovania**
+
+Pri skúmaní ukrátenia treba porovnať možnosť uspokojenia veriteľa z majetku dlžníka pred napadnutým úkonom a po ňom. Ak zvyšný majetok aj so zreteľom na ďalšie dlhy postačuje na uspokojenie pohľadávky, samotný úbytok majetku nestačí. Ústavný súd v odôvodnení pripomenul, že ukrátenie tvrdí a preukazuje veriteľ. Pri úspešnom odporovaní môže žiadať uspokojenie z toho, čo z majetku dlžníka ušlo. Ak to nie je možné, môže požadovať náhradu od toho, kto mal z úkonu prospech.
+
+*ÚS SR, I. ÚS 574/2026-28 z 22. 10. 2026, bod 29.*
 
 ### § 43
 
@@ -887,6 +1223,10 @@ Ustanovenie upravuje druhú fázu kontraktačného procesu — prijatie (akcept�
 
 Ustanovenie definuje okamih uzavretia zmluvy ako moment, keď prijatie návrhu nadobúda účinnosť podľa § 43c ods. 2, a súčasne vylučuje, aby samotné mlčanie alebo nečinnosť adresáta návrhu bolo bez ďalšieho považované za prijatie — táto zásada „kto mlčí, nesúhlasí" chráni adresáta pred nechceným vznikom zmluvného záväzku len na základe jeho pasivity (výnimky z tohto pravidla môžu vyplývať z osobitných ustanovení alebo z predchádzajúcej dohody strán, napríklad pri opakovaných obchodných vzťahoch). Odsek 2 rieši tzv. modifikované prijatie — odpoveď obsahujúca akékoľvek dodatky, výhrady, obmedzenia alebo zmeny sa nepovažuje za prijatie pôvodného návrhu, ale za jeho odmietnutie spojené s novým protinávrhom (zásada zrkadlového obrazu, mirror image rule); výnimkou je odpoveď, ktorá len inak formuluje ten istý obsah bez toho, aby ho vecne menila — tá sa za modifikáciu nepovažuje a zostáva riadnym prijatím. Odsek 3 rieši špecifickú situáciu návrhu určeného viacerým osobám súčasne s úmyslom, aby sa všetky stali stranami jednej zmluvy (na rozdiel od súčasného zaslania rovnakého návrhu viacerým osobám s úmyslom uzavrieť zmluvu len s tou, ktorá prijme prvá) — v takom prípade je zmluva uzavretá až prijatím všetkých oslovených osôb.
 
+**Zmena sumy a splátok v odpovedi banky.** V trestnom konaní okresný súd vyhodnotil schválenie úveru za odlišných podmienok ako nový návrh podľa odseku 2. Zo zistených okolností nevyvodil, že žiadateľ zmeny prijal. Otázku uzavretia zmluvy riešil pri posúdení, či možno skutok kvalifikovať ako úverový podvod.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 2. 11. 2017, [2T/48/2016](https://obcan.justice.sk/content/public/item/1c08b9c0-9c74-4bd9-a951-5e9d65b13ec9), ECLI:SK:OSBB:2017:6116010565.2.*
+
 ### § 45
 
 **Doslovné znenie:**
@@ -909,7 +1249,7 @@ Ustanovenie konkretizuje pre oblasť zmlúv všeobecnú úpravu formy právnych 
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Cdo/133/2017](https://obcan.justice.sk/content/public/item/d3604f13-10f6-44c7-9112-a3fe68e5bcab) — 27. 9. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-133-2017.md)
+- *NS SR* [2Cdo/133/2017](https://obcan.justice.sk/content/public/item/d3604f13-10f6-44c7-9112-a3fe68e5bcab) — 27. 9. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-133-2017.md)
   > „Medzi podstatné zložky kúpnej zmluvy patrí nielen údaj o predmete kúpy, ale aj uvedenie kúpnej ceny. Ak má mať kúpna zmluva písomnú formu, musí byť písomne zachytená, teda aj kúpna cena v tejto zmluve dojednaná“
   >
   > „Neuzatvorenie kúpnych zmlúv v písomnej forme znamenalo nemožnosť vzniku platných kúpnych zmlúv. Úvaha súdov nižších inštancií o platnosti kúpnych zmlúv by bola správna v prípade, ak by zákon nevyžadoval písomnú formu zmluvy a k jej uzavretiu by postačovala neformálna zhoda účastníkov na jej obsahu.“
@@ -969,6 +1309,22 @@ Ustanovenie upravuje všeobecný inštitút odstúpenia od zmluvy ako jednostran
 - *NS SR* [1Sžr/51/2013](https://obcan.justice.sk/content/public/item/b9148568-9e1b-4636-81cf-118bc4ed6832) — 10. 6. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžr-51-2013.md)
   > „katastrálny zákon v poznámke pod 10d/ (v ustanovení § 31b ods. 1 písm. b/) odkazuje na ustanovenie § 48 Občianskeho zákonníka, ktorý v žiadnom prípade nepripúšťa akési „oživenie" zmluvy po tom, čo od nej raz účastníci odstúpili.“
 
+**Účinky odstúpenia pri posúdení neskoršieho prenájmu.** Okresný súd pri určovaní osoby oprávnenej prenechať priestor do užívania vychádzal zo zrušenia kúpnej zmluvy od začiatku. V tejto veci pokladal predchádzajúci stav za obnovený aj napriek nezmenenému zápisu v katastri. Vychádzal pritom aj z výsledku osobitného vlastníckeho sporu.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 12. 11. 2015, [63Cb/5/2015](https://obcan.justice.sk/content/public/item/13b98dcb-2387-4fe6-835e-04ad189a011e), ECLI:SK:OSBB:2015:6115200245.8.*
+
+**Význam odstúpenia v spore o vylúčenie zo súpisu.** Krajský súd vychádzal z osobitného rozsudku o vlastníctve a z odstúpenia predávajúceho z 20. novembra 2006. Pre rozhodnutie o vylúčení považoval za dostatočný zánik nadobúdacieho titulu pri zrušení zmluvy od začiatku. K polemike o vecnoprávnych účinkoch sa už nevracal (body 35 až 39).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 12. 2018, [41CoKR/11/2018](https://obcan.justice.sk/content/public/item/005fd4f5-6534-4491-a716-dc0709e422b3), ECLI:SK:KSBB:2018:6111213098.2.*
+
+**Medze záveru dovolacieho súdu.** Najvyšší súd vysvetlil, prečo na posúdenie vylučovacej žaloby postačovali v tejto veci obligačné účinky odstúpenia a zistenia z vlastníckeho sporu. Otázku ďalších vecnoprávnych účinkov nepovažoval za rozhodujúcu pre napadnutý výrok. Dovolanie odmietol bez všeobecného vyriešenia tejto otázky (body 26 až 28).
+
+*Najvyšší súd SR, uznesenie zo dňa 28. 1. 2020, [1Obdo/56/2019](https://obcan.justice.sk/content/public/item/6d21a2a2-f6eb-4d99-bed0-904c91616b32), ECLI:SK:NSSR:2020:6111213098.1.*
+
+**List o odstúpení od dohody.** Pri zisťovaní titulu na vedenie vodovodnej prípojky súd odlíšil písomné vyhotovenie odstúpenia v roku 2008 od preukázania jeho doručenia druhej strane. Dôkaz o doručení podľa bodu 27 žalobca nepredložil.
+
+*Okresný súd Košice-okolie, rozsudok zo dňa 29. 6. 2017, [15C/365/2014](https://obcan.justice.sk/content/public/item/ca423008-b82e-4728-8bd5-3f5f0cb0e0ff), ECLI:SK:OSKE3:2017:7514219747.15.*
+
 ### § 49
 
 **Doslovné znenie:**
@@ -1022,6 +1378,10 @@ Ustanovenie upravuje zmluvu v prospech tretej osoby, teda konštrukciu, pri ktor
 
 Ustanovenie upravuje inštitút zmluvy o budúcej zmluve (pactum de contrahendo), ktorý umožňuje účastníkom záväzne sa dohodnúť na budúcom uzavretí konkrétnej zmluvy skôr, než sú splnené všetky predpoklady alebo než nastane vhodný čas na jej samotné uzavretie. Odsek 1 vyžaduje písomnú formu a dohodu o podstatných náležitostiach budúcej zmluvy — bez toho by záväzok nebol dostatočne určitý na to, aby mohol byť neskôr vynútený. Odsek 2 poskytuje sankčný mechanizmus pre prípad, že povinná strana zmluvu v dohodnutej dobe neuzavrie — oprávnená strana sa môže v jednoročnej prekluzívnej lehote domáhať na súde nahradenia vyhlásenia vôle súdnym rozhodnutím (súd tak fakticky „uzavrie" zmluvu namiesto nesúčinnej strany), popri čom zostáva zachované aj právo na náhradu škody spôsobenej neuzavretím zmluvy v dohodnutom čase. Odsek 3 upravuje zánik tohto záväzku pre zmenu pomerov (klauzula rebus sic stantibus) — ak sa okolnosti, z ktorých účastníci pri uzatváraní zmluvy o budúcej zmluve vychádzali, podstatne zmenia tak, že by trvanie na uzavretí zmluvy bolo nespravodlivé, záväzok zaniká bez ďalších sankčných následkov.
 
+**Predmet budúcej kúpy.** Súd porovnal už predmet uvedený v zmluve o budúcej zmluve s predmetom schváleným zastupiteľstvom. Vypustenie nezastavanej plochy zmenilo rozsah budúceho prevodu v podstatnej náležitosti. Rozpor preto zasiahol už platnosť zmluvy o budúcej zmluve (bod 37).
+
+*Krajský súd v Žiline, rozsudok zo dňa 28. 2. 2018, [13Cob/140/2017](https://obcan.justice.sk/content/public/item/9d8b5ca8-1602-4ff3-b0f4-0a9ce922073f), ECLI:SK:KSZA:2018:5611211360.6.*
+
 ### § 50b
 
 **Doslovné znenie:**
@@ -1067,6 +1427,38 @@ Piata hlava zavádza osobitný, ochranársky režim spotrebiteľských zmlúv, k
 - *NS SR* [1Ndob/35/2025](https://obcan.justice.sk/content/public/item/1dc0e773-2405-42b3-a258-91b95481c0ee) — 26. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndob-35-2025.md)
   > „Z uvedeného preto vyplýva, že v zmysle § 52 ods. 1 Občianskeho zákonníka v znení účinnom do 30. júna 2024 ide o spotrebiteľskú zmluvu, pričom vzťah ňou založený je typickým občianskoprávnym vzťahom, čo vyplýva aj z tretej vety § 52 ods. 2 Občianskeho zákonníka v znení neskorších predpisov, ktorá upravuje pravidlo prednostného použitia Občianskeho zákonníka na právne vzťahy, ktorých účastníkom je spotrebiteľ. To znamená, že ustanoveniami Občianskeho zákonníka sa spravujú aj právne vzťahy založené spotrebiteľskou zmluvou uzatvorenou podľa Obchodného zákonníka, ako aj nároky z nich vzniknuté.“
   *Poznámka:* Rozhodnutie vychádza z § 52 ods. 1 v znení účinnom do 30. júna 2024; záver o prednostnom použití Občianskeho zákonníka podľa tretej vety § 52 ods. 2 zostáva aktuálny.
+
+**Odsek 4. Postavenie fyzickej osoby, ktorá zabezpečuje cudzí dlh.** V spore o vlastnú zmenku sa za podnikateľa zaručila jeho vtedajšia manželka. Najvyšší súd prihliadol na účel investičného úveru poskytnutého na podnikanie manžela. Ručiteľka podľa súdu nepreukázala iný účel úveru. Súd neprijal ani jej argument, že z absencie úzkych podnikateľských väzieb na dlžníka možno obrátením záveru z veci C-419/11 vyvodiť jej spotrebiteľské postavenie. V odôvodnení sa stotožnil s posúdením nižších súdov. Dovolanie odmietol bez vecného prieskumu napadnutého rozhodnutia.
+
+*NS SR, uznesenie z 31. marca 2025, [4ObdoZ/2/2023](https://obcan.justice.sk/content/public/item/9bbcad95-385d-477f-bb00-6f860f885861), ECLI:SK:NSSR:2025:8120213952.1, výrok I a body 43 až 52.*
+
+**Akú otázku riešil Súdny dvor EÚ?** Vo veci C-419/11 išlo o súdnu právomoc podľa článku 15 ods. 1 nariadenia č. 44/2001. Avalista bol konateľom a väčšinovým spoločníkom spoločnosti, ktorej záväzky zmenka zabezpečovala. Pre tieto úzke väzby nemohol v danom vzťahu vystupovať ako spotrebiteľ v zmysle uvedeného ustanovenia.
+
+*Súdny dvor EÚ, rozsudok zo dňa 14. marca 2013, [C-419/11](https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:62011CJ0419), ECLI:EU:C:2013:165, body 35 až 40.*
+
+Pri ochrane pred nekalými podmienkami podľa smernice 93/13/EHS sa vo veci C-74/15 skúmal účel konania samotnej osoby poskytujúcej zabezpečenie. Vnútroštátny súd má zistiť, či konala súkromne, v rámci svojho povolania alebo pre svoje funkčné väzby na obchodnú spoločnosť. Príkladom takej väzby je výkon funkcie konateľa alebo nezanedbateľná účasť na základnom imaní.
+
+*Súdny dvor EÚ, uznesenie zo dňa 19. novembra 2015, [C-74/15](https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:62015CO0074), ECLI:EU:C:2015:772, body 28 až 30.*
+
+Vo veci C-534/15 došlo pri refinancovaní k zmene dlžníka. Pri posúdení záložcov preto bolo potrebné preveriť ich väzby na spoločnosť, ktorej záväzky zabezpečili po novácii. Tieto dve uznesenia sa týkajú zmluvného zabezpečenia dlhu spoločnosti. Samy osebe nerozhodujú o postavení manželky živnostníka pri podpise zmenky.
+
+*Súdny dvor EÚ, uznesenie zo dňa 14. septembra 2016, [C-534/15](https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:62015CO0534), ECLI:EU:C:2016:700, body 37 až 40.*
+
+**Dodávka elektriny do domácnosti.** V bode 5 súd vychádzal z toho, v akom postavení strany konali pri uzavretí a plnení zmluvy. Dodávateľ konal v rámci podnikania, odberateľka mimo neho. Zmluvu o združenej dodávke preto posudzoval aj podľa pravidiel ochrany spotrebiteľa.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
+**Odkaz na obchodné právo v spotrebiteľskom úvere.** Krajský súd v bode 12 rozlíšil úpravu zmluvného typu v Obchodnom zákonníku a prednostné uplatnenie pravidiel chrániacich spotrebiteľa. Keďže v skúmanom vzťahu táto ochrana zostala zachovaná, zo samotného odkazu na obchodné právo nevyvodil značnú nerovnováhu ani neplatnosť celej zmluvy.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 9. 4. 2019, [8Co/214/2018](https://obcan.justice.sk/content/public/item/c0be338c-2504-4cab-9eff-911e839eb660), ECLI:SK:KSBA:2019:1217217109.1.*
+
+**Pôžička medzi fyzickými osobami.** Pri rozhodovaní o poplatku za žalobu o zrušenie rozhodcovského rozsudku skúmal súd základný zmluvný vzťah. Žiadna strana pri uzavretí pôžičky nekonala v rámci podnikania, takže chýbal dodávateľ. Súd preto nepriznal dlžníkom postavenie spotrebiteľov ani v nadväzujúcom spore (body 16 a 17).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 9. 2020, [14Co/48/2020](https://obcan.justice.sk/content/public/item/12e2f162-376f-43af-8d94-a0a8c1c0c320), ECLI:SK:KSBB:2020:6715203894.1.*
+
+**Dve roviny úverového vzťahu.** Krajský súd posúdil základný vzťah medzi poskytovateľom medziúveru a dlžníčkou ako spotrebiteľský. Pri právach ručiteľa, ktorý plnil za dlžníčku, však vychádzal z Obchodného zákonníka. Spotrebiteľskú povahu úveru teda automaticky nepreniesol na vzťah ručiteľa a dlžníčky (bod 16).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 6. 2017, [4Cob/62/2016](https://obcan.justice.sk/content/public/item/bb0d0de6-faf7-4821-adbb-9d018590c12e), ECLI:SK:KSPO:2017:8107227526.6.*
 
 ### § 52a
 

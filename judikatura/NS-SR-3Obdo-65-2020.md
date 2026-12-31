@@ -1,5 +1,7 @@
 # NS SR 3Obdo/65/2020
 
+**Zrušené uznesenie.** Nález Ústavného súdu SR z 27. 10. 2022, [II. ÚS 350/2021](https://www.ustavnysud.sk/docDownload/515d8857-3a21-42e4-9d97-c9f684b33003). Ústavný súd v bodoch 33 až 35 odlíšil vady procesného úkonu od hmotnoprávneho posúdenia konania za spoločnosť. Pri odpore proti platobnému rozkazu mal súd vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa. Vec vrátil najvyššiemu súdu.
+
 | | |
 |---|---|
 | Súd | Najvyšší súd Slovenskej republiky |

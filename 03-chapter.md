@@ -31,6 +31,10 @@ Toto ustanovenie zakotvuje jeden zo základných princípov záložného práva,
 
 Ustanovenie upravuje vzájomné práva a povinnosti strán počas trvania záložného práva, teda v období pred jeho výkonom. Základným pravidlom je, že záložca nestráca právo záloh bežne užívať (záložné právo nie je právom na vec v zmysle jej odňatia z hospodárskeho použitia, ale zabezpečovacím právom), musí sa však zdržať konania, ktoré by nad rámec obvyklého opotrebovania znižovalo hodnotu zálohu, čím sa chráni hodnota zabezpečenia v prospech záložného veriteľa. Táto povinnosť je dispozitívna a zmluvné strany si môžu dohodnúť odlišný režim užívania, čo je bežné napríklad pri záložnom práve k výrobným zariadeniam, kde môže byť dohodnuté obmedzenie prevádzky alebo povinnosť udržiavacej starostlivosti nad rámec zákonného štandardu. Odsek 2 sa týka situácie, keď je hnuteľná vec ako záloh fyzicky odovzdaná záložnému veriteľovi (tzv. ručná záloha), pri ktorej vzniká záložnému veriteľovi kvázi-úschovná povinnosť chrániť vec pred poškodením, stratou a zničením, pričom právo vec užívať má len so súhlasom záložcu alebo ak to pripúšťa osobitný zákon (napríklad pri záložnom práve k cenným papierom v podobe zaknihovaných cenných papierov). Odsek 3 priznáva záložnému veriteľovi nárok na náhradu nevyhnutne a účelne vynaložených nákladov spojených s ochranou zálohu, čo zodpovedá všeobecnej zásade, že náklady na zachovanie hodnoty veci, z ktorej má výhodu vlastník (záložca), znáša v konečnom dôsledku on, aj keď ich bezprostredne vynaložila iná osoba.
 
+**Povinnosti po odovzdaní hnuteľného zálohu.** Okresný súd v trestnej veci sprenevery odlíšil prevzatie vozidla na zabezpečenie pohľadávky od oprávnenia nakladať s ním ako s vlastným. Pri posudzovaní konania veriteľa pred výkonom záložného práva zdôraznil ochranu zvereného zálohu a význam súhlasu záložcu s jeho užívaním.
+
+*Okresný súd Prešov, rozsudok zo dňa 9. 3. 2020, [4T/54/2017](https://obcan.justice.sk/content/public/item/3d76d0e5-2fc0-4819-8a5f-4594e45cf565), ECLI:SK:OSPO:2020:8117010989.15.*
+
 ### § 151j
 
 **Doslovné znenie:**
@@ -41,6 +45,10 @@ Ustanovenie upravuje vzájomné práva a povinnosti strán počas trvania zálo�
 > (5) Ak je zálohom podnik alebo jeho časť, záložný veriteľ je oprávnený uspokojiť sa alebo domáhať sa uspokojenia z podniku alebo z jeho časti ako celku, iba ak záložné právo vzniklo ku všetkým súčastiam podniku alebo k jeho časti.
 
 Toto ustanovenie je jadrom právnej úpravy výkonu záložného práva a vymedzuje podmienku, spôsoby a rozsah uspokojenia záložného veriteľa. Podmienkou začatia výkonu je, že zabezpečená pohľadávka nie je riadne a včas splnená, teda dlžník je v omeškaní; nie je potrebné, aby bola pohľadávka splatná už dlhší čas, postačuje samotné omeškanie. Zákon ponúka záložnému veriteľovi alternatívne spôsoby uspokojenia: dohodnutý spôsob upravený v zmluve o zriadení záložného práva (tzv. mimosúdny výkon podľa osobitného predpisu o výkone záložného práva formou dobrovoľných dražieb alebo iným dohodnutým spôsobom), predaj na verejnej dražbe podľa zákona o dobrovoľných dražbách, alebo súdne uplatnenie uspokojenia predajom zálohu (typicky v exekučnom konaní alebo v konkurze). Odsek 2 posilňuje postavenie záložného veriteľa tým, že premlčanie zabezpečenej pohľadávky nebráni uspokojeniu zo zálohu; ide o výnimku zo všeobecného pravidla, že premlčané právo nemožno vymôcť, a odráža osobitnú akcesorickú, no zároveň vecnú povahu záložného práva. Odsek 3 zakotvuje zákaz tzv. prepadnej zálohy (lex commissoria) – dohodu, podľa ktorej by sa veriteľ pred splatnosťou pohľadávky mohol uspokojiť priamym nadobudnutím vlastníctva k zálohu, zákon vyhlasuje za neplatnú, čím chráni záložcu pred zneužitím silnejšieho postavenia veriteľa a pred nadobudnutím majetku za cenu neúmernú výške pohľadávky; táto ochrana je v obchodnej praxi obzvlášť dôležitá pri zabezpečovacích prevodoch nehnuteľností maskovaných ako záložné dojednania. Odsek 4 rieši situáciu viacnásobného zabezpečenia jednej pohľadávky viacerými zálohmi, kde má veriteľ voľbu poradia uspokojenia, čo mu umožňuje efektívne vymáhať pohľadávku bez nutnosti postihovať všetok majetok naraz. Odsek 5 osobitne upravuje záložné právo k podniku alebo jeho časti ako k súboru majetku – uspokojenie z podniku ako celku (teda výhodnejším spôsobom pre veriteľa, keďže podnik ako funkčná jednotka má spravidla vyššiu hodnotu než súčet jeho jednotlivých zložiek) je prípustné len vtedy, ak záložné právo skutočne vzniklo ku všetkým jeho súčastiam, čo má význam najmä pri financovaní podnikateľských subjektov záložným právom k podniku podľa Obchodného zákonníka.
+
+**Obchodná prax pri preberaní vozidiel do zálohu.** Konateľ poukazoval na obvyklý postup poskytovateľov pôžičiek a na spätný prepis vozidla po splatení inej pôžičky. Krajský súd v trestnej veci odmietol, že by opakovanie takého postupu alebo samotné splnomocnenie mohli nahradiť dodržanie zákonného postupu pri výkone záložného práva.
+
+*Krajský súd v Prešove, rozsudok zo dňa 10. 6. 2020, [6To/20/2020](https://obcan.justice.sk/content/public/item/9afb20ee-2979-4385-8b8f-ed4fe579f838), ECLI:SK:KSPO:2020:8117010989.4.*
 
 ### § 151k
 
@@ -61,6 +69,14 @@ Ustanovenie rieši kolíziu viacerých záložných práv viaznucich na tom isto
 
 Ustanovenie upravuje formálny postup, ktorým sa otvára fáza výkonu záložného práva. Písomné oznámenie záložcovi (a prípadne aj dlžníkovi, ak nejde o tú istú osobu) plní dôležitú informačnú a ochrannú funkciu – umožňuje záložcovi reagovať, prípadne dlh dodatočne splniť, a zároveň musí obsahovať konkrétny spôsob, akým sa veriteľ hodlá uspokojiť, čo dáva záložcovi možnosť posúdiť primeranosť postupu veriteľa. Pri registrovaných záložných právach musí byť začatie výkonu zaregistrované aj v registri záložných práv, čím sa informácia sprístupní aj tretím osobám vrátane iných záložných veriteľov v poradí (pozri nadväzujúce ustanovenie § 151ma). Odsek 2 zakotvuje zákaz prevodu zálohu záložcom po oznámení začatia výkonu bez súhlasu veriteľa, čo má zabrániť zmareniu uspokojenia veriteľa; tento zákaz sa však neuplatní voči nadobúdateľom v bežnom obchodnom styku v rámci podnikania záložcu, ibaže vedeli alebo mohli vedieť o začatom výkone – ide o vyváženie ochrany záložného veriteľa s potrebou zachovať plynulosť bežného obchodného styku (napríklad predaj tovaru zo zásob podniku, ktorý je zaťažený záložným právom k podniku). Odsek 3 priznáva veriteľovi právo na náhradu nevyhnutne a účelne vynaložených nákladov výkonu voči záložcovi, čo v praxi zahŕňa najmä náklady znaleckého posúdenia hodnoty zálohu, náklady dražby alebo náklady právneho zastúpenia. Odsek 4 ukladá osobitnú registračnú povinnosť pri záložnom práve k nehnuteľnosti zapísanom v katastri – oznámenie o začatí výkonu sa doručuje aj príslušnému okresnému úradu, ktorý túto skutočnosť vyznačí priamo v katastri nehnuteľností, čím sa informácia o prebiehajúcom výkone záložného práva stáva verejne dostupnou a chráni potenciálnych nadobúdateľov nehnuteľnosti.
 
+**Oznámenie pred predajom zálohu.** Krajský súd pri posúdení sprenevery založeného vozidla skúmal aj to, či veriteľ záložcovi písomne oznámil začatie výkonu záložného práva a spôsob uspokojenia pohľadávky. V prejednávanej veci taký postup nezistil. Splnomocnenie na evidenčné úkony nepovažoval za náhradu zákonného postupu.
+
+*Krajský súd v Prešove, rozsudok zo dňa 10. 6. 2020, [6To/20/2020](https://obcan.justice.sk/content/public/item/9afb20ee-2979-4385-8b8f-ed4fe579f838), ECLI:SK:KSPO:2020:8117010989.4.*
+
+**Sporné doručenie oznámenia.** Žalobcovia tvrdili, že im pôvodný veriteľ písomné oznámenie nedoručil. Okresný súd sa sústredil na oprávnenie osôb podpisujúcich zmluvy a túto námietku nevysvetlil. Krajský súd mu uložil preskúmať celý postup výkonu záložného práva. Sám neuzavrel, že k nedoručeniu došlo alebo že jeho následkom bola neplatnosť prevodu (body 14 a 15).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 29. 7. 2021, [12Co/36/2021](https://obcan.justice.sk/content/public/item/21ff9bd2-f300-4ae6-b74b-0dae834e8bf8), ECLI:SK:KSBB:2021:6716206581.1.*
+
 ### § 151m
 
 **Doslovné znenie:**
@@ -76,6 +92,10 @@ Ustanovenie upravuje formálny postup, ktorým sa otvára fáza výkonu záložn
 > (10) Ak výťažok z predaja zálohu prevyšuje zabezpečenú pohľadávku, záložný veriteľ je povinný vydať záložcovi bez zbytočného odkladu hodnotu výťažku z predaja, ktorá prevyšuje zabezpečenú pohľadávku po odpočítaní nevyhnutne a účelne vynaložených nákladov v súvislosti s výkonom záložného práva.
 
 Toto rozsiahle ustanovenie podrobne upravuje priebeh výkonu záložného práva od uplynutia ochrannej lehoty až po vyporiadanie výťažku z predaja a predstavuje procesné jadro slovenskej úpravy mimosúdneho výkonu záložného práva. Odsek 1 stanovuje tridsaťdňovú ochrannú lehotu plynúcu od oznámenia (alebo neskoršej registrácie začatia výkonu), počas ktorej záložca a dlžník majú priestor dlh splniť alebo inak vec riešiť skôr, než veriteľ pristúpi k predaju zálohu; táto lehota chráni pred unáhleným postupom veriteľa. Odsek 2 pripúšťa skrátenie lehoty dohodou uzatvorenou až po oznámení začatia výkonu (nie vopred v pôvodnej záložnej zmluve, čím sa predchádza obchádzaniu ochrannej funkcie lehoty pri jej dojednaní v čase, keď je záložca v slabšom vyjednávacom postavení). Odsek 3 dáva veriteľovi flexibilitu zmeniť pôvodne zvolený spôsob uspokojenia (napríklad z dohodnutého spôsobu prejsť na dražbu) kedykoľvek počas výkonu, s povinnosťou o tom informovať záložcu. Odseky 4 až 7 upravujú súčinnostné povinnosti záložcu (a tretích osôb majúcich vec alebo doklady u seba) vydať záloh a potrebné doklady, povinnosť zachovávať hodnotu zálohu počas výkonu, skutočnosť, že veriteľ pri výkone koná v mene záložcu (čo má význam najmä pre daňové a účtovné dôsledky predaja, keďže z právneho hľadiska ide o predaj majetku záložcu, hoci realizovaný veriteľom), ako aj informačnú povinnosť veriteľa voči záložcovi o priebehu výkonu. Odsek 8 zakotvuje osobitný štandard náležitej starostlivosti pri predaji zálohu mimo dražby – veriteľ musí dosiahnuť trhovo obvyklú cenu, čím sa chráni záložca pred podhodnoteným predajom v prospech veriteľa alebo s ním spriaznenej osoby. Odsek 9 ukladá veriteľovi povinnosť transparentného vyúčtovania formou písomnej správy s preukázateľnými nákladmi, čo poskytuje záložcovi kontrolný mechanizmus a podklad na prípadné namietanie neprimeraných nákladov. Odsek 10 napokon zakotvuje zásadu tzv. hyperochy – ak výťažok prevyšuje zabezpečenú pohľadávku a účelne vynaložené náklady, prebytok patrí záložcovi a veriteľ ho nemôže zadržať; táto zásada je logickým dôsledkom akcesorickej povahy záložného práva, ktoré slúži výlučne na zabezpečenie pohľadávky a nie je zdrojom bezdôvodného obohatenia veriteľa.
+
+**Predaj bezprostredne po splatnosti.** Krajský súd v trestnej veci sprenevery odmietol argument, že predaj založeného automobilu bol prípustný už preto, že sa uskutočnil deň po splatnosti pôžičky. Pri posúdení konkrétneho predaja poukázal na chýbajúce oznámenie o začatí výkonu záložného práva a na lehotu viazanú na toto oznámenie.
+
+*Krajský súd v Prešove, rozsudok zo dňa 10. 6. 2020, [6To/20/2020](https://obcan.justice.sk/content/public/item/9afb20ee-2979-4385-8b8f-ed4fe579f838), ECLI:SK:KSPO:2020:8117010989.4.*
 
 ### § 151ma
 
@@ -134,6 +154,10 @@ Ustanovenie rieši dôležitú praktickú otázku vzťahu záložného práva k 
 > (4) Ak je zálohom hnuteľná vec a záloh bol podľa zmluvy o zriadení záložného práva odovzdaný záložnému veriteľovi, záložný veriteľ je povinný bez zbytočného odkladu po zániku záložného práva záloh vrátiť záložcovi.
 
 Ustanovenie taxatívne, no pomerne široko vymedzuje dôvody zániku záložného práva a upravuje s tým spojené administratívne dôsledky. Odsek 1 obsahuje deväť zánikových dôvodov, z ktorých najvýznamnejší je akcesorický zánik zánikom zabezpečenej pohľadávky (písmeno a) – keďže záložné právo je z podstaty vecou akcesorickou k hlavnému záväzku, jeho zánik (splnením, započítaním, dohodou, premlčaním s výhradami a podobne) automaticky vedie k zániku záložného práva bez potreby osobitného právneho úkonu. Ďalšie dôvody zahŕňajú fyzický zánik predmetu zálohu (písmeno b), jednostranné vzdanie sa práva veriteľom (písmeno c), uplynutie dojednanej doby (písmeno d), vrátenie veci pri ručnej záložnej praxi (písmeno e) a osobitne dôležité písmená f) a g), ktoré nadväzujú na § 151h a § 151md upravujúce situácie, keď záložné právo nepôsobí voči nadobúdateľovi (prevod v bežnom obchodnom styku, dobromyseľnosť nadobúdateľa, alebo zmluvné dojednanie umožňujúce prevod bez zaťaženia) – v týchto prípadoch nedochádza len k tomu, že záložné právo voči konkrétnemu nadobúdateľovi nepôsobí, ale záložné právo ako také celkom zaniká. Písmeno h) ponecháva priestor pre zmluvnú autonómiu strán a osobitné predpisy, písmeno i) rieši zánik uspokojením veriteľa výkonom záložného práva bez ohľadu na to, či bola pohľadávka uspokojená v plnom rozsahu (typicky pri predaji zálohu na dražbe záložné právo zaniká voči nadobúdateľovi bez ohľadu na to, či výťažok pokryl celú pohľadávku). Odseky 2 a 3 upravujú administratívnu stránku zániku – výmaz z registra, ktorý má deklaratórny, nie konštitutívny charakter (záložné právo zaniklo už samotnou skutočnosťou uvedenou v odseku 1, výmaz len zosúlaďuje register so skutočným právnym stavom), pričom iniciatívu podať žiadosť o výmaz má primárne veriteľ, no túto možnosť má aj záložca, ktorý musí preukázať zánik dlhu alebo iný dôvod zániku. Odsek 4 napokon ukladá veriteľovi pri ručnej záložnej praxi reštitučnú povinnosť vrátiť fyzicky držaný záloh bez zbytočného odkladu po zániku záložného práva, čo je logickým vyústením celého zabezpečovacieho vzťahu.
+
+**Nový návrh na vklad ako dôkaz o priebehu výkonu záložného práva.** Po zastavení prvého vkladového konania záložný veriteľ opäť navrhol vklad vlastníckeho práva. Aj toto konanie bolo v čase posudzovania opravy prerušené. Najvyšší súd z opakovaného návrhu usudzoval, že výkon záložného práva sa ešte neuskutočnil. V konaní o oprave chyby preto nepovažoval zánik záložného práva týmto spôsobom za preukázaný.
+
+*Najvyšší súd SR, rozsudok zo dňa 20. 9. 2017, [3Sžo/108/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143811), ECLI:SK:NSSR:2017:2013200780.1.*
 
 ### § 151me
 
@@ -255,6 +279,22 @@ Ustanovením § 415 sa otvára Šiesta časť Občianskeho zákonníka nazvaná 
 - *NS SR* [6Cdo/76/2024](https://obcan.justice.sk/content/public/item/0b8ba16a-5948-4809-8f3a-dc9d037959a0) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-76-2024.md)
   > „Súdna prax využíva ustanovenie § 415 OZ na objektivizovanie zodpovednosti za škodu podľa § 420 OZ v tých prípadoch, ak nemožno zistiť, akú konkrétnu povinnosť vlastne škodca porušil. Použitie ustanovenia § 415 OZ (tzv. generálna prevencia) prichádza preto do úvahy len v prípadoch, ak nie je konkrétna právna úprava vzťahujúca sa na konanie, ktorého protiprávnosť sa posudzuje (napr. R 16/1980, R 5/1981, R 12/1986, R 9/1992).“
 
+**Všeobecná prevencia pri obsluhe žeriava v trestnej veci.** Krajský súd z § 415 vyvodil povinnosť obsluhy pred pohybom mostového žeriava preveriť, či je dráha voľná. Pri posúdení primeranej pozornosti vychádzal z nebezpečnosti zariadenia, rozhľadových podmienok a vedomosti o ďalších pracovníkoch v hale. Poškodeného bolo podľa súdu pri riadnej kontrole možné vidieť asi trinásť metrov pred žeriavom. Nároky na náhradu škody zostali odkázané na civilný proces.
+
+*Krajský súd v Prešove, uznesenie zo dňa 11. 3. 2020, [10To/30/2019](https://obcan.justice.sk/content/public/item/2f166ea7-75b8-4373-a968-1c0ecf82f13d), ECLI:SK:KSPO:2020:8714010506.3.*
+
+**Všeobecná prevencia pri fyzickom kontakte v trestnej veci.** Okresný súd pri posúdení usmrtenia odkázal na § 415 v súvislosti s podrazením nohy poškodenému. Zohľadnil jeho opitosť, no za príčinu pádu a smrteľného zranenia považoval aktívne konanie obžalovaného. O samotnej náhrade škody nerozhodol a poškodenú odkázal na občianske súdne konanie.
+
+*Okresný súd Poprad, rozsudok zo dňa 3. 2. 2016, [5T/170/2013](https://obcan.justice.sk/content/public/item/0f321f5e-6d13-45be-9ca1-15071a7d42db), ECLI:SK:OSPP:2016:8713010614.3.*
+
+**Doplňujúca úvaha o prevencii.** Súd hosťovi v závere vytkol opomenutie prevenčnej povinnosti. Zamietnutie návrhu už predtým odôvodnil tým, že za veci ponechané v aute hotel podľa § 433 ods. 1 ani § 435 nezodpovedal. Výšku škody preto ďalej nezisťoval.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 20. 6. 2016, [7C/112/2013](https://obcan.justice.sk/content/public/item/8a47d93b-5baa-4973-9149-65b1a2fb70cc), ECLI:SK:OSBA1:2016:1113236787.5.*
+
+**Riziko známe pri podpise.** Kupujúci vytýkal mestu porušenie prevenčnej povinnosti. Okresný súd obrátil pozornosť na postup samotného kupujúceho, ktorý napriek vedomosti o neplatnosti zmluvu podpísal. Práve uňho súd v týchto okolnostiach zistil zanedbanie prevencie (bod 33).
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 23. 2. 2017, [9Cb/249/2011](https://obcan.justice.sk/content/public/item/8ea7b121-097a-4824-ab66-df9f87f1ae5e), ECLI:SK:OSLM:2017:5611211360.19.*
+
 ### § 417
 
 **Doslovné znenie:**
@@ -292,6 +332,54 @@ Ustanovením § 420 sa otvára Druhá hlava Šiestej časti Občianskeho zákonn
 - *NS SR* [4Cdo/21/2022](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-21-2022.md)
   > „Dovolací súd v zhode so závermi vyslovenými v rozsudku odvolacieho súdu konštatuje, že v konaní neboli naplnené predpoklady pre uplatnenie náhrady škody tak, ako ich vyžaduje ust. § 420 OZ, a to a) porušenie právnej povinnosti, b) existencia škody, c) príčinná súvislosť medzi porušením právnej povinnosti a škodou, d) zavinenie.“
 
+<a name="judex-420"></a>
+
+#### Judikatúra — Príčinná súvislosť pri poškodení domu
+
+V spore o poškodenie rodinného domu nestačilo vymenovať stavebné činnosti a druhy škody a uzavrieť, že medzi nimi je príčinná súvislosť. V odôvodnení chýbalo časové zaradenie činností aj posúdenie možnosti, že škodu sčasti alebo úplne spôsobila nečinnosť vlastníkov domu. Pri každej položke škody tak zostala otvorená otázka, ktoré konanie alebo opomenutie ju spôsobilo.
+
+ÚS SR zrušil rozsudok krajského súdu a vec mu vrátil na ďalšie konanie (nález IV. ÚS 71/2011 z 9. júna 2011, časť II, s. 16 až 18, výrok 2). K voľbe režimu zodpovednosti pozri [§ 420a](#judex-420a), k správaniu poškodeného [§ 441](#judex-441).
+
+**Vodič, ktorý nebol prevádzateľom.** Krajský súd v Košiciach oddelil postavenie žalovaného vodiča od postavenia prevádzateľa vozidla. U vodiča vychádzal zo zavineného porušenia povinností pri vedení vozidla a z príčinnej súvislosti medzi týmto konaním a poškodením zdravia chodca.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 24. 4. 2014, [3Co/184/2013](https://obcan.justice.sk/content/public/item/56dfbb9e-523e-4722-90ea-58100cc5a410), ECLI:SK:KSKE:2014:7705200390.2.*
+
+**Tvrdené zvýhodnenie iného veriteľa a vznik škody.** Žalobca odvodzoval škodu od toho, že dlžník uhradil regres ručiteľa a jemu sa nepodarilo vymôcť ďalšiu pohľadávku. Civilný súd nerozhodoval o trestnej vine. Nárok na náhradu škody zamietol pre nepreukázanie porušenia povinnosti, škody aj príčinnej súvislosti.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
+**Zodpovednosť bývalého správcu za neodovzdané prostriedky.** Krajský súd v bodoch 35 až 42 posudzoval porušenie odbornej starostlivosti podľa vtedajšieho zákona o konkurze a vyrovnaní, vznik škody a príčinnú súvislosť. Bývalý správca neodovzdal výťažok zo speňaženia novej správkyni. Podľa súdu nepreukázal ani to, že škodu nezavinil. Prípadné trestnoprávne posúdenie ponechal orgánom činným v trestnom konaní.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 5. 10. 2017, [41Cbi/2/2016](https://obcan.justice.sk/content/public/item/43ba336b-e6f2-405f-b6e1-9515fb1fdc48), ECLI:SK:KSBB:2017:6013201783.2.*
+
+**Osobná zodpovednosť bývalého správcu.** Správca vybral prostriedky úpadcu a vložil ich do súkromnej spoločnosti, ktorá ich nevrátila. Krajský súd vyvodil jeho osobnú zodpovednosť za úbytok majetku aj z porušenia povinnosti odbornej starostlivosti podľa § 8 ods. 2 vtedajšieho zákona o konkurze a vyrovnaní. Vo výroku priznal jedinú sumu, hoci sa zaoberal aj § 451.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
+**Odborná starostlivosť a zavinenie správcu.** Podľa rekapitulácie dovolacieho rozsudku investoval správca peniaze určené veriteľom bez primeraného zabezpečenia. Spoločnosť ich nevrátila. Súdy vyhodnotili súvislosť medzi týmto postupom a škodou a správca nepreukázal, že škodu nezavinil. Ústavný súd v tomto posúdení nezistil svojvôľu (body 29 až 31 a 34).
+
+*Ústavný súd SR, uznesenie zo dňa 24. 4. 2024, [IV. ÚS 215/2024](https://www.ustavnysud.sk/docDownload/0081fb04-7645-4e48-bb79-e8b438620bf2).*
+
+**Príčinná súvislosť pri úraze v prenajatom byte.** Okresný súd oddelil otázku, či mal plynový horák vadu, od otázky, či táto vada spôsobila úraz. Ani pri predpoklade jej existencie nepovažoval príčinnú súvislosť za preukázanú. Porovnal pritom prvotné vyjadrenia po udalosti s neskoršími výpoveďami (body 51, 54 a 62 až 66).
+
+*Okresný súd Prešov, rozsudok zo dňa 26. 10. 2016, [29C/238/2013](https://obcan.justice.sk/content/public/item/81ac2409-9186-4ddd-a9c1-e3e92a484c77), ECLI:SK:OSPO:2016:8113226282.13.*
+
+**Neistota o príčine úrazu.** Krajský súd potvrdil zamietnutie nároku pre neunesenie dôkazného bremena o zodpovednosti prenajímateľov. V úvahe o trovách pritom výslovne uviedol, že nesprávna manipulácia nájomníčky nebola priamo preukázaná a zlý technický stav sporáka sa nedal úplne vylúčiť. K okolnostiam výbuchu sa nevykonalo znalecké dokazovanie (body 7 a 8).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 11. 2017, [12Co/10/2017](https://obcan.justice.sk/content/public/item/274f913b-8cff-4841-9bd7-9b7c02d61060), ECLI:SK:KSPO:2017:8113226282.1.*
+
+**V čom malo spočívať porušenie povinnosti mesta.** Žalobca poukazoval na nerešpektovanie uznesenia mesta. Súd nezistil samostatné porušenie mimozmluvnej povinnosti a vysvetlil, že z absolútne neplatnej zmluvy nevznikla povinnosť uskutočniť dohodnutý prevod (bod 33).
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 23. 2. 2017, [9Cb/249/2011](https://obcan.justice.sk/content/public/item/8ea7b121-097a-4824-ab66-df9f87f1ae5e), ECLI:SK:OSLM:2017:5611211360.19.*
+
+**Dôkaz o očakávanom zisku projektu.** Žalobca nepreukázal ani uzavretie zmlúv s tretími osobami na realizáciu projektu. Súd tento nedostatok posudzoval pri dokazovaní ušlého zisku. Chýbal aj dôkaz o porušení povinnosti a príčinnej súvislosti, pričom na neúspech postačovalo nepreukázanie jediného z kumulatívnych predpokladov (bod 44).
+
+*Krajský súd v Žiline, rozsudok zo dňa 28. 2. 2018, [13Cob/140/2017](https://obcan.justice.sk/content/public/item/9d8b5ca8-1602-4ff3-b0f4-0a9ce922073f), ECLI:SK:KSZA:2018:5611211360.6.*
+
+**Zodpovednosť za trovy vyvolanej exekúcie.** Veriteľ podal návrh na vykonanie exekúcie na základe zápisnice spísanej za účasti vopred vybraného zástupcu bez platného splnomocnenia. V tomto postupe videl okresný súd príčinu ujmy dlžníka, ktorý zaplatil trovy exekúcie. Námietku, že výkon legitimizoval samotný súd, neprijal.
+
+*Okresný súd Žilina, rozsudok zo dňa 22. 9. 2014, [17C/284/2013](https://obcan.justice.sk/content/public/item/5f3696bd-c39b-4d0c-933b-a64b74ed479f), ECLI:SK:OSZA:2014:5113223153.2.*
+
 ### § 420a
 
 **Doslovné znenie:**
@@ -303,6 +391,14 @@ Ustanovením § 420 sa otvára Druhá hlava Šiestej časti Občianskeho zákonn
 > (3) Zodpovednosti za škodu sa ten, kto ju spôsobil, zbaví, len ak preukáže, že škoda bola spôsobená neodvrátiteľnou udalosťou nemajúcou pôvod v prevádzke alebo vlastným konaním poškodeného.
 
 Ustanovenie zavádza objektívnu (bezzavinenú) zodpovednosť za škodu spôsobenú prevádzkovou činnosťou, ktorá má osobitný praktický a hospodársky význam pre podnikateľské subjekty prevádzkujúce priemyselnú, výrobnú alebo inú organizovanú činnosť. Na rozdiel od všeobecnej zodpovednosti podľa § 420 sa tu nevyžaduje zavinenie a prevádzkovateľ sa zodpovednosti nemôže zbaviť preukázaním, že škodu nezavinil – liberačné dôvody sú užšie vymedzené v odseku 3 (neodvrátiteľná udalosť nemajúca pôvod v prevádzke, alebo vlastné konanie poškodeného), čo z tejto skutkovej podstaty robí prísnejší, objektívny typ zodpovednosti zodpovedajúci zvýšenému riziku, ktoré organizovaná prevádzková činnosť pre okolie predstavuje. Odsek 2 vymedzuje tri okruhy prevádzkovej škody: škodu spôsobenú samotnou činnosťou prevádzkovej povahy alebo vecou pri nej použitou (typicky škoda spôsobená strojným zariadením alebo technológiou), škodu spôsobenú fyzikálnymi, chemickými alebo biologickými vplyvmi prevádzky na okolie (napríklad hluk, vibrácie, emisie, zápach z priemyselnej výroby) a škodu spôsobenú oprávneným vykonávaním alebo zabezpečením prác, ktorá postihuje nehnuteľnosť tretej osoby alebo podstatne sťažuje či znemožňuje jej užívanie (napríklad stavebné práce obmedzujúce prístup k susednej nehnuteľnosti). Táto skutková podstata má v podnikateľskej praxi zásadný význam pri posudzovaní zodpovednosti priemyselných a stavebných podnikov voči susedom a tretím osobám dotknutým ich prevádzkou, a to bez ohľadu na to, či bola prevádzka vykonávaná so všetkou náležitou starostlivosťou a v súlade s technickými normami – objektívna zodpovednosť sa uplatní aj vtedy, keď prevádzkovateľ dodržal všetky predpisy, avšak škoda napriek tomu vznikla ako dôsledok samotnej povahy prevádzky.
+
+<a name="judex-420a"></a>
+
+#### Judikatúra k odseku 2 písm. c) — Rozlíšenie základov zodpovednosti
+
+Pri škode na susednej nehnuteľnosti súdy vychádzali z objektívnej zodpovednosti za prevádzkovú činnosť podľa § 420a ods. 2 písm. c). Zároveň odôvodnili zodpovednosť rozporom činnosti so zákonom a so stavebným povolením s odkazom na § 420 ods. 1. ÚS SR vytkol takto odôvodnenému rozsudku vnútornú protirečivosť (nález IV. ÚS 71/2011 z 9. júna 2011, časť II, s. 16 a 17).
+
+Pri posudzovaní obdobného nároku treba vysvetliť, z ktorého základu zodpovednosti súd vychádza a ktoré skutkové zistenia napĺňajú jeho predpoklady. Otázku, ktorá činnosť škodu spôsobila, treba zodpovedať aj pri objektívnej zodpovednosti. Pozri [§ 420](#judex-420).
 
 ### § 421
 
@@ -355,6 +451,20 @@ Ustanovením § 427 sa otvára medzinadpisový oddiel Zodpovednosť za škodu sp
 - *NS SR* [5Cdo/97/2022](https://obcan.justice.sk/content/public/item/e3ed44d5-1c6c-4a93-b4b8-059cb9785035) — 26. 10. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-97-2022.md)
   > „V tejto súvislosti dovolací súd zdôrazňuje, že ustanovenie § 427 ods. 1 OZ síce garantuje objektívnu zodpovednosť za škodu osobami vykonávajúcimi dopravu vyvolanú osobitnou povahou tejto prevádzky, a to bez ohľadu na (subjektívne) zavinenie osoby, ktorá škodu spôsobila, avšak ustanovenie § 441 OZ pamätá na (subjektívne) zavinenie poškodeného, preto s poukazom na vyššie uvedené závery možno zotrvať na konštatovaní, že ak bolo zavinenie poškodeného výlučnou príčinou škody vyvolanej osobitnou povahou prevádzky dopravného prostriedku, prevádzateľ sa zbaví celkom zodpovednosti a škodu v plnom rozsahu nesie sám poškodený, tak ako je to v prejednávanej veci.“
 
+**Dočasný nájom vozidla.** Pozostalí v žalobe označili aj prevádzkovateľa a opísali okolnosti zásahu do svojich práv. Súd mal tieto skutočnosti právne posúdiť. Najvyšší súd s odkazom na R 70/1969 odmietol záver odvolacieho súdu o nedostatku pasívnej vecnej legitimácie. V bode 20.1 navyše vysvetlil, prečo dočasný nájom v posudzovanom prípade nezmenil osobu prevádzkovateľa. Rozhodnutia nižších súdov zrušil a vec vrátil na ďalšie konanie. Ústavný súd následnú sťažnosť odmietol ako zjavne neopodstatnenú. V bode 31 nenašiel dôvod na výnimočný zásah proti zrušujúcemu rozhodnutiu. Zrušenie uznesenia najvyššieho súdu žiadala sťažovateľka v návrhu. Ústavný súd jej nevyhovel.
+
+*NS SR, uznesenie z 23. mája 2019, [3Cdo/170/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131069), ECLI:SK:NSSR:2019:1610205006.1, výrok a body 17 až 23.*
+
+*ÚS SR, uznesenie z 9. júna 2020, [I. ÚS 273/2020-59](https://www.ustavnysud.sk/docDownload/313966a8-0d1b-4b7c-a3db-383888ef7640), ECLI:SK:USSR:2020:1.US.273.2020.1, výrok a body 30, 31 a 34.*
+
+**Určenie prevádzateľa pred výberom základu zodpovednosti.** Z vykonaných dôkazov krajský súd zistil, že prevádzateľom vozidla bola iná osoba ako žalovaný vodič. Voči vodičovi preto vylúčil objektívnu zodpovednosť podľa odsekov 1 a 2 a jeho konanie posúdil podľa § 420 ods. 1.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 24. 4. 2014, [3Co/184/2013](https://obcan.justice.sk/content/public/item/56dfbb9e-523e-4722-90ea-58100cc5a410), ECLI:SK:KSKE:2014:7705200390.2.*
+
+**Prevádzkovateľ vozidla a pôvod škody.** Okresný súd vychádzal z listín a potvrdenia žalovaného, že bol držiteľom vozidla a mohol s ním právne aj fakticky disponovať. Priamu súvislosť s prevádzkou videl v tom, že vozidlo počas jazdy narazilo do prícestného kríža, ktorý sa rozlomil a spadol do potoka (bod 14).
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 5. 2017, [20C/241/2015](https://obcan.justice.sk/content/public/item/4adfb9cb-b3f7-4d33-a22d-b2089b0621ff), ECLI:SK:OSTN:2017:3115213854.4.*
+
 ### § 428
 
 **Doslovné znenie:**
@@ -400,6 +510,14 @@ Ustanovenie, uvedené samostatným medzinadpisom Zodpovednosť za škodu spôsob
 
 Ustanovením § 433 sa otvára oddiel Zodpovednosť za škodu spôsobenú na vnesených alebo odložených veciach, ktorý upravuje osobitný typ objektívnej zodpovednosti prevádzkovateľov ubytovacích a obdobných služieb za veci hostí a zákazníkov. Odsek 1 zakladá zodpovednosť ubytovacieho zariadenia (hotela, penziónu, iného poskytovateľa ubytovania) za škodu na vecach vnesených ubytovanou osobou, pričom legálna definícia vnesenia zahŕňa nielen veci fyzicky prinesené do ubytovacích alebo na to určených priestorov, ale aj veci odovzdané personálu na uloženie mimo týchto priestorov (napríklad na recepcii). Jediným liberačným dôvodom je preukázanie, že by ku škode došlo aj inak, teda že prevádzka nemala na vznik škody žiadny vplyv – ide o prísnu objektívnu zodpovednosť s úzko vymedzenou možnosťou exkulpácie. Odsek 2 rozširuje obdobný režim aj na iné prevádzky, s ktorými je spravidla spojené odkladanie vecí zákazníkov (napríklad šatne v reštauráciách, divadlách, športových zariadeniach), kde platí rovnaká zodpovednosť za veci odložené na určenom alebo obvyklom mieste. Odsek 3 obsahuje mimoriadne dôležitú kogentnú (donucovaciu) normu – tejto zodpovednosti sa prevádzkovateľ nemôže zbaviť ani jednostranným vyhlásením (typickými nápismi ako „za odložené veci neručíme“), ani zmluvným dojednaním so zákazníkom, čo výrazne posilňuje postavenie spotrebiteľa a bráni bežnej praxi vylučovania zodpovednosti formou prevádzkového poriadku alebo obchodných podmienok.
 
+**Prístup tretích osôb na nádvorie.** Súd ponechal otvorené, či cez bránu mohli vstupovať aj vlastníci garáží. Aj keby bolo nádvorie vyhradené na uloženie vozidla, tým by sa jeho vnútro nestalo priestorom určeným hotelom na uloženie batožiny. Práve za veci vo vozidle sa žiadala náhrada.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 20. 6. 2016, [7C/112/2013](https://obcan.justice.sk/content/public/item/8a47d93b-5baa-4973-9149-65b1a2fb70cc), ECLI:SK:OSBA1:2016:1113236787.5.*
+
+**Účel uzavretého priestranstva.** Podľa bodu 12 mohlo nádvorie oddelené od ulice bránou slúžiť na uloženie vozidla. Ani za tohto predpokladu sa postavenie vnesenej veci neprenieslo z vozidla na batožinu vo vnútri. Hotel totiž auto nevyhradil na ukladanie ďalších vecí.
+
+*Krajský súd Bratislava, rozsudok zo dňa 27. 9. 2018, [9Co/67/2017](https://obcan.justice.sk/content/public/item/1114dc3a-dd8f-41b7-9fb2-e9f5e717587e), ECLI:SK:KSBA:2018:1113236787.2.*
+
 ### § 434
 
 **Doslovné znenie:**
@@ -415,6 +533,14 @@ Ustanovenie zavádza dôležitú diferenciáciu v rozsahu zodpovednosti podľa �
 
 Ustanovenie rozširuje režim objektívnej zodpovednosti za vnesené a odložené veci podľa § 433 a § 434 analogicky aj na prevádzkovateľov garáží, parkovacích domov a obdobných podnikov, pokiaľ ide o dopravné prostriedky v nich umiestnené a ich príslušenstvo. Ide o praktické riešenie situácie, ktorá sa svojou podstatou podobá ubytovacím službám – zákazník zveruje svoje vozidlo do priestorov prevádzkovateľa, ktorý nad ním preberá faktickú kontrolu a mal by teda niesť zodpovednosť za jeho ochranu pred poškodením, stratou alebo krádežou, podobne ako hotel zodpovedá za veci vnesené hosťom. Táto úprava má značný praktický dosah pre prevádzkovateľov parkovacích a garážových služieb, ktorí musia počítať s objektívnou zodpovednosťou za škody na parkovaných vozidlách (vrátane ich príslušenstva, teda napríklad kolies, autorádia alebo iného vybavenia), pokiaľ nepreukážu, že by ku škode došlo aj inak, analogicky k podmienkam podľa § 433 ods. 1.
 
+**Monitorovanie parkoviska.** Hosť sa dovolával dojmu, ktorý v ňom vyvolala ponuka monitorovaného parkoviska. Súd zvážil aj pre hosťa priaznivý predpoklad, že by sa § 435 uplatnil. Nárok by ani vtedy neobstál, lebo odcudzené veci nesúviseli s prevádzkou auta a neboli jeho príslušenstvom.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 20. 6. 2016, [7C/112/2013](https://obcan.justice.sk/content/public/item/8a47d93b-5baa-4973-9149-65b1a2fb70cc), ECLI:SK:OSBA1:2016:1113236787.5.*
+
+**Prevádzkovateľ a predmet ochrany.** Krajský súd v bodoch 12 až 15 oddelil dve otázky. Hotel v tejto veci neprevádzkoval garáže ani podobný podnik. Aj keby túto podmienku splnil, osobné veci bez súvisu s prevádzkou auta by na rozdiel napríklad od rezervnej pneumatiky neboli jeho príslušenstvom.
+
+*Krajský súd Bratislava, rozsudok zo dňa 27. 9. 2018, [9Co/67/2017](https://obcan.justice.sk/content/public/item/1114dc3a-dd8f-41b7-9fb2-e9f5e717587e), ECLI:SK:KSBA:2018:1113236787.2.*
+
 ### § 436
 
 **Doslovné znenie:**
@@ -422,12 +548,18 @@ Ustanovenie rozširuje režim objektívnej zodpovednosti za vnesené a odložen�
 
 Ustanovenie zavádza osobitnú, pomerne krátku prekluzívnu lehotu na uplatnenie nároku na náhradu škody na vnesených alebo odložených veciach podľa § 433 až § 435. Na rozdiel od bežných premlčacích lehôt v Občianskom zákonníku, ktoré vedú len k oslabeniu vymáhateľnosti práva (premlčané právo naďalej existuje, ale dlžník sa môže dovolávať premlčania), ide tu o prekluzívnu (zánikovú) lehotu, ktorej márnym uplynutím právo na náhradu škody zaniká úplne a súd naň prihliada aj bez námietky. Poškodený musí právo uplatniť u prevádzkovateľa bez zbytočného odkladu, najneskôr však do pätnástich dní odo dňa, keď sa o škode dozvedel (nie odo dňa vzniku škody, čo je dôležité pri škodách zistených s časovým odstupom, napríklad pri poškodení veci uloženej v šatni, ktoré si zákazník všimne až po prevzatí veci). Táto krátka lehota je odôvodnená potrebou rýchleho vyjasnenia zodpovednostných vzťahov v situáciách hromadného poskytovania služieb (ubytovanie, parkovanie), kde by dlhší časový odstup sťažoval preukázanie okolností vzniku škody a jej príčinnej súvislosti s prevádzkou.
 
+**Oznámenie krádeže a uplatnenie nároku.** Hotel namietal, že hosť iba oznámil vlámanie. Súd vyhodnotil čestné vyhlásenia o bezodkladnom ústnom uplatnení náhrady spolu s výpoveďou riaditeľky a reakciou hotela smerujúcou k refundácii cez poisťovňu. Námietku preklúzie preto odmietol. Samotné oznámenie krádeže za postačujúce nevyhlásil.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 20. 6. 2016, [7C/112/2013](https://obcan.justice.sk/content/public/item/8a47d93b-5baa-4973-9149-65b1a2fb70cc), ECLI:SK:OSBA1:2016:1113236787.5.*
+
 ### § 437
 
 **Doslovné znenie:**
 > Za škodu spôsobenú na veciach odložených v dopravných prostriedkoch hromadnej dopravy sa zodpovedá len podľa ustanovení o náhrade škody spôsobenej ich prevádzkou (§ 427 až 431).
 
 Ustanovenie vymedzuje hranicu medzi dvomi odlišnými režimami objektívnej zodpovednosti upravenými v tejto časti zákonníka – zodpovednosťou za vnesené a odložené veci (§ 433 až § 436) a zodpovednosťou za škodu spôsobenú prevádzkou dopravných prostriedkov (§ 427 až § 431). Zákon výslovne vylučuje aplikáciu prvého, prísnejšieho režimu (vrátane kogentného zákazu obmedzenia zodpovednosti podľa § 433 ods. 3 a krátkej pätnásťdňovej prekluzívnej lehoty podľa § 436) na veci odložené v dopravných prostriedkoch hromadnej dopravy, ako sú autobusy, vlaky alebo električky, a namiesto toho odkazuje výlučne na všeobecnú úpravu zodpovednosti za prevádzku dopravných prostriedkov. Toto rozlíšenie je odôvodnené odlišnou povahou vzťahu – kým pri ubytovacích a obdobných službách má prevádzkovateľ reálnu kontrolu nad priestorom, kam si zákazník vec odloží, pri hromadnej doprave takáto trvalá a špecifická kontrola nad batožinou cestujúcich chýba a je preto primeranejšie aplikovať všeobecnejší režim zodpovednosti za škodu spôsobenú samotnou prevádzkou dopravného prostriedku, ktorý sa uplatní bez ohľadu na to, či ide o škodu na cestujúcom alebo na jeho veciach.
+
+<a name="judex-438"></a>
 
 ### § 438
 
@@ -442,6 +574,10 @@ Ustanovenie vymedzuje hranicu medzi dvomi odlišnými režimami objektívnej zod
 > (2) V odôvodnených prípadoch môže súd rozhodnúť, že tí, ktorí škodu spôsobili, zodpovedajú za ňu podľa svojej účasti na spôsobení škody.
 
 Ustanovením § 438 sa otvára Tretí oddiel Druhej hlavy Šiestej časti Občianskeho zákonníka, ktorý zhromažďuje spoločné ustanovenia o náhrade škody uplatniteľné naprieč všetkými predchádzajúcimi skutkovými podstatami zodpovednosti. Prvý pododdiel upravuje situáciu spôsobenia škody viacerými osobami. Základným pravidlom podľa odseku 1 je solidárna (spoločná a nerozdielna) zodpovednosť viacerých škodcov, čo znamená, že poškodený môže požadovať celú náhradu škody od ktoréhokoľvek zo škodcov podľa vlastnej voľby, bez povinnosti rozdeľovať nárok medzi jednotlivých škodcov alebo preukazovať mieru zavinenia každého z nich – ide o výraznú procesnú výhodu pre poškodeného, ktorý sa nemusí zaoberať zložitým dokazovaním pomeru zavinenia jednotlivých subjektov. Odsek 2 poskytuje súdu diskrečnú právomoc v odôvodnených prípadoch prelomiť túto solidaritu a rozhodnúť, že škodcovia zodpovedajú podľa miery svojej účasti na spôsobení škody (tzv. deľná zodpovednosť) – táto výnimka sa uplatňuje najmä vtedy, keď je miera zavinenia jednotlivých škodcov výrazne rozdielna a striktná solidarita by viedla k nespravodlivým dôsledkom, napríklad keď by drobný prispievateľ ku škode musel niesť riziko insolventnosti hlavného škodcu. V obchodnej praxi má toto ustanovenie mimoriadny význam pri škodách spôsobených súbežným konaním viacerých podnikateľských subjektov, napríklad pri stavebných škodách, kde sa na vzniku škody podieľa viacero zhotoviteľov alebo subdodávateľov.
+
+**Spoločná škoda a samostatná obrana.** Pri škode zo spoločnej stavebnej činnosti manželov vysvetlil ústavný súd, že povinnosť plniť spoločne a nerozdielne ešte nezakladá nerozlučné procesné spoločenstvo. Veriteľ si môže vybrať, od koho žiada celé plnenie. Základ záväzku a námietky možno preto posúdiť u každého zo žalovaných osobitne. Dovolanie manželky proti zastaveniu konania nemalo účinky aj pre manžela. K voľbe veriteľa pozri [§ 511](04-chapter.md#judex-511).
+
+*ÚS SR, uznesenie z 3. júna 2026, [III. ÚS 329/2026-70](https://www.ustavnysud.sk/docDownload/ff324258-ef94-4cec-878c-186343f6329d), ECLI:SK:USSR:2026:3.US.329.2026.1, body 22 až 24.*
 
 ### § 439
 
@@ -471,6 +607,30 @@ Ustanovenie upravuje inštitút spoluzavinenia poškodeného, ktorý predstavuje
 - *NS SR* [6Cdo/76/2024](https://obcan.justice.sk/content/public/item/0b8ba16a-5948-4809-8f3a-dc9d037959a0) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-76-2024.md)
   > „Toto tvrdenie dovolateľky nebolo možné vyvodiť zo žiadnej časti (ani ňou označených bodov 74., 75. a 76.) odôvodnenia napadnutého rozhodnutia a je v rozpore so samotným znením citovaného § 441 OZ, keďže ten ustanovuje zodpovednosť samotného poškodeného (v tomto prípade dovolateľky) za vznik škody v prípade preukázania, že škoda bola spôsobená aj jeho zavinením, prípadne výlučne jeho zavinením. Nemôže sa preto vzťahovať na konanie žalovaného, ktorý v predmetnej veci nebol v postavení poškodeného.“
 
+<a name="judex-441"></a>
+
+#### Súvislosť s judikatúrou — Nečinnosť poškodeného
+
+Ak sa namieta, že vlastníci poškodenej nehnuteľnosti nesplnili povinnosti uložené stavebným úradom, treba preskúmať, či a v akom rozsahu ich nečinnosť prispela ku škode. V náleze IV. ÚS 71/2011 z 9. júna 2011 (časť II, s. 17) ÚS SR vytkol súdom, že túto možnosť neskúmali. Sám neurčil podiel poškodených na škode. Význam pre § 441 spočíva v potrebe objasniť skutkový základ prípadného spoluzavinenia.
+
+Po zrušení rozsudku vznikol aj spor o vrátenie už vymoženého plnenia. K významu výsledku pôvodného konania o náhradu škody pozri [§ 451](#judex-451).
+
+**Podiel na nehode a následná liečba.** Okresný súd pri určení náhrady zohľadnil štvrtinový podiel poškodeného na nehode. Osobitne skúmal námietku prerušenia liečby. Vzhľadom na pravidelné kontroly a vyjadrenie znalkyne nepovažoval za preukázané, že poškodený svojvoľným prerušením liečby zapríčinil ďalšie záchvaty. Odvolací súd následne zmenil výšku náhrady a podiel na nehode zachoval.
+
+*Okresný súd Michalovce, rozsudok zo dňa 14. 12. 2012, [10C/11/2005](https://obcan.justice.sk/content/public/item/0d2e3570-2de1-4200-a7d2-256cf5aaae73), ECLI:SK:OSMI:2012:7705200390.23.*
+
+**Odsúdenie vodiča a správanie chodca.** Krajský súd vysvetlil, prečo ani trestná zodpovednosť vodiča nevylučovala skúmanie podielu poškodeného aj bez návrhu. Pri potvrdení podielu 25 % zohľadnil pohyb chodca po nesprávnej strane vozovky a požitie alkoholu. Od zníženej náhrady potom odpočítal už poskytnuté plnenie.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 24. 4. 2014, [3Co/184/2013](https://obcan.justice.sk/content/public/item/56dfbb9e-523e-4722-90ea-58100cc5a410), ECLI:SK:KSKE:2014:7705200390.2.*
+
+**Spoluzavinenie poškodeného po odsúdení vodiča.** Ako uvádza Najvyšší súd v bode 1, podľa odvolacieho súdu ani odsúdenie vodiča nevylúčilo skúmanie podielu chodca na vzniku škody. Súd mal túto otázku skúmať aj bez návrhu. Pri určení podielu chodca na 25 % súdy prihliadli na jeho pohyb po nesprávnej strane vozovky a na alkohol zistený po nehode. Najvyšší súd v bode 20 výslovne uviedol, že strany spoluzavinenie nenamietali. Pri preskúmaní výšky náhrady za sťaženie spoločenského uplatnenia tak vychádzal z podielu určeného v tomto spore. Z rozhodnutia nemožno odvodiť pevnú sadzbu pre iné nehody.
+
+*NS SR, rozsudok zo dňa 25. 4. 2017, [5Cdo/215/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=147142), ECLI:SK:NSSR:2017:7705200390.1.*
+
+**Vlastný podiel poškodeného.** Pri úvahách o zodpovednosti štátu podľa zákona č. 58/1969 Zb. súd upozornil na možný význam konania poškodeného pre rozsah zodpovednosti. Konkrétny podiel neurčil. Rozsudok zrušil pre chýbajúcu odpoveď na relevantnú odvolaciu námietku.
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 9. 2012, [7MCdo/16/2011](https://obcan.justice.sk/content/public/item/8e09eeae-3d58-4d90-9d8d-999a44c50528), ECLI:SK:NSSR:2012:7706206559.1.*
+
 ### § 442
 
 **Doslovné znenie:**
@@ -485,9 +645,39 @@ Ustanovením § 442 sa otvára oddiel venovaný spôsobu a rozsahu náhrady ško
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [6Cdo/402/2015](https://obcan.justice.sk/content/public/item/de1d1da1-7836-4c60-9f0d-7110f7766304) — 28. 4. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Cdo-402-2015.md)
+- *NS SR* [6Cdo/402/2015](https://obcan.justice.sk/content/public/item/de1d1da1-7836-4c60-9f0d-7110f7766304) — 28. 4. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-402-2015.md)
   > „Odvolací súd vychádzal správne z úsudku, že zákon č. 58/1969 Zb. nepodáva definíciu pojmu škody, neupravuje rozsah jej náhrady a ani spoluzavinenie poškodeného, a preto v súlade s ustanovením § 20 citovaného zákona treba na právne vzťahy v tomto smere aplikovať príslušné ustanovenia všeobecnej úpravy obsiahnuté v Občianskom zákonníka (§ 442 a § 441 OZ). V dôvodoch jeho rozhodnutia sa správne uvádza aj to, že sa uhrádza skutočná škoda a to, čo poškodenému ušlo a že škodou sa rozumie ujma, ktorá nastala v majetkovej sfére poškodeného spočívajúca v zmenšení jeho majetku a je objektívne vyjadrená peniazmi a napraviteľná poskytnutím peňažného plnenia.“
   *Poznámka:* Rozhodnutie sa týka zodpovednosti štátu podľa zákona č. 58/1969 Zb. (dnes zákon č. 514/2003 Z. z.); výklad pojmu skutočnej škody podľa § 442 ods. 1 je všeobecne použiteľný.
+
+**Trovy obhajoby ako skutočná škoda.** Pri rozhodovaní podľa zákona č. 58/1969 Zb. najvyšší súd rozlíšil slobodu obvineného zvoliť si obhajcu a rozsah náhrady, ktorú možno žiadať od štátu. Samotná dohoda o paušálnej odmene neurčovala rozsah škody. Pri posúdení účelne vynaložených nákladov na obhajobu vychádzal súd z tarifnej odmeny. Rozsudok, ktorým odvolací súd priznal náhradu podľa dohodnutého paušálu, okrem výroku o zastavení konania zrušil a vec mu vrátil.
+
+*NS SR, uznesenie z 28. apríla 2016, [6Cdo/402/2015](https://obcan.justice.sk/content/public/item/de1d1da1-7836-4c60-9f0d-7110f7766304), ECLI:SK:NSSR:2016:6710201839.1, výrok a odôvodnenie k § 442 OZ a k účelnosti trov obhajoby.*
+
+**Ústavný prieskum a odlišné stanovisko.** Ústavný súd odmietol sťažnosť proti uzneseniu 6Cdo/402/2015 ako zjavne neopodstatnenú. V bode 34 považoval výklad najvyššieho súdu v posudzovanej veci za ústavne prijateľný. Sudca Milan Ľalík v odlišnom stanovisku navrhoval sťažnosti vyhovieť. Odlišoval nárok na náhradu škody od procesného nároku na náhradu trov. Keďže podľa neho zákon rozsah náhrady takto neobmedzoval, za skutočnú škodu podľa § 442 považoval zaplatené náklady, ktoré boli v príčinnej súvislosti s obranou proti nezákonnému rozhodnutiu. Tento názor zostal menšinový.
+
+*ÚS SR, uznesenie zo 14. septembra 2016 [I. ÚS 543/2016-29](https://www.ustavnysud.sk/docDownload/c1c283fc-5767-4c8e-8977-eda2d364c6ce), ECLI:SK:USSR:2016:1.US.543.2016.1, výrok a body 33, 34, 41 a 42.*
+
+*Odlišné stanovisko sudcu Milana Ľalíka zo 14. septembra 2016 k [I. ÚS 543/2016](https://www.ustavnysud.sk/docDownload/4694e809-5f42-4aa0-8cea-21a7a11cc6d5), úvod a body 3 až 5.*
+
+**Ak bola dohodnutá odmena nižšia.** V inom skutkovom aj právnom rámci išlo o náklady po tom, čo exekútor nevyplatil vymoženú sumu. Pri posudzovaní trov podľa zákona č. 514/2003 Z. z. v znení do 31. decembra 2012 najvyšší súd v bode 54 vysvetlil, že tarifa predstavuje hornú hranicu. Náhradu podľa zmluvnej odmeny, ktorá ju neprevyšuje, preto nemožno automaticky vylúčiť. Osobitne zostáva potrebné skúmať účelnosť nákladov. Dovolanie štátu súd odmietol.
+
+*NS SR, uznesenie z 25. septembra 2024, [9Cdo/77/2023](https://obcan.justice.sk/content/public/item/b1a503f3-c9a9-4df0-a725-0575434e94dc), ECLI:SK:NSSR:2024:4413225428.1, výrok a body 51 až 55 a 66.*
+
+**Trovy obhajoby a pokles hodnoty vozidiel.** V bodoch 2.3 až 2.5 Najvyšší súd reprodukoval odlišné závery odvolacieho súdu o príčinnej súvislosti. Výdavky na obhajobu vo výške 1 074,54 eura by bez stíhania nevznikli. Pri strate na zárobku žalobca nepreukázal, že pre stíhanie prišiel o zamestnanie alebo nemohol nastúpiť do dohodnutej práce. Rozdiel medzi oceneniami vozidiel v dvoch časových okamihoch však odvolací súd pripísal plynutiu času. Žalobca nepreukázal ani konkrétnu možnosť vozidlá počas zaistenia predať.
+
+*NS SR, uznesenie zo dňa 22. 11. 2018, [3Cdo/198/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133730), ECLI:SK:NSSR:2018:5613205401.1.*
+
+**Trvalý pokles hodnoty aj po oprave.** Oprava nedokázala obnoviť pôvodnú hodnotu mramorového kríža. Okresný súd vyčíslil škodu rozdielom medzi hodnotou pred nehodou 40 000 eur a zostatkovou hodnotou 16 000 eur. Od škody 24 000 eur odpočítal poistné plnenie 2 523,06 eura a priznal 21 476,94 eura (body 16 a 18).
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 5. 2017, [20C/241/2015](https://obcan.justice.sk/content/public/item/4adfb9cb-b3f7-4d33-a22d-b2089b0621ff), ECLI:SK:OSTN:2017:3115213854.4.*
+
+**Rozsah už napravenej ujmy.** Pri skúmaní následkov odňatia vecí súd poukázal aj na možnú nápravu poistným plnením alebo dobrovoľným vydaním bezdôvodného obohatenia. Tieto okolnosti mohli ovplyvniť rozsah náhrady. V zrušujúcom uznesení výšku škody neurčil.
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 9. 2012, [7MCdo/16/2011](https://obcan.justice.sk/content/public/item/8e09eeae-3d58-4d90-9d8d-999a44c50528), ECLI:SK:NSSR:2012:7706206559.1.*
+
+**Skutočná škoda popri bezdôvodnom obohatení.** Okresný súd vyčíslil zmenšenie majetku dlžníka na 505,88 eura. Zahrnul predbežné trovy exekúcie 252,94 eura, odmenu exekútora 203,15 eura a náhradu výdavkov 49,79 eura. Túto ujmu odlíšil od prospechu získaného veriteľom.
+
+*Okresný súd Žilina, rozsudok zo dňa 22. 9. 2014, [17C/284/2013](https://obcan.justice.sk/content/public/item/5f3696bd-c39b-4d0c-933b-a64b74ed479f), ECLI:SK:OSZA:2014:5113223153.2.*
 
 ### § 442a
 
@@ -504,12 +694,28 @@ Ustanovenie zavádza osobitný, výrazne posilnený režim náhrady škody pri p
 
 Ustanovenie stanovuje rozhodujúci časový okamih pre ocenenie škody vzniknutej na veci – cenu veci v čase poškodenia, nie napríklad v čase vzniku nároku, jeho uplatnenia alebo súdneho rozhodovania. Toto pravidlo má značný praktický význam najmä v inflačnom prostredí alebo pri dlhotrvajúcich súdnych sporoch, kde môže medzi vznikom škody a jej právoplatným priznaním uplynúť značný čas, počas ktorého sa cenová hladina či hodnota konkrétneho typu majetku môže výrazne zmeniť; zásada viazanosti na cenu v čase poškodenia zabezpečuje objektívne a predvídateľné kritérium ocenenia, ktoré nie je závislé od dĺžky súdneho konania alebo od momentu uplatnenia nároku poškodeným. V praxi to znamená, že súdny znalec pri stanovení výšky škody vychádza z trhovej alebo inak relevantnej ceny veci ku dňu, keď k jej poškodeniu skutočne došlo, pričom prípadné následné zvýšenie alebo zníženie hodnoty porovnateľného majetku sa do výšky náhrady nepremieta (mimo prípadného úročenia dlžnej sumy, ktoré sa rieši samostatne podľa všeobecných ustanovení o omeškaní).
 
+**Vek umeleckého diela pri ocenení.** Pri určení hodnoty kríža v čase nehody súd vychádzal aj z autorstva, materiálu, umeleckého spracovania a historickej hodnoty. Odpočet amortizácie pre vek veci odmietol, pretože pri tejto starožitnosti vek podľa znalkyne jej hodnotu zvyšoval (body 15 a 16).
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 5. 2017, [20C/241/2015](https://obcan.justice.sk/content/public/item/4adfb9cb-b3f7-4d33-a22d-b2089b0621ff), ECLI:SK:OSTN:2017:3115213854.4.*
+
 ### § 444
 
 **Doslovné znenie:**
 > Pri škode na zdraví sa jednorazove odškodňujú bolesti poškodeného a sťaženie jeho spoločenského uplatnenia.
 
 Ustanovenie upravuje osobitnú kategóriu nemajetkovej ujmy pri škode na zdraví – bolestné a náhradu za sťaženie spoločenského uplatnenia, ktoré sa na rozdiel od majetkových zložiek škody na zdraví (strata na zárobku, náklady liečenia) odškodňujú jednorazovo, nie formou opakovaného plnenia (peňažného dôchodku). Bolestné kompenzuje fyzické a psychické útrapy spojené so samotným poškodením zdravia a jeho liečením, zatiaľ čo náhrada za sťaženie spoločenského uplatnenia kompenzuje trvalé alebo dlhodobé obmedzenia v možnosti poškodeného plnohodnotne sa zapájať do spoločenského, rodinného, kultúrneho a pracovného života v dôsledku ujmy na zdraví (napríklad trvalé následky úrazu obmedzujúce mobilitu, možnosť vykonávať záľuby alebo nadväzovať spoločenské kontakty). Konkrétne sadzby a spôsob výpočtu tohto odškodnenia upravuje osobitný vykonávací predpis, na ktorý toto ustanovenie nadväzuje; ide o štandardizovaný systém bodového hodnotenia zdravotných následkov, ktorý má zabezpečiť predvídateľnosť a rovnaké zaobchádzanie s poškodenými pri porovnateľných zdravotných následkoch.
+
+**Pôvodné zvýšenie zmenené v odvolaní.** Okresný súd spojil úraz aj s neukončením vysokoškolského štúdia. Pri hodnotení dopadu na život mladého poškodeného zvýšil základné bodové hodnotenie dvadsaťnásobne. Tento záver v odvolacom konaní neobstál.
+
+*Okresný súd Michalovce, rozsudok zo dňa 14. 12. 2012, [10C/11/2005](https://obcan.justice.sk/content/public/item/0d2e3570-2de1-4200-a7d2-256cf5aaae73), ECLI:SK:OSMI:2012:7705200390.23.*
+
+**Preukázané následky a príčiny ukončenia štúdia.** Krajský súd z rozhodnutia školy zistil, že študent nesplnil povinnosti už z predchádzajúceho ročníka. Súvislosť ukončenia štúdia s úrazom preto nepovažoval za preukázanú. Zohľadnil však obmedzenia pri výbere povolania a v spoločenskom živote. Podľa skoršej úpravy zvýšil 900 bodov na 1 800.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 24. 4. 2014, [3Co/184/2013](https://obcan.justice.sk/content/public/item/56dfbb9e-523e-4722-90ea-58100cc5a410), ECLI:SK:KSKE:2014:7705200390.2.*
+
+**Samostatné hodnotenie bolesti a sťaženia spoločenského uplatnenia.** Podľa bodu 16 priznanie ani zvýšenie jednej náhrady samo osebe nezakladá nárok na druhú. Pri posudzovaní následkov úrazu podľa vyhlášky č. 32/1965 Zb. najvyšší súd v bodoch 18 až 21 požadoval primeraný vzťah medzi preukázanou ujmou a priznanou sumou.
+
+*NS SR, rozsudok zo dňa 25. 4. 2017, [5Cdo/215/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=147142), ECLI:SK:NSSR:2017:7705200390.1.*
 
 ### § 445
 
@@ -596,6 +802,72 @@ Ustanovením § 451 sa otvára Tretia hlava Šiestej časti Občianskeho zákonn
   > „Dovolací súd zároveň poukazuje na rozsudok Najvyššieho súdu SR z 30. 6. 2010, sp. zn. 4Cdo/46/2009, podľa ktorého „ v ustanovení § 451 Občianskeho zákonníka je bezdôvodné obohatenie vymedzené predovšetkým ako záväzok, z ktorého vzniká tomu, kto sa obohatil, povinnosť vydať všetko, o čo sa bezdôvodne obohatil, a oproti tomu vzniká i právo toho, na úkor ktorého k obohateniu došlo, požadovať vydanie toho, o čo sa druhý zo subjektov tohto záväzku obohatil. V ustanovení § 457 OZ je upravený osobitný spôsob vydania predmetu obohatenia, ak zmluva, podľa ktorej si strany vzájomne plnili, bola neplatná alebo zrušená. Ak plnila podľa zmluvy len jedna strana, ustanovenie § 457 sa neuplatní; v takomto prípade sa povinnosť vydať plnenie z neplatnej alebo zrušenej zmluvy riadi ustanovením § 451 OZ.“
 - *NS SR* [4Obdo/11/2023](https://obcan.justice.sk/content/public/item/6e4f09f9-c428-45dd-b361-bcc73e65b1d6) — 22. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-11-2023.md)
   > „Na margo námietky žalobcu o použití Občianskeho zákonníka dovolací súd uvádza, že jeho použitie vyplýva z ustanovenia § 1 ods. 2 ObchZ, podľa ktorého právne vzťahy uvedené v odseku 1 sa spravujú ustanoveniami tohto zákona. Ak niektoré otázky nemožno riešiť podľa týchto ustanovení, riešia sa podľa predpisov občianskeho práva. Ak ich nemožno riešiť ani podľa týchto predpisov, posúdia sa podľa obchodných zvyklostí, a ak ich niet, podľa zásad, na ktorých spočíva tento zákon. Uvedené znamená, že pokiaľ Obchodný zákonník inštitút bezdôvodného obohatenia neupravuje, odvolací súd v súlade s citovaným ustanovením použil Občiansky zákonník, ktorého právna úprava vytvára pre obchodné právo všeobecný a subsidiárny (podporný) základ; ide teda o vzťah osobitného predpisu (Obchodný zákonník) a všeobecného predpisu (Občiansky zákonník).“
+
+<a name="judex-451"></a>
+
+#### Judikatúra k odseku 2 — Vrátenie plnenia po zrušení rozhodnutia
+
+**Čo bolo právnym dôvodom platby?** Ak by povinnosť existovala aj bez rozsudku, samotné zrušenie exekučného titulu ešte nedáva odpoveď na otázku, či treba plnenie vrátiť. Pri náhrade škody bolo preto potrebné objasniť dôvodnosť pôvodného nároku. ÚS SR považoval za ústavne prijateľné prerušenie konania o vydanie bezdôvodného obohatenia do rozhodnutia v spore o náhradu škody. Ako vysvetlil, „rozhodujúce je, či právny dôvod plnenia spočíval na reálne existujúcom hmotnoprávnom základe.“ (Nález II. ÚS 18/2016 z 9. februára 2017, [ECLI:SK:USSR:2017:2.US.18.2016.1](https://www.ustavnysud.sk/docDownload/1d29ef8a-087e-4f9e-a59b-1dfe2b03030d), body 14.1 a 15.3.)
+
+**Ako sa spor o náhradu škody ďalej vyvíjal.** Po náleze [IV. ÚS 71/2011](#judex-420) sa spor o náhradu škody v zostávajúcej časti skončil po späťvzatí žaloby. Pohľadávka už bola uspokojená v exekúcii. NS SR pri preskúmaní zastavenia konania vysvetlil, že žalobcu nemožno nútiť pokračovať v spore po uspokojení pohľadávky. Sporné otázky sa mali riešiť v konaní o vydanie bezdôvodného obohatenia. Dovolanie odmietol ako neprípustné (uznesenie 9Cdo/144/2023 z 28. novembra 2024, [ECLI:SK:NSSR:2024:1404897394.1](https://obcan.justice.sk/content/public/item/d8b4e650-a5f9-48c2-b79d-31b8261bd8ca), body 21 až 24). Ústavné sťažnosti proti rozhodnutiam v tejto procesnej vetve ÚS SR odmietol (uznesenia IV. ÚS 144/2025 z 8. apríla 2025, [ECLI:SK:USSR:2025:4.US.144.2025.1](https://www.ustavnysud.sk/docDownload/56f96fdf-0448-4bd1-abbe-525878de4144), a III. ÚS 329/2026 z 3. júna 2026, [ECLI:SK:USSR:2026:3.US.329.2026.1](https://www.ustavnysud.sk/docDownload/ff324258-ef94-4cec-878c-186343f6329d)).
+
+**Čo sa preskúmalo u každého z manželov?** Pri sťažnosti manželky ústavný súd preveril, ako sa najvyšší súd vyrovnal s nesúhlasom žalovaných so späťvzatím žaloby. V odôvodnení nezistil svojvôľu. Manžel sám dovolanie nepodal a ako samostatný spoločník sa nemohol spoľahnúť na dovolanie manželky (pozri [§ 438](#judex-438), body 22 až 24 tam citovaného uznesenia). Z odmietnutia týchto sťažností nemožno vyvodiť, či príjemcom vymoženej sumy vznikla povinnosť vrátiť ju.
+
+*ÚS SR, uznesenie z 8. apríla 2025, [IV. ÚS 144/2025-68](https://www.ustavnysud.sk/docDownload/56f96fdf-0448-4bd1-abbe-525878de4144), ECLI:SK:USSR:2025:4.US.144.2025.1, body 28 a 29.*
+
+**Dokedy možno čakať na výsledok iného konania?** V konaní o vydanie bezdôvodného obohatenia vedenom pod sp. zn. 22C/50/2013 súd už rozhodol o pokračovaní, ďalej však čakal na rozhodnutie o dovolaní. ÚS SR vysvetlil, že prekážka odpadla právoplatným skončením sporu o náhradu škody. Konštatoval prieťahy a prikázal súdu konať bez zbytočných prieťahov (nález I. ÚS 357/2025 zo 6. augusta 2025, [ECLI:SK:USSR:2025:1.US.357.2025.2](https://www.ustavnysud.sk/docDownload/b2cb0073-e06a-4126-9629-d532dc8e88c4), body 13 až 15 a výroky 1 a 2). Rozhodnutie o prieťahoch neodpovedalo na otázku, akú sumu treba vrátiť.
+
+**Ak povinnosť založil až rozsudok.** Pri peňažnej náhrade podľa [§ 13](01-chapter.md#judex-13) vychádzal ÚS SR z iného predpokladu. „Keďže ide o konštitutívne rozhodovanie súdu, právnym dôvodom je až samotné rozhodnutie súdu o tom, že také právo vzhľadom na okolnosti prípadu priznáva a v určitom rozsahu.“ Ak plnenie nemá iný právny dôvod, zrušením takého rozsudku dôvod odpadá. Na vznik bezdôvodného obohatenia netreba čakať až do nového právoplatného rozhodnutia o ochrane osobnosti. Tento záver bol významný pri rozhodovaní o trovách. ÚS SR zrušil uznesenie krajského súdu o trovách a vec mu vrátil na ďalšie konanie (nález IV. ÚS 72/2019 z 2. októbra 2019, [ECLI:SK:USSR:2019:4.US.72.2019.3](https://www.ustavnysud.sk/docDownload/ecff40b0-07d1-4586-9235-12c821701736), body 44 až 46, 49 až 53). K premlčaniu pozri [§ 107](02-chapter.md#judex-107).
+
+**Kedy skorší rozsudok riešil rovnakú otázku.** Pri vrátení náhrady za zásah do osobnostných práv sťažovateľka namietala, že sa spoliehala na rozhodnutie 3Cdo/124/2002. Ústavný súd skúmal, v akej súvislosti naň neskoršie súdy odkazovali. Vo veci 5MCdo/17/2009 išlo o zrušenie deklaratórneho rozhodnutia. V náleze IV. ÚS 554/2012 išlo o všeobecnú povinnosť vrátiť bezdôvodne získaný prospech v spore o vlastníctvo. Ani jeden odkaz podľa ústavného súdu nedokladal ustálenú prax pre prípad, keď povinnosť zaplatiť vznikla až konštitutívnym rozsudkom. V tomto kontexte súd neprisvedčil ani námietke, že neskorší výklad sa nemohol uplatniť na skoršie právne vzťahy.
+
+*ÚS SR, uznesenie, 9. 4. 2025, I. ÚS 238/2025-19, [ECLI:SK:USSR:2025:1.US.238.2025.1](https://www.ustavnysud.sk/docDownload/ee33b83a-9e21-4f8a-939c-ab2e54d3b98d), body 33 až 40.*
+
+**Vymožené poistné.** Aj pri nútenom výkone treba overiť, za ktoré obdobie povinnosť skutočne trvala. V posudzovanej veci povinnosť platiť poistné skončila 15. júla 2010. Za obdobie od 16. júla 2010 do 31. decembra 2011 chýbal hmotnoprávny základ plnenia. Odkaz na zákaz navrátenia do predošlého stavu v exekučnom konaní preto nepostačoval na zamietnutie nároku. NS SR zrušil rozsudok odvolacieho súdu a vec mu vrátil na ďalšie konanie (uznesenie 4Cdo/88/2023 z 30. apríla 2025, [ECLI:SK:NSSR:2025:2319201002.1](https://obcan.justice.sk/content/public/item/8f73b832-09b1-4b6e-8554-633ac5d5a27a), body 18 až 25).
+
+**Výsledok po vrátení veci.** Krajský súd v Trnave zisťoval, komu jednotlivé platby skutočne pripadli. Žalovaná prijala priamo 53,79 eura a od exekútora ďalších 3 450,36 eura. Súd jej uložil zaplatiť žalobkyni 3 504,15 eura s úrokom z omeškania. Zamietnutie nároku proti žalovanej na ďalších 901,20 eura s príslušenstvom potvrdil. Táto suma predstavovala trovy exekúcie, ktoré exekútor žalovanej nepoukázal. Úbytok majetku žalobkyne teda sám osebe nepreukazoval, že sa žalovaná obohatila o celú vymoženú sumu (rozsudok 21Co/85/2025 z 18. februára 2026, [ECLI:SK:KSTT:2026:2319201002.4](https://obcan.justice.sk/content/public/item/440eb835-2977-431a-948e-b3842d4d3c81), výrok I, body 14 a 57 až 63). K splatnosti pozri [§ 563](04-chapter.md#judex-563).
+
+**Odmena exekútora.** O prípadnej povinnosti exekútora treba uvažovať osobitne. ÚS SR v inej veci rozlíšil výkon verejnej moci pri exekučných úkonoch od postavenia exekútora pri rozhodovaní o jeho odmene. Pri odmene koná vo vlastnom mene a na vlastný účet. V posudzovanej veci boli peniaze pripísané na účet exekútora a neskôr bolo zrušené rozhodnutie o povinnosti nahradiť trovy exekúcie. ÚS SR preto odmietol názor, že toto postavenie exekútora vylučuje jeho zodpovednosť za bezdôvodné obohatenie. Rozsudok krajského súdu zrušil a vec mu vrátil (nález II. ÚS 165/2012 z 13. februára 2013, body 38 až 41 a výrok 2).
+
+**Ktoré rozhodnutie bolo zrušené?** V ďalších veciach sa zrušenie týkalo samotného exekučného titulu až po vymožení plnenia a vrátení poverenia exekútorky. Za týchto okolností ÚS SR akceptoval záver, že jej nevzniklo bezdôvodné obohatenie prijatím trov. Pri posúdení nároku bolo podstatné, že nedošlo k zrušeniu rozhodnutia o povinnosti nahradiť trovy ako vo veci II. ÚS 165/2012. V druhom z uvedených prípadov mal právny dôvod plnenia oporu priamo v Exekučnom poriadku. Keďže súd akceptoval záver o neexistencii nároku, ďalšie posúdenie premlčania pokladal za nadbytočné. Obe sťažnosti odmietol (uznesenia II. ÚS 225/2017 zo 4. apríla 2017, [ECLI:SK:USSR:2017:2.US.225.2017.1](https://www.ustavnysud.sk/docDownload/bb66e747-dc32-4a8e-acec-cf3627657797), a IV. ÚS 482/2021 z 5. októbra 2021, [ECLI:SK:USSR:2022:4.US.482.2021.1](https://www.ustavnysud.sk/docDownload/878f25d3-eaec-476f-9e64-f8b9b41627ab), body 17 až 22).
+
+**Peniaze zložené pri dražbe.** Po neschválení príklepu exekútor nevrátil zložené prostriedky. Pri posudzovaní náhrady škody voči štátu ÚS SR vychádzal z toho, že exekútor tu vykonával verejnú moc. Poškodený nemusel najprv žiadať vydanie bezdôvodného obohatenia z osobného majetku exekútora. Čiastočné plnenie z dedičstva znížilo rozsah neuhradenej škody. ÚS SR odlíšil situáciu, keď prospech získala tretia osoba (nález III. ÚS 424/2023 z 25. januára 2024, [ECLI:SK:USSR:2024:3.US.424.2023.1](https://www.ustavnysud.sk/docDownload/161df8d0-a560-4f8d-84df-c5699fee5602), body 36 až 40). K následkom pre úroky pozri [§ 563](04-chapter.md#judex-563).
+
+**Právny dôvod platby prijatej ručiteľom.** Žalobca sa domáhal vydania sumy, ktorú dlžník vyplatil ručiteľovi. Súd porovnal prijatú sumu s tým, čo ručiteľ predtým zaplatil žalobcovi za dlžníka. Keďže dlžník uhradil len túto sumu na základe regresného nároku, obohatenie ručiteľa na úkor žalobcu sa nepreukázalo.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
+**Rozsah a hodnota užívania cudzieho pozemku.** Okresný súd po ohliadke a posúdení fotografií nezistil užívanie nad nesporných 13,02 m². Všeobecná informácia z realitného trhu nepreukazovala tvrdenú sadzbu. Súd prevzal z posudku pre konkrétnu parcelu ročnú hodnotu 0,65 eura za m² a za štyri roky priznal 33,85 eura (bod 44).
+
+*Okresný súd Žilina, rozsudok zo dňa 23. 11. 2016, [7C/295/2013](https://obcan.justice.sk/content/public/item/33d25184-061b-4b7d-a725-0e388f8858c6), ECLI:SK:OSZA:2016:5113230533.18.*
+
+**Nevydané prostriedky konkurznej podstaty.** Krajský súd v prvom stupni posúdil nevrátenie prostriedkov po výzve nového správcu ako ich bezdôvodné zadržiavanie. Popri povinnosti na vydanie podľa § 451 v spojení s § 8 vtedajšieho zákona o konkurze a vyrovnaní rozobral aj zodpovednosť za škodu podľa § 420. Ide o právne posúdenie súdu prvej inštancie.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
+**Obohatenie na oboch stranách.** Žalobca prijal práce a výdavky ocenené spolu na 3 844,24 €. Z vyplatených 7 426,14 € preto súd uložil vrátiť rozdiel 3 581,90 €. Pri zamietnutej časti sa výrok (2 698,78 €) líši od odôvodnenia (2 698,72 €). Súčet so sumou priznanou žalobcovi zodpovedá žalovaným 6 280,62 € iba pri údaji z odôvodnenia.
+
+*Okresný súd Trenčín, rozsudok zo dňa 3. 4. 2013, [36Cb/350/2008](https://obcan.justice.sk/content/public/item/99ffe537-9dcd-41e1-a38e-318814fb73ba), ECLI:SK:OSTN:2013:3108207905.15.*
+
+**Vrátenie plnenia po zrušení rozsudku.** Pri vzájomnej žalobe na vydanie zaplatenej sumy treba podľa krajského súdu preskúmať aj hmotnoprávny základ platby a jej výšku. Žalovaný ako vzájomný žalobca mal preukázať, v akom rozsahu tento základ chýbal. Krajský súd mu sumu priamo nepriznal (body 20.2 až 22).
+
+*Krajský súd v Košiciach, uznesenie zo dňa 31. 3. 2025, [3Cob/166/2023](https://obcan.justice.sk/content/public/item/21958895-c1b8-426f-bce4-963bf0bcd87f), ECLI:SK:KSKE:2025:8812214013.5.*
+
+**Voľba právnej kvalifikácie.** Dovolací súd žiadal podľa skutkového vymedzenia žaloby odôvodniť výber spôsobu nápravy. Vydanie bezdôvodného obohatenia uviedol medzi možnosťami popri náhrade škody a vylúčení vecí z exekúcie. Prednosť prvého nároku opísal ako jeden z názorov judikatúry.
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 9. 2012, [7MCdo/16/2011](https://obcan.justice.sk/content/public/item/8e09eeae-3d58-4d90-9d8d-999a44c50528), ECLI:SK:NSSR:2012:7706206559.1.*
+
+**Neskoršie riziko premlčania.** Krajský súd v bodoch 18 až 24 rozlíšil obranu proti súpisu a následnú možnosť uplatniť nárok po zistení ďalšieho osudu vecí. Riziko premlčania nároku na vydanie bezdôvodného obohatenia alebo náhradu škody podľa neho neodôvodňovalo zvolený postup proti štátu.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 21. 6. 2018, [3Co/100/2017](https://obcan.justice.sk/content/public/item/323d7cec-3609-482e-ac7f-f3231e3f03d0), ECLI:SK:KSKE:2018:7706206559.1.*
+
+**Staršie platby ako možný samostatný titul.** Po vylúčení pôžičky z marca 2014 krajský súd oddelene posudzoval tvrdené skoršie platby na dom žalovaného. Bezdôvodné obohatenie uviedol ako možnú kvalifikáciu na účely posúdenia námietky premlčania. Aj pri tomto predpoklade by žalobe nebolo možné vyhovieť (body 9 a 10).
+
+*Krajský súd v Nitre, rozsudok zo dňa 24. 10. 2018, [6Co/92/2018](https://obcan.justice.sk/content/public/item/2bc9cb8f-d61f-4516-852a-78b5d1456b01), ECLI:SK:KSNR:2018:4217201992.1.*
+
+**Kto sa obohatil pri vymáhaní pohľadávky.** Súd oddelil úver 522,14 eura od plnenia vymoženého nad rámec tejto pohľadávky. Za príjemcu prospechu 3 834,18 eura označil oprávnenú spoločnosť. Exekútor prijímal plnenia v jej prospech. Trovy zaplatené exekútorovi súd posudzoval osobitne ako škodu.
+
+*Okresný súd Žilina, rozsudok zo dňa 22. 9. 2014, [17C/284/2013](https://obcan.justice.sk/content/public/item/5f3696bd-c39b-4d0c-933b-a64b74ed479f), ECLI:SK:OSZA:2014:5113223153.2.*
 
 ### § 454
 
