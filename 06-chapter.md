@@ -58,6 +58,26 @@ Ustanovením § 657 sa otvára Piata hlava upravujúca zmluvu o pôžičke, ktor
 - *NS SR* [4Cdo/21/2022](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-21-2022.md)
   > „Právny vzťah medzi žalobcom a žalovaným nie je možné podriadiť pod ustanovenie § 657 OZ (Zmluva o pôžičke), tak ako sa mylne domnieva dovolateľ, a to pre absenciu preukázania skutočnosti, že dlžník/žalovaný sa zaviazal peniaze vrátiť po uplynutí dohodnutej doby.“
 
+**Podpísaná zmluva, zabezpečovacia zmenka a odovzdanie peňazí.** V spore o zaplatenie zo zmenky bolo nesporné, že strany podpísali zmluvu o pôžičke aj dohodu o zabezpečení pohľadávky vlastnou blankozmenkou. Žalovaný však už v odpore poprel, že peniaze dostal on alebo tretia osoba určená v zmluve. Krajský súd v Trenčíne vysvetlil, že na vznik pôžičky bolo potrebné aj skutočné odovzdanie peňazí. Žalobca ho nepreukázal. Keďže v tomto spore medzi účastníkmi pôžičky bolo potrebné preskúmať aj vznik zabezpečenej pohľadávky, odvolací súd potvrdil zamietnutie žaloby.
+
+*Krajský súd v Trenčíne, rozsudok z 22. marca 2023, [8CoZm/3/2022](https://obcan.justice.sk/content/public/item/7a065b52-6e1b-4ab6-b126-8c9208551a45), ECLI:SK:KSTN:2023:3118210488.1, výrok I a body 1.1, 28 až 32 a 35.*
+
+**Dôkaz o odovzdaní pôžičky.** Správca spochybnil, či spoločnosť peniaze skutočne prevzala. Okresný súd v bode 40 hodnotil spolu výsluchy, listiny s podpismi vtedajšieho konateľa aj uznanie záväzku. Na tomto základe považoval odovzdanie hotovosti pri oboch pôžičkách za preukázané.
+
+*Okresný súd Prešov, rozsudok zo dňa 16. 10. 2018, [2Cbi/10/2017](https://obcan.justice.sk/content/public/item/39a0763b-1df3-4b4b-b238-e8b55669de1a), ECLI:SK:OSPO:2018:8117211578.5.*
+
+**Pôžička a uznanie v ten istý deň.** Dovolateľ vychádzal z toho, že dlh mohol vzniknúť až nesplnením povinnosti. V bodoch 45 až 47 najvyšší súd pri posúdení namietaného odklonu spojil vznik dlhu s uzavretím zmluvy a odovzdaním peňazí. Dátum splatnosti preto neposúval vznik záväzku.
+
+*Najvyšší súd SR, uznesenie zo dňa 29. 10. 2020, [4Obdo/92/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125158), ECLI:SK:NSSR:2020:8117211578.1.*
+
+**Staršie platby a neskoršia listina.** Žalobkyňa tvrdila, že peniaze poskytovala už v rokoch 2010 až 2013. Listina z 13. marca 2014 však počítala s budúcim poskytnutím 27 000 eur. Okresný súd zdôraznil, že podľa tejto dohody k odovzdaniu peňazí nedošlo, čo nepopierala ani žalobkyňa. Z listiny preto nevyvodil vznik uplatneného záväzku z pôžičky (body 12 a 13).
+
+*Okresný súd Komárno, rozsudok zo dňa 9. 11. 2017, [16C/10/2017](https://obcan.justice.sk/content/public/item/d278a824-c8a9-4668-b9cc-6c35c0787f26), ECLI:SK:OSKN:2017:4217201992.5.*
+
+**Peniaze na rekonštrukciu pred podpisom zmluvy.** Krajský súd rozlíšil tvrdené príspevky na rekonštrukciu domu v rokoch 2010 až 2013 a plnenie podľa písomnej zmluvy z marca 2014. Pri jej uzavretí žalobkyňa sumu 27 000 eur neodovzdala. Súd preto potvrdil záver o chýbajúcom predpoklade vzniku pôžičky a osobitne preveril možnosť uznania dlhu (body 7 až 9).
+
+*Krajský súd v Nitre, rozsudok zo dňa 24. 10. 2018, [6Co/92/2018](https://obcan.justice.sk/content/public/item/2bc9cb8f-d61f-4516-852a-78b5d1456b01), ECLI:SK:KSNR:2018:4217201992.1.*
+
 ### § 658
 
 **Doslovné znenie:**
@@ -65,6 +85,14 @@ Ustanovením § 657 sa otvára Piata hlava upravujúca zmluvu o pôžičke, ktor
 > (2) Pri nepeňažnej pôžičke možno dojednať namiesto úrokov plnenie primeraného väčšieho množstva alebo vecí lepšej akosti, spravidla toho istého druhu.
 
 Ustanovenie upravuje odplatnosť pôžičky, ktorá však nie je jej obligatórnym znakom – pôžička môže byť dojednaná aj ako bezúročná (bezodplatná). Odsek 1 pripúšťa pri peňažnej pôžičke dohodu o úrokoch ako o odmene veriteľa za dočasné poskytnutie peňažných prostriedkov dlžníkovi, pričom výška úrokov podlieha všeobecným korektívom občianskeho práva, najmä zákazu dojednania v rozpore s dobrými mravmi (lichva) a princípu primeranosti. Odsek 2 rieši analogickú situáciu pri nepeňažnej pôžičke, kde namiesto úrokov možno dojednať plnenie primerane väčšieho množstva vecí alebo vecí lepšej akosti, spravidla toho istého druhu, ako boli požičané – ide o naturálny ekvivalent úroku, ktorý zodpovedá povahe nepeňažného plnenia (napríklad vrátenie väčšieho množstva obilia alebo obilia vyššej kvality, ako bolo pôvodne požičané). Obe ustanovenia majú dispozitívnu povahu a uplatnia sa len v prípade výslovnej dohody strán; ak dohoda o úrokoch alebo o naturálnom ekvivalente chýba, pôžička sa považuje za bezúročnú, čo je v súlade so všeobecnou zásadou, že odplatnosť záväzku sa v občianskom práve nepredpokladá automaticky, na rozdiel od obchodnoprávnych vzťahov medzi podnikateľmi, kde platí opačná domnienka odplatnosti.
+
+**Odsek 1. Dokedy patrí veriteľovi dohodnutý úrok?** Najvyšší súd odlíšil pôžičku od spotrebiteľského úveru po predčasnom zosplatnení. Pri posudzovanej pôžičke pripustil aj dohodu o úročení až do skutočného vrátenia istiny. Možnosť súbežného uplatnenia zmluvného úroku a úroku z omeškania sama osebe neurčuje, ako dlho trvá nárok na zmluvný úrok. Najvyšší súd vyžadoval posúdiť podľa obsahu zmluvy o pôžičke tak výšku úroku, ako aj dohodnutú dobu úročenia. Keďže nižšie súdy druhú otázku zo zmluvy neposúdili, v dotknutom rozsahu ich rozhodnutia zrušil a vec vrátil na ďalšie konanie.
+
+*NS SR, uznesenie z 14. decembra 2023, [5Cdo/13/2023](https://obcan.justice.sk/content/public/item/13b58a70-95c5-4aac-b728-664a40a53cea), ECLI:SK:NSSR:2023:6118294623.1, výrok a body 9 až 13.*
+
+Ústavný súd pri odmietnutí sťažnosti proti tomuto uzneseniu vysvetlil, že posúdenie trvania nároku na zmluvný úrok bolo právnou otázkou. Najvyšší súd tým nanovo nehodnotil skutkové zistenia.
+
+*ÚS SR, uznesenie z 27. augusta 2024, [IV. ÚS 386/2024-11](https://www.ustavnysud.sk/docDownload/165afa2c-7634-44df-8c7e-e25715c23a9b), ECLI:SK:USSR:2024:4.US.386.2024.1, výrok a body 6 a 18 až 21.*
 
 ### § 659
 
@@ -102,6 +130,10 @@ Odsek 1 stanovuje dvojitý časový rámec pre vrátenie vypožičanej veci – 
 > Nájomnou zmluvou prenajímateľ prenecháva za odplatu nájomcovi vec, aby ju dočasne (v dojednanej dobe) užíval alebo z nej bral aj úžitky.
 
 Ustanovením § 663 sa otvára Siedma hlava upravujúca nájomnú zmluvu, jeden z najvýznamnejších a v praxi najčastejšie používaných zmluvných typov občianskeho práva. Definičnými znakmi nájmu sú odplatnosť (na rozdiel od bezodplatnej výpožičky), dočasnosť užívania viazaná na dojednanú dobu (na rozdiel od trvalého prevodu vlastníctva pri kúpe) a zachovanie vlastníckeho práva prenajímateľa počas celej doby trvania nájmu, pričom nájomcovi vzniká len obligačné (relatívne) užívacie právo, hoci s určitými prvkami vecnoprávnej ochrany (napríklad pri zmene vlastníka podľa § 680 ods. 2). Predmetom nájmu môže byť tak hnuteľná, ako aj nehnuteľná vec, pričom zákonná úprava obsahuje jednak všeobecné ustanovenia platné pre všetky druhy nájmu (Prvý oddiel), jednak osobitné ustanovenia pre nájom bytu, nájom obytných miestností a podnikateľský nájom hnuteľných vecí. Slovné spojenie „alebo z nej bral aj úžitky" naznačuje, že predmetom nájmu môže byť aj vec plodonosná (napríklad poľnohospodársky pozemok), z ktorej nájomca popri užívaní čerpá aj prirodzené alebo civilné plody; táto formulácia zbližuje nájomnú zmluvu s inštitútom pachtu známym v niektorých iných právnych poriadkoch, hoci slovenské právo samostatný pachtový typ v tomto období systematicky neupravuje. Vo vzťahu k Obchodnému zákonníku sa všeobecná úprava nájmu v Občianskom zákonníku uplatňuje subsidiárne aj na nájomné vzťahy medzi podnikateľmi, s výnimkou osobitne upraveného nájmu a podnájmu nebytových priestorov, ktorý rieši samostatný zákon (§ 720).
+
+**Odplata za prenechanie nebytového priestoru.** Nájomca priestor prenechal podnájomcovi do užívania za 200 eur mesačne vrátane DPH. Podnájomca zaplatil iba za september. Pri nespornom skončení vzťahu k 31. decembru 2013 súd priznal 600 eur za zostávajúce tri mesiace. Podnájomnú zmluvu posudzoval aj podľa zákona č. 116/1990 Zb.
+
+*Okresný súd Trenčín, rozsudok zo dňa 12. 5. 2016, [37Cb/335/2015](https://obcan.justice.sk/content/public/item/c89f3e19-c83e-4430-a1e2-27f216b9a6b9), ECLI:SK:OSTN:2016:3115218020.5.*
 
 ### § 664
 
@@ -201,6 +233,10 @@ Ustanovenie stanovuje procesné a časové podmienky uplatnenia práv na odpuste
 
 Ustanovením § 676 sa otvára Tretí oddiel upravujúci skončenie nájmu. Odsek 1 stanovuje základné pravidlo, že nájom dojednaný na určitú dobu sa skončí bez ďalšieho automaticky uplynutím tejto doby, ibaže sa strany dohodnú inak – toto pravidlo je dispozitívne v tom zmysle, že strany môžu dobu trvania nájmu predĺžiť dohodou aj po jej pôvodnom uplynutí. Odsek 2 zavádza dôležitý inštitút tzv. tichej (konkludentnej) obnovy nájmu – ak nájomca po skončení doby nájmu naďalej fakticky užíva vec a prenajímateľ proti tomu v tridsaťdňovej lehote nepodá na súde návrh na vydanie veci alebo vypratanie nehnuteľnosti, nájomná zmluva sa považuje za obnovenú za pôvodných podmienok, pričom dĺžka obnovenia sa odvíja od pôvodnej doby nájmu (pri nájme dlhšom ako rok sa obnovuje vždy len na rok, pri kratšom nájme na túto pôvodnú kratšiu dobu) – ide o právnu domnienku chrániacu status quo a predchádzajúcu potrebe opätovného uzatvárania zmluvy, pokiaľ ani jedna strana neprejaví aktívny nesúhlas s pokračovaním vzťahu, pričom relevantným prejavom nesúhlasu prenajímateľa je práve podanie súdneho návrhu, nie len mimosúdna výzva.
 
+**Kedy zostala otázka obnovenia otvorená.** Okresný súd uviedol pravidlá skončenia a obnovenia nájmu, ale pre nedostatok naliehavého právneho záujmu ďalej neskúmal, či sa nájom obnovil alebo sa pozemok užíval bez právneho dôvodu. Túto otázku ponechal na predbežné posúdenie v konaní o konkrétnom plnení (body 30, 31 a 42).
+
+*Okresný súd Malacky, rozsudok zo dňa 21. 6. 2017, [4C/199/2014](https://obcan.justice.sk/content/public/item/78c5ee5d-3de8-4188-89f4-51d5df42e0dd), ECLI:SK:OSMA:2017:1614213408.7.*
+
 ### § 677
 
 **Doslovné znenie:**
@@ -233,6 +269,10 @@ Odsek 1 priznáva nájomcovi mimoriadne právo kedykoľvek odstúpiť od nájomn
 > (3) Ak dôjde ku zmene vlastníctva k nehnuteľnej veci, môže z tohto dôvodu vypovedať nájomnú zmluvu iba nájomca, a to aj vtedy, ak bola zmluva uzavretá na dobu určitú; výpoveď však musí podať v najbližšom výpovednom období, pokiaľ je zákonom alebo dohodou ustanovené. Pri zmene vlastníctva k hnuteľnej veci môže zmluvu vypovedať aj nadobúdateľ.
 
 Odsek 1 stanovuje samozrejmé pravidlo, že fyzickým zničením predmetu nájmu zaniká aj samotná nájomná zmluva, keďže bez existencie predmetu nájmu stráca zmluva svoj vecný podklad a jej ďalšie trvanie je objektívne nemožné. Odsek 2 upravuje dôsledky zmeny vlastníctva k prenajatej veci počas trvania nájmu podľa zásady „kúpa neruší nájom" (emptio non tollit locatum) – nadobúdateľ vstupuje priamo zo zákona do právneho postavenia pôvodného prenajímateľa so všetkými právami a povinnosťami z nájomnej zmluvy, čo chráni nájomcu pred stratou užívacieho práva v dôsledku prevodu vlastníctva; nájomca sa zároveň zbavuje záväzkov voči pôvodnému vlastníkovi (napríklad povinnosti platiť jemu nájomné) od okamihu, keď mu bola zmena vlastníctva oznámená alebo nadobúdateľom preukázaná, čo ho chráni pred rizikom dvojitého plnenia. Odsek 3 priznáva pri zmene vlastníctva nehnuteľnosti osobitné mimoriadne výpovedné právo výlučne nájomcovi (aj pri nájme na dobu určitú), ktoré musí uplatniť v najbližšom výpovednom období, kým pri hnuteľných veciach môže zmluvu vypovedať symetricky aj nadobúdateľ – táto asymetria odráža odlišnú povahu vzťahu k nehnuteľnosti, kde je nájomca v silnejšej pozícii typicky viazanej na miesto bývania či podnikania.
+
+**Určenie vlastníctva a zmena vlastníka.** Ústavný súd vysvetlil, že vyhovujúci určovací rozsudok potvrdzuje už existujúce vlastníctvo. Ani následné zosúladenie zápisu v registri samo neznamená prevod alebo prechod práva. Odkaz na ods. 2 a 3 preto nestačil na vylúčenie právneho záujmu nájomcu na výsledku sporu (body 25 a 29 až 30).
+
+*Ústavný súd SR, nález zo dňa 29. 3. 2023, [III. ÚS 35/2023](https://www.ustavnysud.sk/docDownload/f6011cb7-d322-417a-91c4-8d019c83ea0d).*
 
 ### § 681
 
@@ -288,6 +328,14 @@ Odsek 1 stanovuje obligatórne obsahové náležitosti nájomnej zmluvy o nájme
 > (3) Práva a povinnosti nájomcu - člena družstva - pokiaľ ide o vykonávanie drobných opráv v byte a pokiaľ ide o úhradu nákladov spojených s bežnou údržbou bytu, upravujú stanovy družstva.
 
 Ustanovenie sa nachádza pod nadpisom „Práva a povinnosti z nájmu bytu" a upravuje rozdelenie zodpovednosti za technický stav bytu medzi prenajímateľa a nájomcu. Odsek 1 ukladá prenajímateľovi základnú povinnosť odovzdať byt v stave spôsobilom na riadne užívanie a zabezpečiť nájomcovi plný a nerušený výkon práv súvisiacich s bývaním, čo je špecifikáciou všeobecnej povinnosti prenajímateľa podľa § 664 prispôsobená osobitnému významu bývania ako uspokojovania základnej životnej potreby. Odsek 2 zavádza dispozitívne pravidlo prenášajúce zodpovednosť za drobné opravy v byte súvisiace s jeho užívaním a za bežnú údržbu na nájomcu, pričom konkrétny obsah pojmov „drobné opravy" a „bežná údržba" (typicky opravy menšieho rozsahu a hodnoty, ktoré nájomca vykonáva v rámci obvyklého užívania bytu) upravuje osobitný vykonávací predpis – toto rozdelenie zodpovedá logike, že prenajímateľ znáša väčšie, investičné opravy a údržbu (§ 664), kým bežnú prevádzkovú starostlivosť o byt znáša nájomca ako jeho každodenný užívateľ. Odsek 3 rieši osobitosti pri družstevných bytoch, kde otázky drobných opráv a bežnej údržby upravujú prednostne stanovy bytového družstva, čo zohľadňuje špecifický členský vzťah nájomcu k družstvu ako vlastníkovi bytu.
+
+**Kto bol povinný odovzdať spôsobilý byt.** Okresný súd odlíšil postavenie oboch žalovaných. Druhý žalovaný podľa nájomnej zmluvy nebol prenajímateľom, preto mu súd nepripísal porušenie povinnosti pri odovzdaní bytu. Pri prenajímateľke nepovažoval za preukázané odovzdanie nespôsobilého zariadenia ani príčinnú súvislosť s úrazom (body 53 až 55 a 62 až 63).
+
+*Okresný súd Prešov, rozsudok zo dňa 26. 10. 2016, [29C/238/2013](https://obcan.justice.sk/content/public/item/81ac2409-9186-4ddd-a9c1-e3e92a484c77), ECLI:SK:OSPO:2016:8113226282.13.*
+
+**Rozdielne poruchy kombinovaného sporáka.** Odvolací súd odlíšil priznanú poruchu mriežky elektrickej rúry od tvrdených porúch plynových horákov. Zohľadnil výpoveď predchádzajúceho nájomcu a zistenia revízneho technika. Odovzdanie bytu so sporákom nespôsobilým na riadne užívanie nepovažoval za preukázané (bod 7).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 11. 2017, [12Co/10/2017](https://obcan.justice.sk/content/public/item/274f913b-8cff-4841-9bd7-9b7c02d61060), ECLI:SK:KSPO:2017:8113226282.1.*
 
 ### § 688
 
@@ -627,6 +675,10 @@ Odsek 1 rieši dôsledky omeškania nájomcu s vrátením prenajatej hnuteľnej 
 > Príkaznou zmluvou sa zaväzuje príkazník, že pre príkazcu obstará nejakú vec alebo vykoná inú činnosť.
 
 Ustanovením § 724 sa otvára Ôsma hlava upravujúca príkaznú zmluvu (Prvý oddiel – Všeobecné ustanovenia), ktorá patrí medzi tzv. zmluvy príkazného typu zamerané na obstaranie záležitosti alebo vykonanie činnosti v záujme druhej osoby. Definičným znakom príkaznej zmluvy je záväzok príkazníka obstarať pre príkazcu buď nejakú vec (napríklad zariadiť kúpu alebo predaj), alebo vykonať inú činnosť (napríklad právne alebo faktické úkony v mene alebo v záujme príkazcu), pričom ide o zmluvný typ s typicky dôverovým (fiduciárnym) charakterom, kde príkazník koná v prospech a podľa pokynov príkazcu. Vo vzťahu k Obchodnému zákonníku predstavuje príkazná zmluva všeobecný občianskoprávny základ, od ktorého sa odvíja rad osobitných obchodnoprávnych zmluvných typov s podobnou funkciou, najmä mandátna zmluva podľa § 566 a nasl. Obchodného zákonníka (uplatňovaná medzi podnikateľmi pri obstarávaní záležitosti súvisiacej s podnikateľskou činnosťou), komisionárska zmluva a zasielateľská zmluva – tieto obchodnoprávne typy sa od občianskoprávnej príkaznej zmluvy odlišujú najmä prísnejším, spravidla odplatným charakterom zodpovedajúcim profesionálnej povahe obstarávateľskej činnosti v podnikateľskom prostredí.
+
+**Obstaranie povolenia popri účtovníctve.** Prvky príkazu videl súd pri obstarávaní povolenia na nakladanie s odpadom a pri zriadení skladu. Strany však nepreukázali, ktoré práce dohoda zahŕňala a za ktoré sa malo platiť. Za týchto okolností súd neposúdil celý vzťah ako príkaznú zmluvu.
+
+*Okresný súd Trenčín, rozsudok zo dňa 3. 4. 2013, [36Cb/350/2008](https://obcan.justice.sk/content/public/item/99ffe537-9dcd-41e1-a38e-318814fb73ba), ECLI:SK:OSTN:2013:3108207905.15.*
 
 ### § 725
 

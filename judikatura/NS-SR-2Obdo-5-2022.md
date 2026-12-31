@@ -6,7 +6,7 @@
 | Spisová značka | 2Obdo/5/2022 |
 | ECLI | ECLI:SK:NSSR:2023:7116226313.1 |
 | Dátum rozhodnutia | 28. 2. 2023 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7) |
 
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)

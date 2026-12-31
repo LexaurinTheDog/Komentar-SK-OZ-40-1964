@@ -9,6 +9,8 @@
 | Forma | rozsudok |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/7e4/638627.c4aa25.pdf) |
 
+**Rozsudok bol zrušený.** Ústavný súd SR nálezom IV. ÚS 62/2022 z 26. mája 2022 (ECLI:SK:USSR:2022:4.US.62.2022.2, výrok 2, body 40 až 45) vec vrátil najvyššiemu súdu. Všeobecná úvaha o strete záujmov nedala odpoveď na konkrétnu námietku. Splnomocnenec rozhodoval za jediného spoločníka pri výkone pôsobnosti valného zhromaždenia a následne uzavrel sám so sebou zmluvu, ktorou na seba bezodplatne previedol obchodný podiel. Najvyšší súd mal vysvetliť aj význam týchto okolností pre posúdenie obmedzenia práv spoločníka podľa § 131 ods. 2 Obchodného zákonníka. Z nálezu nemožno vyvodiť, že ústavný súd sám rozhodol o neplatnosti napadnutého rozhodnutia spoločníka.
+
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)
 
 **K § 22:**

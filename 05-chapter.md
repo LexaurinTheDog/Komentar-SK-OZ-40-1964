@@ -90,6 +90,14 @@ Ustanovením § 580 sa otvára oddiel upravujúci započítanie (kompenzáciu) a
   > „K zániku záväzku započítaním nedochádza automaticky, keď sa pohľadávky stretli, ale na základe jednostranného právneho úkonu (compensatio necessaria) alebo dvojstranného právneho úkonu dohody (compensatio voluntaria). Ku kompenzácii podľa § 580 Občianskeho zákonníka je potrebné, aby jeden z účastníkov urobil prejav k započítaniu adresovaný druhému účastníkovi. Forma pre tento právny úkon nie je predpísaná, stačí ústny prejav. Ide o jednostranný právny úkon, pre platnosť ktorého sa vyžadujú náležitosti v zmysle § 34 a nasl. Občianskeho zákonníka. Z jeho obsahu musí byť zrejmé najmä to, ktorá pohľadávka sa uplatňuje na započítanie, v akej výške, proti ktorej pohľadávke veriteľa, prípadne proti ktorým z viacerých pohľadávok. Započítací prejav je možné urobiť po tom, čo sa pohľadávky stretli, teda od okamihu splatnosti tej pohľadávky, ktorá sa stala splatnou neskôr. Započítací prejav, aj keď bol urobený až po splatnosti oboch pohľadávok, má účinky spätne k okamihu stretu pohľadávok (ex tunc).“
   *Poznámka:* Vec sa týkala záväzkového vzťahu medzi podnikateľmi, v ktorom sa § 580 a 581 OZ uplatnili spolu s § 358 až 364 Obchodného zákonníka.
 
+**Zohľadnenie zaplatených preddavkov.** V bode 38 súd rozlíšil úhradu časti ceny vopred a započítanie vzájomných pohľadávok. Zmluva určila, ako už zaplatené sumy pokryjú kúpnu cenu. V tomto dojednaní súd nevidel započítanie podľa § 580.
+
+*Krajský súd v Žiline, rozsudok zo dňa 30. 4. 2020, [14CoKR/10/2019](https://obcan.justice.sk/content/public/item/738a87fa-f516-4b2d-909b-4e89fb4eea0d), ECLI:SK:KSZA:2020:5114208482.3.*
+
+**Už zaplatená pohľadávka.** V čase podania obrany žalovaný pôvodnú pohľadávku uhradil. Podľa krajského súdu preto jeho požiadavke na vrátenie plnenia chýbala existujúca protipohľadávka na započítanie. Podanie sa malo prejednať ako vzájomná žaloba (body 20.1 a 20.2).
+
+*Krajský súd v Košiciach, uznesenie zo dňa 31. 3. 2025, [3Cob/166/2023](https://obcan.justice.sk/content/public/item/21958895-c1b8-426f-bce4-963bf0bcd87f), ECLI:SK:KSKE:2025:8812214013.5.*
+
 ### § 581
 
 **Doslovné znenie:**
@@ -171,12 +179,20 @@ Ustanovením § 588 sa otvára Druhá hlava Ôsmej časti Občianskeho zákonní
   >
   > „Peňažný záväzok kupujúceho zaplatiť za predmet kúpy dohodnutú cenu možno splniť zaplatením kúpnej ceny v hotovosti alebo aj bezhotovostne. … Pokiaľ má byť kúpna cena zaplatená prevodom na účet, kupujúci poukáže peňažné prostriedky peňažnému ústavu a k splneniu peňažného dlhu dôjde ich pripísaním peňažným ústavom na dohodnutý účet (§ 567 ods. 2 Občianskeho zákonníka).“
 
+**Dohoda o cene a jej výška.** Súd považoval dohodu o cene za nevyhnutnú náležitosť kúpy. Pri prevode podielu za 1 € odlíšil existenciu dohody od ekonomickej primeranosti plnení. Dohodnutá cena sa v tomto prípade nemusela rovnať trhovej (body 15 až 17.3).
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 6. 2019, [3Cdo/244/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130434), ECLI:SK:NSSR:2019:3716201455.1.*
+
 ### § 589
 
 **Doslovné znenie:**
 > Cenu treba dojednať v súlade so všeobecne záväznými právnymi predpismi, inak je zmluva neplatná podľa § 40a.
 
 Ustanovenie stanovuje požiadavku súladu dojednanej kúpnej ceny so všeobecne záväznými právnymi predpismi, čo sa týka najmä prípadov, keď osobitné predpisy regulujú cenotvorbu pri určitých druhoch tovarov alebo služieb (napríklad regulované ceny energií, liekov alebo iných tovarov podliehajúcich cenovej regulácii podľa zákona o cenách). Ak by cena bola dojednaná v rozpore s takouto kogentnou cenovou reguláciou, zmluva by bola postihnutá neplatnosťou, avšak zákon výslovne odkazuje na režim § 40a, ktorý upravuje tzv. relatívnu neplatnosť – neplatnosti sa teda môže dovolať len osoba, na ktorej ochranu je príslušné ustanovenie určené, a ak sa jej v primeranej lehote nedovolá, zmluva zostáva platná napriek rozporu s cenovým predpisom. Táto konštrukcia zohľadňuje, že cenová regulácia má chrániť predovšetkým spotrebiteľa alebo inú slabšiu stranu pred neprimeranou cenou, a preto nie je namieste automatická (absolútna) neplatnosť, ktorá by mohla byť v konkrétnom prípade na škodu práve chránenej strany, ak by napríklad chcela na zmluve i napriek formálnemu rozporu s cenovým predpisom trvať.
+
+**Pôsobnosť cenového predpisu.** Súd skúmal, či sa na konkrétnu zmluvu vzťahuje zákon o cenách. Keďže takú pôsobnosť nezistil, pripustil aj výraznú odchýlku od obvyklej ceny. Otázku dobrých mravov skúmal osobitne (body 16 až 18.3).
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 6. 2019, [3Cdo/244/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130434), ECLI:SK:NSSR:2019:3716201455.1.*
 
 ### § 590
 
@@ -271,6 +287,7 @@ Ustanovenie rozlišuje dve kvalitatívne odlišné formy predkupného práva. Od
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [3Cdo/48/2024](https://obcan.justice.sk/content/public/item/9728b5c1-e422-4355-97ef-8e4eeae33a4b) — 29. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-48-2024.md)
+  **Zrušené uznesenie.** Ústavný súd SR nálezom III. ÚS 156/2026 z 1. júla 2026 (výrok 2, body 10 až 14) uznesenie zrušil a vec vrátil najvyššiemu súdu. Dovolací súd odmietol ako skutkovú otázku, či výrok o neplatnosti zámennej zmluvy musí označiť aj prevedené podiely druhej zmluvnej strany. Podľa ústavného súdu išlo o právnu otázku. Pri posúdení naliehavého právneho záujmu ústavný súd porušenie práv nezistil.
   > „Výber právneho prostriedku oprávneného vlastníka smerujúceho k náprave dôsledkov porušenia jeho predkupného práva je plne v jeho autonómii. Aj napriek tomu, že oprávnený spoluvlastník má možnosť výberu z uvedených právnych možností, ich kumulácia je vylúčená (rozhodnutie najvyššieho súdu sp. zn. 2Cdo/91/2008). V prípade rôznych súdnych žalôb musí súd vždy uprednostniť riešenie neplatnosti právneho úkonu, s ktorým expressis verbis počíta aj samotný zákonodarca v § 40a Občianskeho zákonníka.“
   *Poznámka:* Pasáž sa týka porušenia zákonného predkupného práva podielových spoluvlastníkov (§ 140 OZ).
 - *NS SR* [7Cdo/178/2023](https://obcan.justice.sk/content/public/item/8ada0393-965f-4a7c-8428-d7bdd883a1d8) — 28. 8. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-178-2023.md)
@@ -549,6 +566,10 @@ Ustanovenie § 626 uzatvára oddiel o spotrebiteľskej kúpnej zmluve úpravou s
 
 Ustanovením § 628 sa otvára Tretia hlava Ôsmej časti Občianskeho zákonníka venovaná darovacej zmluve. Odsek 1 podáva legálnu definíciu darovacej zmluvy ako bezodplatného (bezplatného) dvojstranného právneho úkonu, ktorý si vyžaduje prejav vôle oboch strán – darcu, ktorý niečo bezplatne prenecháva alebo sľubuje, a obdarovaného, ktorý dar alebo sľub daru prijíma; darovanie tak nie je jednostranným aktom, hoci sa v bežnej reči tak môže javiť, keďže odmietnutie prijatia daru zo strany obdarovaného zmluvu nezaloží. Základným znakom, ktorý darovaciu zmluvu odlišuje od odplatných zmluvných typov (najmä kúpnej zmluvy), je absencia akejkoľvek protihodnoty zo strany obdarovaného. Odsek 2 stanovuje formálne požiadavky na platnosť zmluvy diferencované podľa predmetu darovania a spôsobu jeho poskytnutia – pri nehnuteľnostiach je písomná forma vyžadovaná vždy (v súlade so všeobecnou zásadou formy prevodov vlastníctva k nehnuteľnostiam), pri hnuteľných veciach je písomná forma potrebná len vtedy, ak k daru nedôjde súčasne s odovzdaním a prevzatím veci (tzv. reálna zmluva pri okamžitom darovaní hnuteľnej veci písomnú formu nevyžaduje, keďže samotné odovzdanie a prevzatie postačujúco preukazuje existenciu a obsah zmluvy). Odsek 3 zakotvuje absolútny zákaz tzv. darovania pre prípad smrti (donatio mortis causa) – zmluva, podľa ktorej by malo byť plnené až po smrti darcu, je neplatná, pretože takéto usporiadanie by obchádzalo kogentné dedičské právo a jeho formálne požiadavky na platnosť závetu; majetkové dispozície pre prípad smrti musia byť realizované výlučne prostredníctvom dedičského práva, nie prostredníctvom darovacej zmluvy.
 
+**Bezodplatnosť prevodu v trestnej veci.** Pri posudzovaní poškodzovania veriteľa najvyšší súd vychádzal z povahy darovania ako bezodplatného prevodu. V danom prípade z majetku dlžníčky odišli nehnuteľnosti bez primeranej protihodnoty od obdarovanej alebo inej osoby.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Tdo/54/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128723), ECLI:SK:NSSR:2019:1117010150.1.*
+
 ### § 629
 
 **Doslovné znenie:**
@@ -571,6 +592,20 @@ Ustanovenie zavádza inštitút odvolania daru pre nevďak, ktorý predstavuje v
   > „O také správanie ide spravidla v prípade porušenia dobrých mravov spôsobom vyznačujúcim sa značnou intenzitou alebo sústavnosťou (opakovanosťou), pričom jeho vonkajším prejavom môžu byť fyzické násilie, hrubé urážky, neposkytnutie potrebnej pomoci, hrubý nezáujem a pod.“
   >
   > „V súlade s § 630 Občianskeho zákonníka možno za právne relevantné považovať len také správanie sa obdarovaného, ktoré sa objektívne prejavilo. Pritom nie je rozhodujúci subjektívny pocit a úsudok darcu (R 61/1997).“
+
+**Prevod spoločného majetku bez súhlasu darcu.** Pri návrhu na vrátenie daru treba rozlíšiť dve otázky. Chýbajúci súhlas druhého manžela môže byť dôvodom relatívnej neplatnosti prevodu. Sám však ešte nepreukazuje, že sa obdarovaný voči darcovi zachoval spôsobom, ktorý hrubo porušuje dobré mravy. Najvyšší súd zrušil oba rozsudky. Súdy mali zistiť aj to, čo obdarovaného k prevodu viedlo.
+
+*NS SR, uznesenie z 26. augusta 2020, [8Cdo/288/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125517), ECLI:SK:NSSR:2020:8116220162.1, výrok a body 41 až 43.*
+
+**Význam motívu v konkrétnom spore.** Po doplnení dokazovania súdy neprijali tvrdenie, že žalovaný chcel žalobkyňu ukrátiť o spoločný majetok. Prihliadli na jeho presvedčenie, že vzhľadom na spôsob financovania kúpy nakladal s vlastným majetkom. Okresný súd pripustil, že konanie mohlo odporovať dobrým mravom, no nezistil intenzitu potrebnú na vrátenie daru. Žalobu zamietol a krajský súd rozsudok potvrdil.
+
+*Okresný súd Prešov, rozsudok z 7. júla 2021, [14C/89/2020](https://obcan.justice.sk/content/public/item/1663dc9e-a4a6-4941-885b-0e162ab9e28b), ECLI:SK:OSPO:2021:8120211271.2, výrok I a body 10 až 13.*
+
+*Krajský súd Prešov, rozsudok z 30. júna 2022, [8Co/42/2021](https://obcan.justice.sk/content/public/item/df1eed61-c3e5-4b3c-b5d2-4dd239ec988d), ECLI:SK:KSPO:2022:8120211271.1, výrok a body 28 až 33.*
+
+Pri ďalšom preskúmaní najvyšší súd overil, že súdy sa motívom prevodu zaoberali. Právna otázka položená v dovolaní nevychádzala zo zistení, na ktorých závisel výsledok sporu. Dovolanie žalobkyne odmietol.
+
+*NS SR, uznesenie z 30. apríla 2024, [7Cdo/241/2022](https://obcan.justice.sk/content/public/item/3ec99552-e996-470b-b291-9d06190c7a1b), ECLI:SK:NSSR:2024:8120211271.1, výrok a body 28 až 30, 41, 42 a 47.*
 
 ### § 631
 

@@ -61,6 +61,52 @@ Ustanovenie § 53 je jadrom slovenskej civilnoprávnej ochrany spotrebiteľa pre
 - *NS SR* [6Cdo/153/2024](https://obcan.justice.sk/content/public/item/f8ea5d97-4a57-49a0-8c79-0f051357eadf) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-153-2024.md)
   > „Zákon prísne stanovuje kritéria, za akých podmienok môže dôjsť k vyhláseniu predčasnej splatnosti úveru, pričom tieto podmienky musia byť splnené kumulatívne; aj keď vymedzenie konkrétnej splátky pre omeškanie dlžníka, s ktorou veriteľ zvažuje uplatnenie práva zosplatniť úver v upozornení (výzve) na zosplatnenie dlhu neukladá zákonné ustanovenie § 53 ods. 9 a § 565 OZ expressis verbis, ide o bezpodmienečnú náležitosť takejto výzvy. Požiadavka na také vymedzenie vyplýva z účelu predmetného upozornenia (výzvy), ktorým je informovať spotrebiteľa o tom, s ktorou splátkou je v omeškaní a zároveň pre omeškanie, s ktorou splátkou veriteľ zvažuje uplatnenie práva predčasne zosplatniť úver/dlh.“
 
+<a name="jud-sk-53-16co-164-2018"></a>
+
+**Súbeh úrokov alebo neobmedzená cena úveru?** Krajský súd v Banskej Bystrici rozlíšil odplatu za užívanie istiny a sankciu za omeškanie. Pri posúdení konkrétneho dojednania však videl značnú nerovnováhu už v tom, že spotrebiteľ by po zosplatnení za rovnaké obdobie platil oba druhy úrokov. Potvrdil zamietnutie zvyšnej časti žaloby aj rozhodnutie o trovách. Výrok o už priznanej sume zostal mimo rozsahu odvolania.
+
+*Krajský súd v Banskej Bystrici, rozsudok [16Co/164/2018](https://obcan.justice.sk/content/public/item/cc81eb44-7fcd-4433-a21f-44686bd83e27) z 23. 8. 2018, ECLI:SK:KSBB:2018:6118264778.1, výroky I a II, body 20 až 26.* · [Karta rozhodnutia](judikatura/KS-BB-16Co-164-2018.md)
+
+**Rozsah ústavného prieskumu.** V bode 20 krajský súd odkázal na uznesenie ústavného súdu v inej veci. Ústavný súd v nej považoval vysvetlenie Krajského súdu v Prešove, prečo potvrdil zamietnutie nároku na zmluvný úrok po splatnosti dlhu, za ústavne prijateľné. Sťažnosť proti jeho rozsudku odmietol pre zjavnú neopodstatnenosť. Voči rozsudku okresného súdu ju odmietol pre nedostatok právomoci. Z tohto výsledku nemožno vyvodiť, že ústava vyžaduje rovnaké riešenie v každom úverovom spore.
+
+*Ústavný súd SR, uznesenie [IV. ÚS 476/2012-14](https://www.ustavnysud.sk/docDownload/6e5d3a38-48a2-4c5c-9b4c-8d78feb7c5c4) z 18. 9. 2012, výrok a odôvodnenie k obom napadnutým rozsudkom.*
+
+**Rozdiel oproti veci 5Cdo/42/2020.** Najvyšší súd v samostatnom spore ponechal veriteľovi nárok na cenu peňazí v medziach riadneho splácania. Pri hodnotení nerovnováhy podľa § 53 ods. 1 sa sústredil na možnosť neobmedzeného rastu tejto ceny. V tomto konaní preskúmaval rozhodnutia prešovských súdov. O rozsudku Krajského súdu v Banskej Bystrici nerozhodoval.
+
+**Odsek 1. Koľko stojí úver po predčasnom zosplatnení?** Najvyšší súd rozlíšil nárok na dohodnutý úrok a jeho celkovú výšku. Aj po zosplatnení patrí veriteľovi odplata za poskytnuté peniaze. Jej hranicou je suma úrokov, ktorú by spotrebiteľ zaplatil pri riadnom splácaní. Pri dojednaní úroku až do úplného zaplatenia istiny bez tejto hranice spotrebiteľ pri uzavretí zmluvy nevie, ako dlho bude v omeškaní a koľko ho úver napokon bude stáť. V tejto možnosti neobmedzeného rastu ceny súd videl značnú nerovnováhu v neprospech spotrebiteľa.
+
+*NS SR, rozhodnutie z 16. júna 2020, [5Cdo/42/2020](https://obcan.justice.sk/content/public/item/a82b9d87-5f82-494b-af2e-698a35feeebd), ECLI:SK:NSSR:2020:8116205349.1, výrok a body 23 až 25.*
+
+**Sadzba a celková suma.** V ďalšej veci najvyšší súd prevzal tento záver a zrušil rozhodnutia v časti týkajúcej sa zmluvného úroku po zosplatnení a trov. Po vrátení veci okresný súd priznal 17,90 % ročne zo sumy 2 448,07 eura od 17. marca 2017 do zaplatenia. Výrok I neuvádza hornú hranicu celkovej sumy úrokov. Samotné použitie dohodnutej sadzby preto ešte neukazuje, či výsledná suma zostane v medziach vymedzených dovolacím súdom v bode 12.5. Na porovnanie treba poznať aj úroky podľa pôvodného splátkového plánu.
+
+*NS SR, uznesenie z 29. septembra 2021, [7Cdo/130/2021](https://obcan.justice.sk/content/public/item/103b2aa6-6ca2-4e78-86cf-55b5b8c6dd87), ECLI:SK:NSSR:2021:7817204182.1, výrok a body 11 až 14.*
+
+*Okresný súd Rožňava, rozsudok z 2. marca 2022, [1Csp/6/2022](https://obcan.justice.sk/content/public/item/a8580be8-2953-4ed6-89ae-6b9a938cb835), ECLI:SK:OSRV:2022:7822200185.1, výrok I a body 24 až 26.*
+
+**Predmet a cena oproti ostatným podmienkam.** Okresný súd v bodoch 5 a 6 považoval predmet dodávky a cenu za známe pri dojednávaní a jasne vyjadrené v zmluve a jej súčastiach. Osobitne skúmal mechanizmus zmien podmienok a automatické predĺženie vrátane možností spotrebiteľky ukončiť zmluvu.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
+**Zmena regulovanej ceny a možnosť odísť zo zmluvy.** V bode 19 krajský súd spojil posúdenie jednostrannej zmeny s objektívnymi dôvodmi zmeny ceny v energetike a s právom spotrebiteľky zmluvu ukončiť. Pri automatickom predĺžení v bode 26 prihliadol na dvojmesačný priestor pred výročím zmluvy.
+
+*Krajský súd v Trnave, rozsudok zo dňa 14. 12. 2022, [24CoCsp/19/2022](https://obcan.justice.sk/content/public/item/77c5a4df-d879-437f-a87d-d33cd0a1408b), ECLI:SK:KSTT:2022:2217218144.1.*
+
+**Dva poplatky v konkrétnej úverovej zmluve.** V bode 13 krajský súd zaradil poplatky medzi cenové podmienky. Pri poskytnutí úveru poukázal na zrozumiteľné uvedenie sumy a jej pomer k istine, pri vedení účtu na nízku výšku a účtovanie iba do júla 2012. Záver o absencii značnej nerovnováhy sa týkal týchto dojednaní. Súd neurčil všeobecne prípustnú percentuálnu hranicu.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 9. 4. 2019, [8Co/214/2018](https://obcan.justice.sk/content/public/item/c0be338c-2504-4cab-9eff-911e839eb660), ECLI:SK:KSBA:2019:1217217109.1.*
+
+**Výška a obdobie účtovania poplatkov.** Pri úvere 3 000 eur okresný súd posudzoval jednorazový poplatok 60 eur a poplatok za vedenie účtu 2,50 eura mesačne. Pri druhom vychádzal z prehľadu splátok a z nevyvráteného tvrdenia, že sa účtoval len do júla 2012. Pri týchto sumách a okolnostiach nepovažoval poplatky za neprijateľné (bod 41).
+
+*Okresný súd Bratislava II, rozsudok zo dňa 26. 7. 2018, [58Csp/112/2017](https://obcan.justice.sk/content/public/item/2cbe5be7-f35b-48e4-8824-72520a04bfcc), ECLI:SK:OSBA2:2018:1217217109.4.*
+
+**Keď debet vytvoria samotné poplatky.** Okresný súd prevzal v bodoch 4.2 a 4.3 úvahu, že aj na nevyužívanom účte s nulovým zostatkom môžu poplatky vytvoriť dlh úročený sadzbou 28 % ročne bez poskytnutia peňazí klientovi. Od zákonného úroku z omeškania s úhradou poplatku odlíšil takéto úročenie debetu. Vo výroku III určil neplatnosť podmienky pre neprijateľnosť.
+
+*Okresný súd Prešov, rozsudok zo dňa 18. 12. 2017, [9Csp/207/2017](https://obcan.justice.sk/content/public/item/a0aa743a-f38f-4eda-b9a6-22d1dc5dc3ea), ECLI:SK:OSPO:2017:8117219884.1.*
+
+**Sadzba uvedená iba v obchodných podmienkach.** Krajský súd považoval za neprijateľné, že banka uviedla sadzbu pri nepovolenom prečerpaní iba v rozsiahlych a ťažko zrozumiteľných podmienkach. Neplatnosť výslovne oprel o odsek 5. Banka navyše netvrdila ani nepreukázala, že umožnila klientke disponovať prostriedkami nad zostatok alebo povolený limit (body 12 a 13).
+
+*Krajský súd v Prešove, rozsudok zo dňa 16. 10. 2018, [21Co/46/2018](https://obcan.justice.sk/content/public/item/88603c2f-0194-4c77-91a7-d6db4da1bc0f), ECLI:SK:KSPO:2018:8117219884.1.*
+
 ### § 53a
 
 **Doslovné znenie:**
@@ -83,6 +129,10 @@ Ustanovenie dopĺňa ochranu spotrebiteľa v úverových a obdobných vzťahoch 
 > Ak je spotrebiteľská zmluva vyhotovená písomne, predmet a cena nesmú byť uvedené menším písmom ako iná časť takejto zmluvy s výnimkou názvu zmluvy a označení jej častí. Ustanovenia spotrebiteľskej zmluvy, ako aj ustanovenia obsiahnuté vo všeobecných obchodných podmienkach alebo v akýchkoľvek iných zmluvných dokumentoch, ktoré so spotrebiteľskou zmluvou súvisia, nesmú byť uvedené pre spotrebiteľa nečitateľným a menším písmom, ako ustanoví vykonávací predpis. Zmluva uzatvorená v rozpore s týmto ustanovením je neplatná.
 
 Toto ustanovenie upravuje formálnu transparentnosť písomných spotrebiteľských zmlúv, konkrétne požiadavku na čitateľnosť a veľkosť písma. Reaguje na známu prax, keď boli podstatné informácie o predmete a cene plnenia zámerne skrývané v drobnom, ťažko čitateľnom texte, zatiaľ čo marketingovo výhodné pasáže boli zvýraznené. Zákon preto vyžaduje, aby predmet a cena neboli písané menším písmom ako ostatný text zmluvy, a všeobecne zakazuje nečitateľné písmo v celej zmluve aj v pripojených všeobecných obchodných podmienkach, s konkrétnymi parametrami (typ a veľkosť písma) ponechanými na vykonávací predpis. Právnym následkom porušenia je absolútna neplatnosť celej zmluvy, čo je pomerne prísna sankcia, ktorá zdôrazňuje význam formálnej transparentnosti pri ochrane spotrebiteľa ako typicky slabšej a menej informovanej zmluvnej strany.
+
+**Písmo v zmluve z januára 2014.** V bode 7 okresný súd posudzoval námietku veľkosti písma so zreteľom na čas vzniku záväzku. Podľa § 10d ods. 3 nariadenia vlády č. 87/1995 Z. z. vychádzal pri tejto zmluve z úpravy účinnej do 31. mája 2014. Námietku neplatnosti celej zmluvy neprijal.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
 
 ### § 53d
 
@@ -137,6 +187,22 @@ Ustanovenie definuje samotnú podstatu premlčania v slovenskom občianskom prá
 - *NS SR* [8Cdo/75/2025](https://obcan.justice.sk/content/public/item/6c05df39-fb62-4b0b-8c38-cf3757f39185) — 29. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2025.md)
   > „Právo záložného veriteľa na výkon záložného práva sa môže premlčať, a to vo všeobecnej trojročnej dobe, ktorá plynie odo dňa, keď sa mohlo vykonať prvý raz (§ 101 OZ), teda po márnom uplynutí lehoty splatnosti zabezpečenej pohľadávky. Toto pravidlo je však modifikované druhou vetou ustanovenia § 100 ods. 2 OZ, podľa ktorej záložné práva sa nepremlčujú skôr než zabezpečená pohľadávka.“
 
+**Názor súdu prvej inštancie a jeho korekcia.** Okresný súd na námietku premlčania neprihliadol, pretože žalobca žiadal určenie existencie záložného práva a nedomáhal sa jeho výkonu ani plnenia. Krajský súd v rozsudku 2Cob/5/2016 v bodoch 81 až 84 zaujal k možnosti tejto obrany odlišné stanovisko. Zamietnutie návrhu pritom potvrdil.
+
+*Okresný súd Bratislava II, rozsudok zo dňa 8. 9. 2015, [24Cb/235/2013](https://obcan.justice.sk/content/public/item/ec2fc150-436b-4744-8457-6879ee96ad4c), ECLI:SK:OSBA2:2015:1213241377.4.*
+
+**Obrana proti určeniu záložného práva.** Krajský súd pripustil námietku premlčania aj v spore o určenie, či záložné právo existuje. Oddelil premlčanie zabezpečenej úverovej pohľadávky od premlčania záložného práva a zohľadnil, že podľa jeho posúdenia sa záložné právo nemohlo premlčať skôr ako pohľadávka (body 81 až 84).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 29. 11. 2016, [2Cob/5/2016](https://obcan.justice.sk/content/public/item/3c1500f1-b1f0-4be7-a129-7fe04e886757), ECLI:SK:KSBA:2016:1213241377.1.*
+
+**Námietka proti vráteniu starších platieb.** Okresný súd pre prípad, že žalobkyňa peniaze požičiavala do septembra 2013, počítal trojročnú dobu do septembra 2016. Žaloba prišla 8. februára 2017. Tento výpočet sa týkal tvrdených skorších pôžičiek (bod 15).
+
+*Okresný súd Komárno, rozsudok zo dňa 9. 11. 2017, [16C/10/2017](https://obcan.justice.sk/content/public/item/d278a824-c8a9-4668-b9cc-6c35c0787f26), ECLI:SK:OSKN:2017:4217201992.5.*
+
+**Námietka pri odlišnej právnej kvalifikácii.** Krajský súd skúmal účinok vznesenej námietky aj pre prípad, že platby do septembra 2013 predstavovali bezdôvodné obohatenie. Vychádzal pritom z § 107 ods. 1. Aj pri tejto alternatíve by námietka bránila priznaniu plnenia zo žaloby podanej vo februári 2017 (bod 10).
+
+*Krajský súd v Nitre, rozsudok zo dňa 24. 10. 2018, [6Co/92/2018](https://obcan.justice.sk/content/public/item/2bc9cb8f-d61f-4516-852a-78b5d1456b01), ECLI:SK:KSNR:2018:4217201992.1.*
+
 ### § 101
 
 **Doslovné znenie:**
@@ -146,10 +212,42 @@ Toto ustanovenie zakotvuje všeobecnú (subsidiárnu) premlčaciu dobu v dĺžke
 
 **Judikatúra (z miestnych zdrojov):**
 
+**Ktorý deň súd spojil so zásahom do osobnostných práv?**
+
+ V spore o peňažnú náhradu nemajetkovej ujmy bolo potrebné odlíšiť dve udalosti. Vedúci predajne videl tlačivá ešte v sklade. Z jeho časovo neurčitej výpovede podľa krajského súdu nevyplývalo, kedy tlačivá sklad opustili. Krajský súd preto vychádzal z nájdenia dokumentov s osobnými údajmi 9. februára 2017. V bode 35 uviedol ako prvý deň plynutia trojročnej doby 10. február 2017 a ako posledný deň 10. február 2020. Žaloba došla súdu 4. februára 2020.
+
+*Krajský súd v Prešove, rozsudok z 25. októbra 2023, neskôr zrušený vo výroku o trovách, [11Co/16/2023](https://obcan.justice.sk/content/public/item/5e92a544-790e-4e1a-bbce-b8a914c21a1d), ECLI:SK:KSPO:2023:8620200213.1, výrok I a bod 35.*
+
+**Čo preskúmal najvyšší súd?** Dátum nájdenia dokumentov nebol sporný. Sporné bolo, či sa má vychádzať už z ich uloženia na nechránenom stojisku. Najvyšší súd to označil za právnu otázku. Pre hodnotu napadnutého peňažného plnenia v tomto spotrebiteľskom spore však správnosť právneho názoru odvolacieho súdu nemohol preskúmať. Posúdil, či odvolací súd svoj záver vysvetlil a či mu zodpovedalo vykonané dokazovanie. Dovolanie proti potvrdzujúcej časti rozsudku vo veci samej odmietol. Zrušenie výroku o trovách sa týkalo samostatnej otázky.
+
+*NS SR, uznesenie z 27. januára 2026, [9Cdo/140/2024](https://obcan.justice.sk/content/public/item/96615c8b-b5fa-414d-939b-c782bbad1d73), ECLI:SK:NSSR:2026:8620200213.1, výrok a body 16 až 20 a 31.*
+
+**Rozsah ústavného prieskumu.** Ústavný súd zdôraznil, že presný dátum vzniku bezpečnostného incidentu nebolo možné určiť. V bode 17 odkazoval na 9. február 2017. Pri rozlíšení udalosti a prvého dňa plynutia doby treba čítať aj bod 35 krajského rozsudku. Ústavný súd považoval preskúmanie odôvodnenia za dostatočné a sťažnosť odmietol. Z týchto rozhodnutí nemožno vyvodiť, že pri každom úniku údajov rozhoduje deň nájdenia dokumentov.
+
+*ÚS SR, uznesenie z 3. júna 2026, [III. ÚS 333/2026-21](https://www.ustavnysud.sk/docDownload/69188691-78d8-4f12-8fbd-11dbd767a1ff), ECLI:SK:USSR:2026:3.US.333.2026.1, výrok a body 5, 7 a 16 až 20.*
+
 - *NS SR* [7Cdo/159/2023](https://obcan.justice.sk/content/public/item/f75c8857-9f61-4a7a-82d7-5e8dd62208e8) — 16. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-159-2023.md)
   > „Prípadné zvyšovanie intenzity alebo rozsahu zásahu v priebehu času môže ovplyvniť len rozsah uplatňovaného nároku, nie samotný vznik práva na ochranu osobnosti.“
   >
   > „Nie je možné automaticky predlžovať alebo skracovať túto lehotu z dôvodu opakovaného sprístupňovania dokumentov, pokiaľ právny poriadok výslovne neustanovuje osobitnú úpravu pre pokračujúci zásah. Výklad žalobcu, podľa ktorého by premlčacia doba plynula podľa jeho subjektívneho vnímania trvania zásahu, nemá oporu v § 101 OZ a viedol by k neprípustnému stavu, v ktorom by právo na ochranu osobnosti bolo fakticky nepremlčateľné, čím by sa narušila samotná idea právnej istoty a predvídateľnosti práva.“
+
+**Regres poisteného po zaplatení poškodenému.** V rozhodnutí 4Obdo/2/2021 išlo o poisteného, ktorý sám nahradil poškodenému ujmu, hoci zaňho mal plniť poisťovateľ. Poistený plnil vlastnú povinnosť. Najvyšší súd preto vylúčil bezdôvodné obohatenie a použitie § 107. Náhradu mohol poistený žiadať len v rozsahu povinnosti poisťovateľa. Trojročnú dobu súd počítal odo dňa nasledujúceho po zaplatení poškodenému. Tento začiatok plynutia nemožno preniesť na priamy nárok pozostalých proti poisťovateľovi. Veľký senát v bode 41 rozlíšil predmet oboch sporov a v bodoch 73 až 76 vysvetlil význam časového znenia zákona o povinnom zmluvnom poistení.
+
+*NS SR, uznesenie z 29. apríla 2022, [4Obdo/2/2021](https://obcan.justice.sk/content/public/item/15985dcc-0edf-44a8-8bc2-5465e266a17a), ECLI:SK:NSSR:2022:1114203560.1, výrok a body 46 až 52.*
+
+*NS SR, veľký senát občianskoprávneho kolégia, uznesenie z 12. mája 2026, [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b), ECLI:SK:NSSR:2026:8323200792.1, body 41 a 73 až 76.*
+
+**Začiatok plynutia pri pôžičkách.** Pri posudzovaní námietky premlčania súd skúmal, či sa naplnili zmluvné podmienky splatnosti. Keďže skoršiu splatnosť nemal preukázanú, zohľadnil účinky vyhlásenia konkurzu podľa § 46 ods. 1 ZKR. Všeobecnú trojročnú dobu nepovažoval pri prihlásení za uplynutú.
+
+*Okresný súd Trenčín, rozsudok zo dňa 24. 6. 2015, [36Cbi/30/2013](https://obcan.justice.sk/content/public/item/be62201a-b907-4739-b446-926fb4ef982d), ECLI:SK:OSTN:2015:3113211371.12.*
+
+**Prvá možnosť výkonu záložného práva.** V posudzovanom prípade spojil krajský súd začiatok všeobecnej trojročnej doby s možnosťou realizovať záložné právo po nezaplatení splatnej pohľadávky. Pri určení konca následne zohľadnil obmedzenie podľa § 100 ods. 2 OZ a premlčanie zabezpečenej pohľadávky (bod 84).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 29. 11. 2016, [2Cob/5/2016](https://obcan.justice.sk/content/public/item/3c1500f1-b1f0-4be7-a129-7fe04e886757), ECLI:SK:KSBA:2016:1213241377.1.*
+
+**Čas uplatnenia konkrétneho dôvodu.** Pri zmluve z 3. júla 1995 súd spojil dovolanie sa neplatnosti pre chýbajúci súhlas s cenou až s podaním zo 7. januára 1999. Pri tejto námietke považoval trojročnú lehotu za uplynutú a zaznamenal námietku premlčania prvého žalovaného.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 3. 2016, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/282e0636-e54b-4c2a-ba4a-f8d9adf8007f), ECLI:SK:KSBA:2016:1095899842.34.*
 
 ### § 102
 
@@ -179,6 +277,18 @@ Toto ustanovenie rieši špecifiká premlčania pri splátkových záväzkoch. Z
 
 Ustanovenie stanovuje osobitný začiatok plynutia (trojročnej, podľa § 101) premlčacej doby pre nároky na poistné plnenie: táto doba nezačína plynúť už samotným vznikom poistnej udalosti, ale až po uplynutí jedného roka od nej. Táto odklada účinnosť premlčania poskytuje poistenému dostatočný časový priestor na oznámenie poistnej udalosti poisťovateľovi, vyšetrenie okolností vzniku škody a uplatnenie nároku, keďže likvidácia poistných udalostí je typicky administratívne aj časovo náročnejší proces než uplatnenie bežnej zmluvnej pohľadávky.
 
+**Nárok pozostalých proti poisťovateľovi.** Pri usmrtení blízkej osoby najvyšší súd odlíšil peňažnú náhradu zásahu do súkromného a rodinného života od nákladov na pohreb. V bode 26 použil pri prvom nároku proti poisťovateľovi § 104. Pri nákladoch na pohreb v bode 27 osobitne skúmal, kedy ich žalobkyňa uplatnila. V ďalšej veci na prvý záver nadviazal pri posudzovaní námietky premlčania poisťovateľky.
+
+*NS SR, uznesenie z 31. marca 2022, [7Cdo/252/2021](https://obcan.justice.sk/content/public/item/938ca8d0-44a1-4cd7-b03b-8dde3502c4ed), ECLI:SK:NSSR:2022:8114226176.1, výrok a body 26 až 28.*
+
+*NS SR, uznesenie z 27. júna 2023, [1Cdo/113/2022](https://obcan.justice.sk/content/public/item/ce6d4820-0fe2-4292-8e74-7e13d298dfd6), ECLI:SK:NSSR:2023:8118215802.1, výrok a body 43 až 45.*
+
+**Časová hranica výkladu.** Senát 9C navrhoval odlíšiť priamy nárok poškodeného od práva poisteného na poistné plnenie a § 104 nepoužiť. Vec postúpil veľkému senátu. Ten sa s ním nestotožnil. Pri nárokoch pozostalých podľa § 13 ods. 2 uplatnených priamo proti poisťovateľovi podľa § 15 ods. 1 zákona č. 381/2001 Z. z. v znení účinnom do 31. júla 2024 začína podľa veľkého senátu premlčacia doba plynúť rok po poistnej udalosti. Zohľadnil aj dôveru poškodených v dovtedajšiu judikatúru.
+
+*NS SR, postupujúci senát, uznesenie z 22. októbra 2025, [9Cdo/93/2024](https://obcan.justice.sk/content/public/item/6fa1e48d-f2ca-4a6e-a911-58fc85fa203c), ECLI:SK:NSSR:2025:8323200792.1, výrok a body 41 až 44.*
+
+*NS SR, veľký senát občianskoprávneho kolégia, uznesenie z 12. mája 2026, [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b), ECLI:SK:NSSR:2026:8323200792.1, výrok a body 73 až 76 a 79 až 82.*
+
 ### § 105
 
 **Doslovné znenie:**
@@ -200,6 +310,18 @@ Ustanovenie upravuje premlčanie nároku na náhradu škody prostredníctvom kom
 - *NS SR* [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VCdo-9-2025.md)
   > „Veľký senát preto dospel k záveru, že až na základe novelizácie zákona č. 381/2001 Z.z. zákonom č. 177/2024 Z.z. s účinnosťou od 01. 08. 2024, je potrebné ustanovenie § 15 ods. 3 tohto zákona, podľa ktorého na premlčanie nároku na náhradu škody vrátane inej ujmy proti poisťovateľovi platí rovnaká úprava ako na premlčanie nároku proti osobe, ktorá škodu vrátane inej ujmy spôsobila, vykladať tak, že touto rovnakou úpravou premlčania je ustanovenie § 106 OZ. Z uvedeného a contrario vyplýva, že ustanovenie § 15 ods. 2 ZoPZP v znení účinnom do 31. 07. 2024 je potrebné vykladať tak, že rovnaká úprava premlčania nároku proti poisťovateľovi a proti osobe, ktorá škodu spôsobila, sa vzťahuje len na nárok na náhradu škody a nie aj na nárok na náhradu nemajetkovej ujmy.“
 
+**Priamy nárok proti poisťovateľovi po zmene zákona.** Veľký senát v bode 73 vysvetlil, prečo má význam výslovné zahrnutie inej ujmy do § 15 ods. 3 zákona č. 381/2001 Z. z. od 1. augusta 2024. Odkaz na rovnakú úpravu premlčania pri nároku proti poisťovateľovi aj proti tomu, kto ujmu spôsobil, vyložil ako odkaz na § 106. V samotnom spore pozostalých posudzoval skoršie znenie zákona a použil § 104.
+
+*NS SR, veľký senát občianskoprávneho kolégia, uznesenie z 12. mája 2026, [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b), ECLI:SK:NSSR:2026:8323200792.1, výrok a body 73 až 76 a 79 až 82.*
+
+**Poznanie rozsahu škody a osoby zodpovednej za škodu.** Za dostatočnú vedomosť o škode považoval odvolací súd poznanie okolností umožňujúcich aspoň približné peňažné vyčíslenie. Od § 106 ods. 1 odlíšil osobitnú úpravu podľa § 22 ods. 1 zákona č. 58/1969 Zb. Keďže podľa nej zodpovedal štát, nebolo potrebné čakať na určenie jednotlivých páchateľov v trestnom konaní.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 21. 10. 2014, [5Co/365/2013](https://obcan.justice.sk/content/public/item/f034af20-850c-4d06-a4cf-a0ce45f95eba), ECLI:SK:KSBA:2014:1111229731.1.*
+
+**Vedomosť nového správcu o škode.** Krajský súd v spore s bývalým správcom spojil vedomosť jeho nástupcu o úbytku majetku a zodpovednej osobe s doručením oznámenia z 18. mája 2010. Bývalý správca v ňom uviedol, že investované peniaze nedostal späť. Návrh podaný 3. novembra 2010 považoval súd z hľadiska dvojročnej subjektívnej lehoty za včasný.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
 ### § 107
 
 **Doslovné znenie:**
@@ -218,6 +340,28 @@ Ustanovenie zrkadlí konštrukciu premlčania nároku na náhradu škody a aplik
   >
   > „Odvolacím súdom prezentované názory boli plne súladné aj s rozsudkom Súdneho dvora EÚ vydaného dňa 22. apríla 2021 vo veci LH proti Profi Credit Slovakia s.r.o. (C-485/19).“
   *Poznámka:* Dovolací súd výslovne schválil uvedené závery odvolacieho súdu a označil ich za súladné s judikátmi R 14/2022 a R 15/2022.
+
+<a name="judex-107"></a>
+
+#### Judikatúra k odsekom 1 a 2 — Vrátenie už zaplatenej náhrady
+
+Pri plnení podľa neskôr zrušeného rozsudku treba najprv určiť, kedy vzniklo bezdôvodné obohatenie. Od tohto okamihu sa odvíja objektívna doba podľa odseku 2. Pri subjektívnej dvojročnej dobe sa osobitne zisťuje, kedy sa oprávnený dozvedel o obohatení a o osobe, ktorá sa obohatila. Tieto dve otázky treba odlíšiť aj vtedy, keď oba okamihy v konkrétnej veci časovo splývajú.
+
+V spore o vrátenie zaplatenej náhrady za zásah do osobnostných práv odvolací súd vychádzal z doručenia zrušujúceho nálezu z 18. septembra 2012. Žalobu podanú v októbri 2018 považoval za oneskorenú z hľadiska oboch dôb. Podľa zhrnutia dovolacieho rozhodnutia v bode 16 uznesenia ÚS SR bola pre objektívnu dobu rozhodujúca právoplatnosť zrušujúceho rozhodnutia. Pri subjektívnej dobe zavážilo, že doručením nálezu sa v tejto veci oprávnená dozvedela aj o vzniku obohatenia a o tom, kto sa na jej úkor obohatil. Začiatok plynutia premlčacej doby sa preto neposunul až na zastavenie pôvodného konania po späťvzatí žaloby v roku 2016.
+
+ÚS SR odmietol ústavnú sťažnosť. Za ústavne prijateľné považoval východisko, že právny dôvod platby odpadol už zrušením konštitutívneho rozhodnutia. Zaoberal sa aj námietkou rozporu premlčania s dobrými mravmi a v daných okolnostiach jej neprisvedčil (uznesenie I. ÚS 238/2025 z 9. apríla 2025, [ECLI:SK:USSR:2025:1.US.238.2025.1](https://www.ustavnysud.sk/docDownload/ee33b83a-9e21-4f8a-939c-ab2e54d3b98d), body 4 až 10, 16 a 32 až 40). Pri rozhodnutí, ktoré len potvrdilo existujúci dlh, treba najprv preveriť hmotnoprávny základ plnenia. Pozri [§ 451](03-chapter.md#judex-451).
+
+**Vedomosť pri súbežnom posudzovaní dvoch titulov.** Pri námietke premlčania skúmal súd aj to, kedy sa nový správca dozvedel o obohatení a osobe, ktorá sa mala obohatiť. Rozhodnú informáciu našiel v oznámení bývalého správcu o nevrátených prostriedkoch. Pri tomto skutkovom stave vyšla žaloba ako včasná aj pri posúdení podľa § 106.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
+**Vedomosť o zápise do súpisu a výsledok vylučovacieho sporu.** Pri námietke podľa odseku 1 krajský súd nepovažoval za rozhodujúcu už informáciu o zaradení budovy do inej konkurznej podstaty. Začiatok premlčania v tejto veci spojil s právoplatným rozhodnutím o vylúčení budovy zo súpisu. Z tohto dôvodu námietke nevyhovel.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 25. 5. 2016, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/8e484bab-d4a6-4dea-801f-744529360456), ECLI:SK:KSBA:2016:1014202189.4.*
+
+**Alternatívne posúdenie platieb na rekonštrukciu.** Krajský súd uvažoval pre prípad, že skoršie platby predstavovali bezdôvodné obohatenie. Za začiatok plynutia doby podľa odseku 1 označil september 2013. Pri žalobe z 8. februára 2017 by tak námietka premlčania bránila priznaniu plnenia. Išlo o podmienenú úvahu, vznik bezdôvodného obohatenia súd týmto neurčil (bod 10).
+
+*Krajský súd v Nitre, rozsudok zo dňa 24. 10. 2018, [6Co/92/2018](https://obcan.justice.sk/content/public/item/2bc9cb8f-d61f-4516-852a-78b5d1456b01), ECLI:SK:KSNR:2018:4217201992.1.*
 
 ### § 108
 
@@ -246,6 +390,10 @@ Toto ustanovenie predlžuje premlčaciu dobu na desať rokov v dvoch situáciác
 
 - *NS SR* [5Cdo/239/2022](https://obcan.justice.sk/content/public/item/13888b9b-fc81-4515-9b9b-237920b469e1) — 28. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-239-2022.md)
   > „Pokiaľ nebolo preukázané, že žalovaní v čase tvrdeného uznania dlhu disponovali informáciami o jeho premlčaní, uznanie dlhu o premlčaní ktorého žalovaní vedomosť nemali, nemohlo vyvolať právne dôsledky predpokladané ustanovením § 110 ods. 1 OZ, spočívajúce v začatí plynutia novej desaťročnej premlčacej doby na uplatnenie práva na vrátenie spornej pôžičky; pre premlčanie uplatneného nároku tak platila všeobecná trojročná premlčacia doba opierajúca sa o ustanovenie § 101 OZ. Vedomosť žalovanej strany ako dlžníka(-ov) o premlčaní dlhu nemožno preukazovať domnienkou znalosti právneho predpisu zverejneného v Zbierke zákonov.“
+
+**Uznanie jednej z viacerých pôžičiek.** Pri pôžičke z 30. decembra 2006 súd osobitne zohľadnil uznanie dôvodu aj výšky dlhu v notárskej zápisnici. Desaťročnú dobu počítal od 19. januára 2007. Pravosť zápisnice ani predmet uznania neboli sporné, preto výsluch notára považoval za nadbytočný.
+
+*Okresný súd Trenčín, rozsudok zo dňa 24. 6. 2015, [36Cbi/30/2013](https://obcan.justice.sk/content/public/item/be62201a-b907-4739-b446-926fb4ef982d), ECLI:SK:OSTN:2015:3113211371.12.*
 
 ### § 111
 
@@ -385,6 +533,10 @@ Na rozdiel od súčasti veci (§ 120), ktorá je s vecou fyzicky a funkčne neod
 - *NS SR* [8Cdo/257/2019](https://obcan.justice.sk/content/public/item/63954115-99ac-46cd-a9f8-7b411a3900a5) — 30. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-257-2019.md)
   > „Zmluvne dohodnutý úrok aj úrok z omeškania sú podľa názoru dovolacieho súdu v zmysle § 121 ods. 3 Občianskeho zákonníka súčasťou príslušenstva pohľadávky. Toto ustanovenie však nie je možné interpretovať tak, že by neexistoval nárok na úrok z omeškania z príslušenstva, nakoľko nárok na úrok z omeškania nie je upravený ustanovením § 121 ods. 3 Občianskeho zákonníka, ale ustanovením § 517 ods. 2 Občianskeho zákonníka, ktoré neviaže úrok z omeškania na istinu, resp. na „pohľadávku“, ale na „omeškanie s plnením peňažného dlhu“. Pod pojem „dlh“ je z pohľadu dovolacieho súdu nutné zahrnúť aj nezaplatený zmluvný úrok, preto v prípade omeškania dlžníka patrí veriteľovi úrok z omeškania aj z takéhoto dlhu.“
 
+**Výdavky na predbežné prerokovanie ako príslušenstvo.** Podľa bodu 2.7 uznesenia Najvyššieho súdu odvolací súd odlíšil náklady na uplatnenie pohľadávky od samotnej škody. Pri výpočte odmeny za zastúpenie vychádzal z priznaných nákladov obhajoby a náhrady nemajetkovej ujmy. Za dva úkony právnej služby vypočítal odmenu 302,10 eura a režijný paušál spolu 15,26 eura. Nezahrnul neúspešne uplatnené položky za pokles hodnoty vozidiel a stratu na zárobku.
+
+*NS SR, uznesenie zo dňa 22. 11. 2018, [3Cdo/198/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133730), ECLI:SK:NSSR:2018:5613205401.1.*
+
 ### § 122
 
 **Doslovné znenie:**
@@ -408,6 +560,10 @@ Toto ustanovenie obsahuje všeobecné pravidlá počítania času, ktoré sa upl
 > Vlastník je v medziach zákona oprávnený predmet svojho vlastníctva držať, užívať, požívať jeho plody a úžitky a nakladať s ním.
 
 Toto ustanovenie otvára Druhú časť zákona (Vecné práva) a jej Prvú hlavu (Vlastnícke právo) a vyjadruje klasickú rímskoprávnu triádu vlastníckych oprávnení – ius possidendi (držať), ius utendi et fruendi (užívať a požívať plody a úžitky) a ius disponendi (nakladať s vecou, teda ju scudziť, zaťažiť či zničiť). Tieto oprávnenia sú vykonávané v medziach zákona, čo znamená, že vlastnícke právo nie je absolútne a bezhraničné, ale je obmedzené najmä susedskými právami (§ 127), verejnoprávnymi obmedzeniami (stavebné, environmentálne a iné predpisy) a právami tretích osôb (vecné bremená, záložné práva, nájomné vzťahy). Ide o ústrednú normu, z ktorej vychádza celá koncepcia vlastníckeho práva v slovenskom civilnom práve, a ktorá je súčasne chránená aj na ústavnej úrovni.
+
+**Vlastníctvo ako predbežná otázka pri úhrade služieb.** Odvolací súd vychádzal z právoplatného určenia vlastníka a jeho oprávnenia prenechať priestory za odplatu. Povinnosť žalovaného zaplatiť za vodu a teplo oprel aj o obsah zmluvy a o nesporné poskytnutie služieb. Otázku vlastníctva tak posúdil spolu s konkrétnym zmluvným vzťahom (body 19 až 22).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 8. 2016, [43Cob/40/2016](https://obcan.justice.sk/content/public/item/ee4f7de5-0d7d-4097-8478-eea0b5585a6e), ECLI:SK:KSBB:2016:6115200245.1.*
 
 ### § 124
 
@@ -455,6 +611,10 @@ Toto ustanovenie tvorí základ tzv. susedského práva (imisného práva) v slo
   > „Najvyšší súd zdôrazňuje, že v preskúmavanej veci v konaní podľa § 5 OZ nie je možné vyhovieť podanému doplnenému návrhu navrhovateľov zo dňa 21.10.2013, v ktorom žiadali, aby obec komplexne vyriešila susedské spory týkajúce sa nielen výstavby 15 ks tují, údržby oplotenia, dokonca uloženia povinnosti strpieť vstup na pozemok, lebo túto povinnosť môže uložiť jedine súd v občianskom súdnom konaní v zmysle § 127 OZ a nie súd v správnom súdnictve.“
   *Poznámka:* Rozhodnutie sa týka vzťahu ochrany pokojného stavu obcou (§ 5 OZ) a súdnej ochrany podľa § 127 OZ; vydané za účinnosti Občianskeho súdneho poriadku.
 
+**Dosah zákazu pri rušení hlukom.** Krajský súd posúdil žalobu aj z hľadiska susedských práv. Požadovaný zákaz výcviku nemal presné hranice ani časové vymedzenie. Pri činnosti vo verejnom záujme ho súd považoval za neprimeraný. Chýbali aj tvrdenia o účinku opatrení prijatých po podaní žaloby (body 20 až 26.2).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 30. 3. 2022, [15Co/222/2019](https://obcan.justice.sk/content/public/item/77148e03-86e6-4d41-9c37-56029bb59917), ECLI:SK:KSBA:2022:1116220762.3.*
+
 ### § 128
 
 **Doslovné znenie:**
@@ -497,6 +657,14 @@ Ustanovenie rozlišuje kľúčovú kvalifikáciu držby na oprávnenú a neoprá
 - *NS SR* [8Cdo/75/2024](https://obcan.justice.sk/content/public/item/73f6af2f-4dba-484c-aa47-5704593d68b4) — 22. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2024.md)
   > „Nadväzujúc na uvedené právne závery k posúdeniu nastolenej otázky písomnej dohody ako okolnosti svedčiacej o dobromyseľnosti držiteľa pri vstupe do držby (i), dovolací súd však akcentuje, že pri posudzovaní oprávnenosti držby treba vychádzať zo zásady, že jej predpokladom je presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Vo všeobecnosti platí, že dobromyseľnosť zaniká v okamihu, kedy sa držiteľ zoznámil so skutočnosťami, ktoré objektívne museli vyvolať pochybnosti o tom, že mu vec právom patrí alebo že je subjektom práva, ktorého obsah vykonáva.“
 
+**Pochybnosti pri prevzatí držby.** Krajský súd v prvom bode označenom číslom 19 skúmal, čo mohol dedič pri náležitej opatrnosti zistiť o vlastníctve otca. Výzva notára na doloženie podkladov bola významná aj pre ďalšiu účastníčku dedičského konania. Presvedčenie o vlastníctve založené na výsledku konania za týchto okolností neospravedlnilo omyl.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 5. 2018, [6Co/83/2016](https://obcan.justice.sk/content/public/item/0f335e49-5da3-42e2-9bc6-1842e7d37b16), ECLI:SK:KSBA:2018:1408216179.13.*
+
+**Tvrdené darovanie v roku 1988.** Krajský súd po vypočutí žalovaného zohľadnil, že podľa jeho verzie mu mali rodičia podiel darovať neformálne. V bodoch 15 až 22 pri posudzovaní dobromyseľnosti vychádzal z vtedajších požiadaviek na prevod. Ide o posúdenie odvolacieho súdu v tomto spore.
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 9. 2016, [13Co/129/2014](https://obcan.justice.sk/content/public/item/53819680-31bb-4b32-b0b4-51685ec98dfb), ECLI:SK:KSPO:2016:8811203231.7.*
+
 ### § 131
 
 **Doslovné znenie:**
@@ -520,6 +688,18 @@ Toto ustanovenie otvára oddiel zákona o spôsoboch nadobúdania vlastníctva a
   >
   > „S prihliadnutím na obsah schváleného zmieru, v ktorom absentuje údaj o určení momentu nadobudnutia vlastníckeho práva žalobcom, v kontexte ustanovenia § 132 ods. 2 Občianskeho zákonníka, Najvyšší súd Slovenskej republiky dospel k záveru, že v danom prípade je potrebné za dátum nadobudnutia vlastníckeho práva žalobcu k polyfunkčnému objektu považovať nateraz deň právoplatnosti rozhodnutia o schválení zmieru“
 
+**Zmena vlastníka pri hodnotení majetku dlžníčky.** Najvyšší súd použil odsek 1 pri posúdení účinku darovania na rozsah majetku, z ktorého sa mohol uspokojiť veriteľ. Prevod vlastníctva odlíšil od možnosti darkyne ďalej užívať nehnuteľnosť na základe vecného bremena.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Tdo/54/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128723), ECLI:SK:NSSR:2019:1117010150.1.*
+
+**Nadobúdací titul pri povolenom vklade.** Kupujúci sa domáhal vylúčenia nehnuteľností zo súpisu. Okresný súd pri skúmaní jeho vlastníctva zohľadnil aj účinnosť rozhodnutia o povolení vkladu. Keďže kúpnu zmluvu pre jej rozpor so zákonom vyhodnotil ako absolútne neplatnú, dospel k záveru, že kupujúci vlastníctvo na jej základe nenadobudol.
+
+*Okresný súd Nitra, rozsudok zo dňa 15. 6. 2015, [23Cbi/26/2014](https://obcan.justice.sk/content/public/item/1ab0f3b9-fd9b-49d9-be80-398d2d7e9436), ECLI:SK:OSNR:2015:4114215636.5.*
+
+**Titul k novej parcele.** Okresný súd za nadobúdací titul považoval rozhodnutie pozemkového úradu. Vyhovením určovacej žalobe by podľa neho v tomto prípade právo k novej parcele sám vytvoril, pretože žalobcovi ani jeho právnej predchodkyni k nej vlastníctvo nevzniklo.
+
+*Okresný súd Brezno, rozsudok zo dňa 8. 10. 2013, [6C/291/2011](https://obcan.justice.sk/content/public/item/29cf9a2e-28a3-455e-b83d-acfc7ef7daa0), ECLI:SK:OSBR:2013:6311206194.7.*
+
 ### § 133
 
 **Doslovné znenie:**
@@ -532,6 +712,10 @@ Ustanovenie upravuje kľúčový moment nadobudnutia vlastníctva pri zmluvných
 
 - *NS SR* [7Cdo/215/2017](https://obcan.justice.sk/content/public/item/bedd27a7-8df9-4c6c-a092-a18b3665225c) — 30. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-215-2017.md)
   > „V uvedenej súvislosti dovolací súd uvádza, že pokiaľ už v čase uzavretia kúpnej zmluvy platila jasná právna úprava spôsobu nadobúdania vlastníckeho práva k nehnuteľnostiam obsiahnutá v § 133 ods. 2 Občianskeho zákonníka, podľa znenia ktorého „ak sa prevádza nehnuteľná vec na základe zmluvy, vlastníctvo sa nadobúda vkladom do katastra nehnuteľností podľa osobitných predpisov (zák. č. 162/1995 Z. z.)“, tak nemohol byť žalobca pri nadobúdaní vlastníckeho práva k nehnuteľnosti špecifikovanej v petite žaloby dobromyseľný.“
+
+**Vklad na podklade pozmenenej listiny.** Správa katastra povolila vklad 19. júla 2011. Podkladom bolo aj uznesenie, do ktorého starosta doplnil údaj o schválení predaja. Krajský súd oddelil vykonanie vkladu od otázky platnosti zmluvy. Keďže zastupiteľstvo potrebné rozhodnutie neprijalo, potvrdil určenie vlastníctva v prospech obce (body 7 až 9).
+
+*Krajský súd v Žiline, rozsudok zo dňa 12. 10. 2016, [7Co/307/2016](https://obcan.justice.sk/content/public/item/af582224-0bec-425f-8e95-8c5e12c25dc9), ECLI:SK:KSZA:2016:5715215364.1.*
 
 ### § 134
 
@@ -547,6 +731,22 @@ Ustanovenie upravuje inštitút vydržania (usucapio) ako originárny spôsob na
 
 - *NS SR* [9Cdo/116/2024](https://obcan.justice.sk/content/public/item/8f75bd4e-0745-4d86-8f34-30d62ba8e287) — 27. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-116-2024.md)
   > „Právne posúdenie veci odvolacím súdom vychádzalo z ustálenej rozhodovacej praxe dovolacieho súdu, podľa ktorej tvrdenie držiteľa o tom, že mu vec patrí, a že s ňou nakladal ako s vlastnou, musí byť podložené konkrétnymi okolnosťami, z ktorých sa dá usúdiť, že toto presvedčenie držiteľa bolo po celú vydržaciu dobu dôvodné (R 8/91). Posúdenie toho, či držiteľ je so zreteľom na všetky okolnosti v dobrej viere, že mu vec patrí, je nutné hodnotiť nielen podľa subjektívnych predstáv držiteľa, ale i podľa objektívnych hľadísk viažucich sa k právnemu dôvodu (právnemu titulu), z ktorého sa odvodzuje vznik práva. Dobrá viera znamená presvedčenie nadobúdateľa, že nekoná bezprávne, ak si určitú vec prisvojuje. Pri skúmaní existencie dobrej viery treba preto zohľadniť konkrétne právne, ale aj skutkové okolnosti prípadu spojené s prevodom nehnuteľnosti - viažuce sa k nadobúdaciemu titulu (uznesenie najvyššieho súdu z 23. februára 2022 sp. zn. 4Cdo/183/2020).“
+
+**Kedy ani dlhá držba nevedie k vydržaniu.** Súd v bode 18 pripustil zohľadnenie držby spred 1. januára 1992. V nasledujúcom bode však zistil, že dedič mohol preveriť, či podiel vôbec patril poručiteľovi. Keďže jeho omyl nebol ospravedlniteľný, chýbala oprávnená držba a podiel vydržaním nezískal.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 5. 2018, [6Co/83/2016](https://obcan.justice.sk/content/public/item/0f335e49-5da3-42e2-9bc6-1842e7d37b16), ECLI:SK:KSBA:2018:1408216179.13.*
+
+**Dôkazy za notárskym osvedčením.** Okresný súd nepovažoval výlučné užívanie v tvrdenom rozsahu za preukázané. Výpovede porovnal s obsahom notárskeho spisu. V zápisnici z roku 2001 chýbali konkrétne dôkazy, deň nadobudnutia aj okolnosti začiatku oprávnenej držby. Súd určil, že žalovaný nie je spoluvlastníkom sporných podielov.
+
+*Okresný súd Vranov nad Topľou, rozsudok zo dňa 24. 6. 2014, [4C/95/2011](https://obcan.justice.sk/content/public/item/fd4a463e-296c-452b-8bdd-920068875743), ECLI:SK:OSVT:2014:8811203231.18.*
+
+**Dĺžka a oprávnenosť držby.** V bode 21 súd výslovne nad rámec dôvodov odmietnutia pripomenul požiadavku oprávnenej držby počas potrebnej doby. Samotnú zmenu zákona nepovažoval za dôvod vzniku dobrej viery. Dovolanie odmietol pre spôsob vymedzenia dôvodov.
+
+*Najvyšší súd SR, uznesenie zo dňa 23. 8. 2018, [8Cdo/140/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=135403), ECLI:SK:NSSR:2018:8811203231.1.*
+
+**Ústavný prieskum záveru o nevydržaní podielu.** Ústavný súd preveril, či sťažovateľka mohla preukázať svoje tvrdenia a reagovať na dôkazy. Záver krajského súdu o nevydržaní jednej sedminy pozemku mal podľa neho dostatočný skutkový a právny základ. Nezistil svojvôľu ani zjavný nedostatok odôvodnenia (body 28 a 29).
+
+*Ústavný súd SR, uznesenie zo dňa 26. 1. 2022, [I. ÚS 47/2022](https://www.ustavnysud.sk/docDownload/243dce65-e582-424b-9192-96c8e1e67ad3).*
 
 ### § 135
 
@@ -587,6 +787,14 @@ Ustanovenie rieši dôsledky tzv. neoprávnenej stavby, teda situácie, keď nie
   > „Z uvedeného vyplýva, že na zmenu alebo odstránenie (preložku) vetvy kanalizácie podľa žaloby nie je možné aplikovať ustanovenie § 135c OZ o odstránení stavby.“
   *Poznámka:* Vec sa týkala vodnej stavby (verejnej kanalizácie), ktorej zmena alebo odstránenie podlieha režimu zákona č. 364/2004 Z. z.; konanie bolo zastavené pre nedostatok právomoci súdu.
 
+**Preložka namiesto odstránenia prípojky.** Súd rozlíšil pôvodnú dohodnutú trasu a neskoršie napojenie. Aj pre prípad neoprávnenosti tejto časti skúmal účelnosť odstránenia. Zohľadnil využívanie pozemku, zásobovanie vodou aj nesúhlas vlastníka s vecným bremenom. Podľa protinávrhu uložil žalovanému preložku na vlastné náklady (body 27 a 28).
+
+*Okresný súd Košice-okolie, rozsudok zo dňa 29. 6. 2017, [15C/365/2014](https://obcan.justice.sk/content/public/item/ca423008-b82e-4728-8bd5-3f5f0cb0e0ff), ECLI:SK:OSKE3:2017:7514219747.15.*
+
+**Dosah odstránenia na ďalšie osoby.** Krajský súd v bodoch 34 až 38 zohľadnil napojenie viacerých osôb na potrubie a iba občasné využívanie pozemku. Za primerané v tomto prípade považoval presunutie potrubia k hranici pozemkov na náklady žalovaného. Neoprávnenosť spornej časti formuloval podmienene.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 13. 11. 2018, [5Co/141/2018](https://obcan.justice.sk/content/public/item/77fb7b9f-91f8-42b3-94a2-72e86b56ed7b), ECLI:SK:KSKE:2018:7514219747.2.*
+
 ### § 136
 
 **Doslovné znenie:**
@@ -594,6 +802,14 @@ Ustanovenie rieši dôsledky tzv. neoprávnenej stavby, teda situácie, keď nie
 > (2) Spoluvlastníctvo je podielové alebo bezpodielové. Bezpodielové spoluvlastníctvo môže vzniknúť len medzi manželmi.
 
 Ustanovenie otvára Druhú hlavu zákona upravujúcu spoluvlastníctvo a zavádza jeho základné dvojaké členenie. Spoluvlastníctvo znamená, že jedna vec je vo vlastníctve viacerých osôb súčasne, pričom zákon rozlišuje dva typy: podielové spoluvlastníctvo, pri ktorom má každý spoluvlastník presne vymedzený (aj keď nie fyzicky oddelený) podiel na spoločnej veci, a bezpodielové spoluvlastníctvo, ktoré nepozná jednotlivé podiely a môže podľa výslovnej dikcie zákona vzniknúť výlučne medzi manželmi (bezpodielové spoluvlastníctvo manželov, ďalej upravené v § 143 a nasl.). Táto systematika je základom pre celý ďalší výklad spoluvlastníckych vzťahov v zákone.
+
+**Garáže mimo evidencie katastra.** V bodoch 76 až 80 okresný súd porovnal čiastočne rozporné svedecké výpovede s dedičským spisom, darovacou zmluvou a oceneniami, ktoré zahŕňali obe garáže. Suma daru zodpovedala polovici celkovej hodnoty vrátane garáží. Tvrdenie o samostatnom dare jednej z nich sa nepreukázalo. Súd preto zahrnul obe nezapísané stavby do vyporiadania.
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
+**Predmet spoluvlastníctva a stavebné povolenie.** Krajský súd v bode 38 zahrnul do úvahy o predmete spoluvlastníctva aj stavbu budovanú bez stavebného povolenia. O vlastníctve dvoch garáží rozhodol na základe dokazovania o nadobúdacích tituloch. V bode 48 odmietol výhradu výlučného vlastníctva ako nepreukázanú a odkázal na dôvody okresného súdu.
+
+*Krajský súd v Trnave, rozsudok zo dňa 16. 4. 2018, [23Co/430/2017](https://obcan.justice.sk/content/public/item/6c9eaef2-c4ba-40a9-ad27-d001a3de7ec1), ECLI:SK:KSTT:2018:2106217085.7.*
 
 ### § 137
 
@@ -655,6 +871,10 @@ Ustanovenie zakotvuje zákonné predkupné právo ostatných spoluvlastníkov pr
 
 Ustanovenie upravuje primárny, dohodou založený spôsob zrušenia a vyporiadania podielového spoluvlastníctva. Spoluvlastníci majú prednostne možnosť sa dohodnúť na zrušení spoluvlastníckeho vzťahu a na spôsobe vzájomného vyporiadania (napríklad reálnym rozdelením veci, prikázaním veci jednému z nich za náhradu, alebo predajom a rozdelením výťažku), pričom pri nehnuteľnostiach zákon vyžaduje obligatórnu písomnú formu takejto dohody (v nadväznosti na požiadavku vkladu do katastra podľa § 133 ods. 2). Odsek 2 zabezpečuje dôkaznú istotu aj v prípadoch, keď dohoda o vyporiadaní nemusela mať písomnú formu (napríklad pri hnuteľných veciach) – každý spoluvlastník má právo žiadať od ostatných písomné potvrdenie o tom, ako sa fakticky vyporiadali, čo mu slúži ako dôkazný prostriedok pre budúce potreby (napríklad preukázanie vlastníctva voči tretím osobám).
 
+**Zhoda na zrušení a chýbajúca dohoda o deľbe.** Hoci všetci žiadali ukončiť spoluvlastníctvo, nedohodli sa na rozdelení nehnuteľností. V bode 64 súd vysvetlil prednosť dohody a možnosť aj menšinového spoluvlastníka podať návrh, ak dohoda chýba. Samotný skorší záujem o prevod podielu neviedol k uzavretiu kúpnej zmluvy (body 74 a 81).
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
 ### § 142
 
 **Doslovné znenie:**
@@ -673,6 +893,14 @@ Ustanovenie upravuje subsidiárny (súdny) spôsob zrušenia a vyporiadania podi
 - *NS SR* [2Cdo/125/2024](https://obcan.justice.sk/content/public/item/6327e405-f251-4f29-a912-12fb8143d4cf) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-125-2024.md)
   > „Pre nezrušenie a nevyporiadanie podielového spoluvlastníctva nestačí len abstraktné skonštatovanie existencie dôvodov subjektívneho charakteru, dokonca ani ich konkretizácia neznamená automaticky aplikáciu § 142 ods. 2 OZ, pretože spoľahlivo zistené skutkové podklady podložené konkrétnymi dôvodmi súd musí vždy hodnotiť a posúdiť s prihliadnutím na dôležitosť jednotlivých sporných záujmov a na celkovú povahu konkrétneho sporu.“
 
+**Kedy technicky možná deľba domu ustúpi prikázaniu za náhradu.** Na vytvorenie dvoch samostatných jednotiek boli potrebné stavebné práce ocenené v roku 2014 na 4 888,08 eura. Nikto ich nechcel financovať. Súd dom prikázal žalovanej, ktorá v ňom trvalo bývala a nemala iné bývanie. Pozemky rozdelil podľa overeného geometrického plánu s prístupom z dvoch ulíc. Každú nedeliteľnú garáž prikázal tej strane, ktorá k nej mala po rozdelení prístup. Podiely žalobcov, ktorí chceli zostať spoluvlastníkmi, posudzoval v súčte (body 41, 69, 82 až 88). Výpočet náhrady v bode 89 korigoval krajský súd v bode 50 rozsudku 23Co/430/2017.
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
+**Poradie spôsobov vyporiadania pri viacerých veciach.** Pri rozhodovaní rozsudkom súd dodržuje zákonné poradie aj pri zhodnom návrhu strán. Pri pozemkoch umožňovali poloha a prístup samostatné využitie. Prikázanie nedeliteľného domu žalovanej preto neodôvodňovalo, aby získala aj všetky pozemky. Rozdiely v hodnote vyrovnal súd v peniazoch. V bode 50 opravil súčet položiek pripadajúcich žalobcom na 65 590,42 eura. Z celku 183 643,38 eura pripadalo na polovicu 91 821,69 eura. Žalovaná získala majetok za 118 052,96 eura, teda o 26 231,27 eura viac. Súd potvrdil platbu po 8 743,76 eura každému z troch žalobcov. Súčet zaokrúhlených platieb je o cent vyšší ako uvedený rozdiel (body 39 až 41, 45 a 48 až 52).
+
+*Krajský súd v Trnave, rozsudok zo dňa 16. 4. 2018, [23Co/430/2017](https://obcan.justice.sk/content/public/item/6c9eaef2-c4ba-40a9-ad27-d001a3de7ec1), ECLI:SK:KSTT:2018:2106217085.7.*
+
 ### § 143
 
 **Doslovné znenie:**
@@ -682,7 +910,7 @@ Toto ustanovenie otvára Tretiu (v systematike zákona nasledujúcu) hlavu o bez
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/205/2018](https://www.nsud.sk/data/att/5d6/504734.995ee6.pdf) — 25. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-205-2018.md)
+- *NS SR* [5Cdo/205/2018](https://www.nsud.sk/data/att/5d6/504734.995ee6.pdf) — 25. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-205-2018.md)
   > „V ustanovení § 143 OZ sú v závislosti od povahy nadobúdacieho úkonu určené veci, ktoré sú vyňaté z bezpodielového spoluvlastníctva napriek tomu, že boli nadobudnuté za trvania manželstva. Sú nimi veci získané darom, dedením a vydaním v rámci predpisov o reštitúcii majetku len jednému z manželov. Ak jeden z manželov nadobudol do svojho vlastníctva majetok s povinnosťou vyplatiť dedičské podiely iných dedičov a tieto podiely boli za trvania manželstva zaplatené zo spoločných prostriedkov oboch manželov, predstavujú takto vyplatené podiely náklady vynaložené zo spoločného majetku na majetok jedného z manželov.“
 - *NS SR* [8Cdo/196/2018](https://obcan.justice.sk/content/public/item/6bca2999-3168-4547-a49d-5cc016f5facb) — 28. 1. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-196-2018.md)
   > „Obchodný zákonník však nevylučuje obchodný podiel z masy BSM a ani rozsah BSM nijako nemodifikuje tak, ako je vymedzený v § 143 OZ, nevylučuje, že obchodný podiel ako majetková hodnota do BSM patrí.“
@@ -817,6 +1045,10 @@ Toto ustanovenie otvára Tretiu hlavu Druhej časti zákona (Práva k cudzím ve
 - *NS SR* [4Cdo/46/2025](https://obcan.justice.sk/content/public/item/608ddf70-01fb-43de-b137-f986c0ac773e) — 29. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-46-2025.md)
   > „Podľa judikatúry najvyššieho súdu disimulované zmluvné dojednanie, účelom ktorého bolo, aby pohľadávka veriteľa bola uspokojená tak, že na neho prejde vlastnícke právo k veci slúžiacej (podľa ich skutočnej vôle ako záloh) na zabezpečenie pohľadávky, predstavuje dojednanie spôsobu realizácie záložného práva spôsobom, ktorý nie je zákonom dovolený a prieči sa § 552 OZ v spojení s § 151a až § 151j OZ (sp. zn. 3Cdo/144/2010). Obdobne podľa judikatúry najvyššieho súdu zmluva, ktorej skutočným účelom je uspokojenie pohľadávky záložného veriteľa tým, že založená vec prechádza do jeho vlastníctva, je v rozpore s účelom záložného práva (§ 552 OZ v spojení s § 151a až § 151j OZ) a je neplatná, lebo obchádza zákon“
 
+**Zabezpečenie pôžičky a prisvojenie vozidla.** Najvyšší súd pri posudzovaní trestnej zodpovednosti konateľa záložného veriteľa vychádzal z účelu záložnej zmluvy. Vozidlo slúžilo na zabezpečenie pôžičky 1 500 eur. V okolnostiach prípadu považoval zmenu evidencie držiteľa v rozpore s dohodnutým účelom ešte pred splatnosťou za prisvojenie zverenej veci. Neskorší predaj tento postup zavŕšil.
+
+*NS SR, uznesenie zo dňa 18. 5. 2021, [4Tdo/2/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172039), ECLI:SK:NSSR:2021:8117010989.1.*
+
 ### § 151b
 
 **Doslovné znenie:**
@@ -826,6 +1058,10 @@ Toto ustanovenie otvára Tretiu hlavu Druhej časti zákona (Práva k cudzím ve
 > (4) Záloh môže byť v zmluve o zriadení záložného práva určený jednotlivo, čo sa týka množstva a druhu alebo iným spôsobom tak, aby kedykoľvek počas trvania záložného práva bolo možné záloh určiť.
 
 Ustanovenie vymedzuje právne tituly (dôvody) vzniku záložného práva a formálne aj obsahové náležitosti zmluvy o jeho zriadení. Odsek 1 uvádza štyri alternatívne tituly: písomnú zmluvu (najčastejší spôsob v praxi), schválenú dohodu dedičov o vyporiadaní dedičstva, rozhodnutie súdu alebo správneho orgánu, alebo priamo zákon (tzv. zákonné záložné právo, napríklad na zabezpečenie niektorých verejnoprávnych pohľadávok); pri hnuteľných veciach zákon pripúšťa výnimku z písomnej formy, ak záložné právo vzniká už samotným odovzdaním veci (tzv. ručná záloha, ktorá sa tradične viaže na fyzickú držbu zálohu záložným veriteľom). Odsek 2 stanovuje minimálne obsahové náležitosti zmluvy – určenie zabezpečenej pohľadávky a zálohu – bez ktorých by zmluva nemohla plniť svoju zabezpečovaciu funkciu. Odsek 3 rieši situáciu, keď zmluva neurčuje presnú hodnotu zabezpečenej pohľadávky (napríklad pri budúcich alebo opakujúcich sa pohľadávkach) – v takom prípade sa vyžaduje určenie najvyššej hodnoty istiny, do ktorej sa pohľadávka zabezpečuje, čo poskytuje tretím osobám (najmä ďalším potenciálnym veriteľom) informáciu o maximálnom rozsahu zaťaženia zálohu. Odsek 4 umožňuje flexibilné určenie zálohu, ktorý nemusí byť vždy vymedzený úplne individuálne, ale postačuje, ak je určiteľný podľa množstva, druhu alebo iným spôsobom kedykoľvek počas trvania záložného práva (čo je relevantné najmä pri záložnom práve na súbor vecí alebo na meniaci sa majetok, napríklad zásoby tovaru).
+
+**Určenie zálohu v zmluve z roku 2002.** Pri použití vtedajšieho ods. 4 súd skúmal, či možno zachovať zaťaženie aspoň časti patriacej záložcovi. Zmluva označovala stavbu ako celok. Konkrétny podiel nevymedzila a neobsahovala ani prílohu, z ktorej by ho bolo možné určiť. Súd preto čiastočné zachovanie zálohu neprijal. Odvolací súd neskôr potvrdil výrok sčasti z iných dôvodov.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 14. 10. 2013, [17C/51/2007](https://obcan.justice.sk/content/public/item/9ff16e58-0c4d-408e-8be9-4ad7ceeda143), ECLI:SK:OSBA1:2013:1107205981.13.*
 
 ### § 151c
 
@@ -847,6 +1083,18 @@ Ustanovenie vymedzuje okruh pohľadávok, ktoré možno záložným právom zabe
 > (6) Akákoľvek dohoda zakazujúca zriadiť záložné právo je neúčinná voči tretím osobám.
 
 Toto ustanovenie vymedzuje širokú škálu predmetov, ktoré môžu slúžiť ako záloh, a rozsah, na ktorý sa záložné právo vzťahuje. Odsek 1 zakotvuje základnú požiadavku prevoditeľnosti predmetu zálohu (keďže záložný veriteľ musí byť schopný záloh v prípade neuspokojenia speňažiť) a explicitne pripúšťa ako záloh nielen individuálne veci, práva, iné majetkové hodnoty, byty a nebytové priestory, ale aj súbor vecí, práv či majetkových hodnôt, podnik alebo časť podniku, alebo inú hromadnú vec – táto konštrukcia umožňuje napríklad zriadenie záložného práva na celý podnik ako predmet obchodnoprávneho obratu, čo je významné práve na priesečníku s Obchodným zákonníkom. Odsek 2 určuje rozsah pôsobnosti záložného práva nad rámec samotného zálohu: záložné právo sa štandardne vzťahuje aj na súčasti, plody, úžitky a príslušenstvo zálohu, s tým, že pri plodoch a úžitkoch trvá táto väzba len do ich oddelenia od zálohu, ak zmluva neurčuje inak. Odsek 3 vyžaduje, aby záloh (vec, byt, nebytový priestor, právo, iná majetková hodnota) patril záložcovi, teda tomu, kto záložné právo zriaďuje – nemožno v zásade platne založiť cudziu vec bez súhlasu jej vlastníka. Odsek 4 rozširuje možnosť zriadenia záložného práva aj na budúce veci, práva alebo hodnoty (teda tie, ktoré záložca ešte len nadobudne, prípadne ktoré ešte len vzniknú, alebo ktorých vznik závisí od splnenia podmienky), čo umožňuje napríklad zabezpečenie budúcich pohľadávok rozostavanou stavbou. Odsek 5 pripúšťa zabezpečenie jednej pohľadávky viacerými samostatnými zálohmi súčasne, čo poskytuje veriteľovi väčšiu mieru istoty pri rozsiahlejších záväzkoch. Odsek 6 stanovuje, že prípadná zmluvná dohoda medzi záložcom a inou osobou (napríklad pôvodným veriteľom pri inom záväzku), ktorá by zakazovala zriadiť záložné právo (tzv. negatívny záväzok nezriaďovať ďalšie zálohy), nemá účinky voči tretím osobám – takáto dohoda teda môže zakladať len obligačnú zodpovednosť medzi jej stranami, ale nebráni platnému zriadeniu záložného práva v prospech tretej osoby, ktorá o zákaze nemusí ani vedieť.
+
+**Dobrá viera pri zmluve z roku 2002.** Súd pri výklade vtedajšieho ods. 1 obmedzil vznik záložného práva z dobrej viery na hnuteľné veci. Dobromyseľnosť banky spochybnil aj skutkovo, keďže záložná zmluva upozorňovala na vklad zmluvy o výstavbe. Odvolací súd potvrdil výrok sčasti z iných dôvodov.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 14. 10. 2013, [17C/51/2007](https://obcan.justice.sk/content/public/item/9ff16e58-0c4d-408e-8be9-4ad7ceeda143), ECLI:SK:OSBA1:2013:1107205981.13.*
+
+**Dobromyseľnosť pri prijatí zálohu v roku 1992.** Okresný súd pri posudzovaní vtedajšieho odseku 1 skúmal, z akých objektívnych skutočností mohol záložný veriteľ vychádzať pri uzavretí zmluvy a prijatí zálohu. Subjektívne presvedčenie záložcu o vlastníctve pozemkov nepovažoval za dostatočný podklad pre dobromyseľnosť veriteľa. Návrh na určenie záložného práva zamietol.
+
+*Okresný súd Bratislava II, rozsudok zo dňa 8. 9. 2015, [24Cb/235/2013](https://obcan.justice.sk/content/public/item/ec2fc150-436b-4744-8457-6879ee96ad4c), ECLI:SK:OSBA2:2015:1213241377.4.*
+
+**Čas a adresát podkladov.** Pri hodnotení dobromyseľnosti v čase uzavretia záložnej zmluvy z 2. apríla 1992 krajský súd skúmal, čo mohlo ovplyvniť rozhodnutie veriteľa. Poukázal na vyhlásenia, ktoré mu neboli adresované, a na list vlastníctva až z augusta 1993 bez podpisu a pečiatky. Potvrdil záver o chýbajúcej dobromyseľnosti podľa historického znenia ustanovenia (body 98 až 102).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 29. 11. 2016, [2Cob/5/2016](https://obcan.justice.sk/content/public/item/3c1500f1-b1f0-4be7-a129-7fe04e886757), ECLI:SK:KSBA:2016:1213241377.1.*
 
 ### § 151e
 

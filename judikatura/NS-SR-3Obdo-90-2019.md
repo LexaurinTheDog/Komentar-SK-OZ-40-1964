@@ -6,7 +6,7 @@
 | Spisová značka | 3Obdo/90/2019 |
 | ECLI | ECLI:SK:NSSR:2020:5716206737.1 |
 | Dátum rozhodnutia | 24. 6. 2020 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/452/511493.ce89ca.pdf) |
 
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)

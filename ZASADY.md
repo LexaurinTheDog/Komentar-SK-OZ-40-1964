@@ -33,6 +33,9 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 
 ### [§ 33](01-chapter.md)
 
+
+**Zrušené uznesenie.** Nález Ústavného súdu SR II. ÚS 350/2021 z 27. 10. 2022. Podrobnosti sú v karte rozhodnutia.
+
 - *NS SR* [3Obdo/65/2020](judikatura/NS-SR-3Obdo-65-2020.md) ([plný text](https://www.nsud.sk/data/att/546/507414.134813.pdf)) — 25. 11. 2020, uznesenie, citovaná pasáž
   > „Ak v prípade konania jedného člena štatutárneho orgánu právnickej osoby nebol dodržaný predpísaný spôsob konania v jej mene (napr. vyžadovalo sa spoločné konanie dvoch členov štatutárneho orgánu), sa musí vychádzať z tohto stavu a nie je prípustné prihliadať na skutočnosti, ktoré nastanú neskôr (napr. keď druhý člen štatutárneho orgánu konanie iného člena dodatočne schváli). Keďže ide o priame konanie v mene právnickej osoby, neprichádza - na rozdiel od zastúpenia (k tomu viď § 33 ods. 2 Občianskeho zákonníka“
   >
@@ -259,6 +262,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 ### [§ 22](01-chapter.md)
 
 - *NS SR* [2Obdo/30/2020](judikatura/NS-SR-2Obdo-30-2020.md) ([plný text](https://www.nsud.sk/data/att/7e4/638627.c4aa25.pdf)) — 29. 4. 2021, rozsudok, citovaná pasáž
+  **Rozsudok bol zrušený.** Ústavný súd SR nálezom IV. ÚS 62/2022 z 26. mája 2022 (ECLI:SK:USSR:2022:4.US.62.2022.2, výrok 2, body 40 až 45) vec vrátil najvyššiemu súdu. Všeobecná úvaha o strete záujmov nedala odpoveď na konkrétnu námietku. Splnomocnenec rozhodoval za jediného spoločníka pri výkone pôsobnosti valného zhromaždenia a následne uzavrel sám so sebou zmluvu, ktorou na seba bezodplatne previedol obchodný podiel. Najvyšší súd mal vysvetliť aj význam týchto okolností pre posúdenie obmedzenia práv spoločníka podľa § 131 ods. 2 Obchodného zákonníka. Z nálezu nemožno vyvodiť, že ústavný súd sám rozhodol o neplatnosti napadnutého rozhodnutia spoločníka.
   > „V prípadoch zastúpenia konanie v rozpore záujmov upravuje ustanovenie § 22 ods. 2 Občianskeho zákonníka, v zmysle ktorého zastupovať iného nemôže ten, koho záujmy sú v rozpore so záujmami zastúpeného. Cieľom negatívneho vymedzenia osoby zástupcu je ochrana zastúpenej osoby pred neželateľnými následkami kolízie záujmov, ktorá hrozí najmä vtedy, ak sám zástupca je treťou stranou (samovstup zástupcu), zástupca koná aj ako zástupca pre tretiu stranu (sluha dvoch pánov) a zástupca je v značnej miere ovplyvnený záujmami tretej strany.“
   >
   > „Ústrednou myšlienkou stretu záujmov je preto ochrana samotného zastúpeného, teda prioritou je sledovanie dobra, práv a záujmov zastúpeného, pričom favorizujú sa záujmy zastúpeného, nie zástupcu.“
@@ -321,7 +325,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 
 ### [§ 35](01-chapter.md)
 
-- *NS SR* [2Obdo/5/2022](judikatura/NS-SR-2Obdo-5-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7)) — 28. 2. 2023, rozsudok, citovaná pasáž
+- *NS SR* [2Obdo/5/2022](judikatura/NS-SR-2Obdo-5-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/d8cd1a71-02a1-441d-8119-ab68f5f9d9e7)) — 28. 2. 2023, uznesenie, citovaná pasáž
   > „Dovolací súd uvádza, že platnosť právneho úkonu možno posudzovať s ohľadom na okolnosti, existujúce v čase jeho uskutočnenia. A teda, ak právny úkon, ktorý v čase jeho uskutočnenia zodpovedal všetkým zákonným požiadavkám a bol preto platný, sa v dôsledku skutočností, ktoré nastali po jeho vzniku, nemôže stať dodatočne neplatným a naopak (rovnako aj rozhodnutie sp. zn. 1MObdoV/16/2006). Pokiaľ ide o obsah právneho úkonu, ustanovenie § 35 ods. 2 OZ predpokladá, že o obsahu právneho úkonu môže vzniknúť pochybnosť z hľadiska jeho určitosti, alebo zrozumiteľnosti, a pre tento prípad zákon formuluje výkladové pravidlá, ktoré ukladajú súdu povinnosť tieto pochybnosti odstrániť výkladom založeným na tom, že okrem jazykového vyjadrenia právneho úkonu slovne (nie len konkludentne podľa § 35 ods. 3 OZ) podrobiť skúmaniu i vôľu, resp. úmysel konajúcich osôb.“
 
 ### [§ 40](01-chapter.md)
@@ -363,7 +367,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 
 ### [§ 442](03-chapter.md)
 
-- *NS SR* [6Cdo/402/2015](judikatura/NS-SR-6Cdo-402-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/de1d1da1-7836-4c60-9f0d-7110f7766304)) — 28. 4. 2016, rozsudok, citovaná pasáž
+- *NS SR* [6Cdo/402/2015](judikatura/NS-SR-6Cdo-402-2015.md) ([plný text](https://obcan.justice.sk/content/public/item/de1d1da1-7836-4c60-9f0d-7110f7766304)) — 28. 4. 2016, uznesenie, citovaná pasáž
   > „Odvolací súd vychádzal správne z úsudku, že zákon č. 58/1969 Zb. nepodáva definíciu pojmu škody, neupravuje rozsah jej náhrady a ani spoluzavinenie poškodeného, a preto v súlade s ustanovením § 20 citovaného zákona treba na právne vzťahy v tomto smere aplikovať príslušné ustanovenia všeobecnej úpravy obsiahnuté v Občianskom zákonníka (§ 442 a § 441 OZ). V dôvodoch jeho rozhodnutia sa správne uvádza aj to, že sa uhrádza skutočná škoda a to, čo poškodenému ušlo a že škodou sa rozumie ujma, ktorá nastala v majetkovej sfére poškodeného spočívajúca v zmenšení jeho majetku a je objektívne vyjadrená peniazmi a napraviteľná poskytnutím peňažného plnenia.“
 
 ### [§ 126](02-chapter.md)
@@ -473,7 +477,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 
 ### [§ 143](02-chapter.md)
 
-- *NS SR* [5Cdo/205/2018](judikatura/NS-SR-5Cdo-205-2018.md) ([plný text](https://www.nsud.sk/data/att/5d6/504734.995ee6.pdf)) — 25. 2. 2021, rozsudok, citovaná pasáž
+- *NS SR* [5Cdo/205/2018](judikatura/NS-SR-5Cdo-205-2018.md) ([plný text](https://www.nsud.sk/data/att/5d6/504734.995ee6.pdf)) — 25. 2. 2021, uznesenie, citovaná pasáž
   > „V ustanovení § 143 OZ sú v závislosti od povahy nadobúdacieho úkonu určené veci, ktoré sú vyňaté z bezpodielového spoluvlastníctva napriek tomu, že boli nadobudnuté za trvania manželstva. Sú nimi veci získané darom, dedením a vydaním v rámci predpisov o reštitúcii majetku len jednému z manželov. Ak jeden z manželov nadobudol do svojho vlastníctva majetok s povinnosťou vyplatiť dedičské podiely iných dedičov a tieto podiely boli za trvania manželstva zaplatené zo spoločných prostriedkov oboch manželov, predstavujú takto vyplatené podiely náklady vynaložené zo spoločného majetku na majetok jedného z manželov.“
 - *NS SR* [8Cdo/196/2018](judikatura/NS-SR-8Cdo-196-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/6bca2999-3168-4547-a49d-5cc016f5facb)) — 28. 1. 2020, rozsudok, citovaná pasáž
   > „Obchodný zákonník však nevylučuje obchodný podiel z masy BSM a ani rozsah BSM nijako nemodifikuje tak, ako je vymedzený v § 143 OZ, nevylučuje, že obchodný podiel ako majetková hodnota do BSM patrí.“
@@ -578,6 +582,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 ### [§ 603](05-chapter.md)
 
 - *NS SR* [3Cdo/48/2024](judikatura/NS-SR-3Cdo-48-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/9728b5c1-e422-4355-97ef-8e4eeae33a4b)) — 29. 10. 2025, uznesenie, citovaná pasáž
+  **Zrušené uznesenie.** Ústavný súd SR nálezom III. ÚS 156/2026 z 1. júla 2026 (výrok 2, body 10 až 14) uznesenie zrušil a vec vrátil najvyššiemu súdu. Dovolací súd odmietol ako skutkovú otázku, či výrok o neplatnosti zámennej zmluvy musí označiť aj prevedené podiely druhej zmluvnej strany. Podľa ústavného súdu išlo o právnu otázku. Pri posúdení naliehavého právneho záujmu ústavný súd porušenie práv nezistil.
   > „Výber právneho prostriedku oprávneného vlastníka smerujúceho k náprave dôsledkov porušenia jeho predkupného práva je plne v jeho autonómii. Aj napriek tomu, že oprávnený spoluvlastník má možnosť výberu z uvedených právnych možností, ich kumulácia je vylúčená (rozhodnutie najvyššieho súdu sp. zn. 2Cdo/91/2008). V prípade rôznych súdnych žalôb musí súd vždy uprednostniť riešenie neplatnosti právneho úkonu, s ktorým expressis verbis počíta aj samotný zákonodarca v § 40a Občianskeho zákonníka.“
 - *NS SR* [7Cdo/178/2023](judikatura/NS-SR-7Cdo-178-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8ada0393-965f-4a7c-8428-d7bdd883a1d8)) — 28. 8. 2025, rozsudok, citovaná pasáž
   > „Opomenutý spoluvlastník sa nemôže domáhať nahradenia prejavu vôle na uzavretie darovacej zmluvy, pretože darovanie je osobitný právny úkon založený na dobrovoľnosti a bezodplatnosti, ktorý nemožno v takomto prípade súdnou cestou nahradiť. Podstatou predkupného práva je právo na kúpu veci.“
@@ -652,7 +657,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 
 ### [§ 46](01-chapter.md)
 
-- *NS SR* [2Cdo/133/2017](judikatura/NS-SR-2Cdo-133-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/d3604f13-10f6-44c7-9112-a3fe68e5bcab)) — 27. 9. 2018, rozsudok, citovaná pasáž
+- *NS SR* [2Cdo/133/2017](judikatura/NS-SR-2Cdo-133-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/d3604f13-10f6-44c7-9112-a3fe68e5bcab)) — 27. 9. 2018, uznesenie, citovaná pasáž
   > „Medzi podstatné zložky kúpnej zmluvy patrí nielen údaj o predmete kúpy, ale aj uvedenie kúpnej ceny. Ak má mať kúpna zmluva písomnú formu, musí byť písomne zachytená, teda aj kúpna cena v tejto zmluve dojednaná“
   >
   > „Neuzatvorenie kúpnych zmlúv v písomnej forme znamenalo nemožnosť vzniku platných kúpnych zmlúv. Úvaha súdov nižších inštancií o platnosti kúpnych zmlúv by bola správna v prípade, ak by zákon nevyžadoval písomnú formu zmluvy a k jej uzavretiu by postačovala neformálna zhoda účastníkov na jej obsahu.“
@@ -695,7 +700,7 @@ Vyťažených bolo 142 judikatúrnych téz z 124 miestnych rozhodnutí.
 
 ### [§ 42b](01-chapter.md)
 
-- *NS SR* [3Obdo/90/2019](judikatura/NS-SR-3Obdo-90-2019.md) ([plný text](https://www.nsud.sk/data/att/452/511493.ce89ca.pdf)) — 24. 6. 2020, rozsudok, citovaná pasáž
+- *NS SR* [3Obdo/90/2019](judikatura/NS-SR-3Obdo-90-2019.md) ([plný text](https://www.nsud.sk/data/att/452/511493.ce89ca.pdf)) — 24. 6. 2020, uznesenie, citovaná pasáž
   > „Záver, že by sa veriteľ nemohol domáhať určenia neúčinnosti právneho úkonu dlžníka voči tretej osobe, z ustanovenia § 42b ods. 4 Občianskeho zákonníka nevyplýva.“
   >
   > „V kontexte rozhodovanej veci je nesprávnosť záverov súdov nižšej inštancie zvýraznená tým, že žalobca by pri ich akceptácii nemal žiadnu možnosť brániť sa proti ukracujúcemu právnemu úkonu dlžníka … v dôsledku čoho bolo vylúčené aj právo žalobcu domáhať sa voči uvedenej spoločnosti aj nároku na náhradu podľa § 42b ods. 4 Občianskeho zákonníka, keďže toto je podmienené existenciou právoplatného rozsudku, ktorým bola vyslovená neúčinnosť právneho úkonu dlžníka, a súčasná nemožnosť uspokojenia sa veriteľa z toho, čo ušlo z dlžníkovho majetku neúčinným právnym úkonom.“

@@ -31,6 +31,10 @@ Ide o jedno z najčastejšie aplikovaných ustanovení o bezdôvodnom obohatení
 - *NS SR* [2Cdo/83/2024](https://obcan.justice.sk/content/public/item/001129b5-ed62-4973-9d63-62191bee9a92) — 26. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-83-2024.md)
   > „Je potrebné zdôrazniť, že toto ustanovenie nebolo novelizované od prijatia Občianskeho zákonníka; pôvodne ako ustanovenie týkajúce sa zodpovednosti za majetkový prospech; po zmene spoločenských pomerov ako bezdôvodné obohatenie.“
 
+**Budovu prevzal vlastník, cenu mal vrátiť predávajúci.** Krajský súd považoval povinnosť kupujúcich z neplatnej zmluvy za splnenú odovzdaním budovy skutočnému vlastníkovi. Nárok na vrátenie ceny smeroval podľa súdu správne proti predávajúcemu. Výrokom určil pravosť a výšku pohľadávky proti podstate v sume 398 327 €.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 25. 5. 2016, [1Cbi/16/2014](https://obcan.justice.sk/content/public/item/8e484bab-d4a6-4dea-801f-744529360456), ECLI:SK:KSBA:2016:1014202189.4.*
+
 ### § 458
 
 **Doslovné znenie:**
@@ -44,6 +48,14 @@ Ustanovenie konkretizuje spôsob a rozsah vydania bezdôvodného obohatenia. Zá
 
 - *NS SR* [3Obdo/80/2019](https://www.nsud.sk/data/att/91e/638957.763c27.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-80-2019.md)
   > „Pokiaľ ide o samotný spôsob vyporiadania podľa § 351 ods. 2 Obchodného zákonníka, tento Obchodný zákonník výslovne neupravuje, preto prichádza do úvahy analogické použitie ustanovenia § 458 ods. 1 Občianskeho zákonníka, keďže sa jedná o ustanovenie, ktoré je svojou povahou, obsahom a účelom najbližšie (viď ustanovenie § 853 ods. 1 Občianskeho zákonníka), keďže upravuje vzájomné vyporiadanie zmluvných strán po odstúpení od zmluvy uzatvorenej podľa Občianskeho zákonníka … znamená, že ak neexistuje osobitná dohoda zmluvných strán, sú si zmluvné strany povinné vrátiť poskytnuté plnenie. Ak pri vzájomnom vyporiadaní nie je možná naturálna reštitúcia, musí sa poskytnúť peňažná náhrada (rovnako aj 1Obdo/5/2012).“
+
+**Ocenenie už vykonaných prác.** Účtovnícke a administratívne služby nebolo možné vrátiť v pôvodnej podobe. Súd použil kontrolný znalecký posudok č. 4/2012, ktorý pri 710 hodinách stanovil obvyklú cenu na 3 133,23 €. Po pripočítaní nesporných výdavkov 711,01 € dosiahla peňažná náhrada 3 844,24 €.
+
+*Okresný súd Trenčín, rozsudok zo dňa 3. 4. 2013, [36Cb/350/2008](https://obcan.justice.sk/content/public/item/99ffe537-9dcd-41e1-a38e-318814fb73ba), ECLI:SK:OSTN:2013:3108207905.15.*
+
+**Odber povrchovej vody bez písomnej zmluvy.** Ako podnet na ďalšie konanie senát pripomenul obdobné spory, v ktorých sa zisťoval peňažný ekvivalent prijatého plnenia pri platbách nižších než fakturovaná suma. Túto úvahu výslovne pripojil nad rámec dôvodu zrušenia. Sám výšku ani právny základ nároku neurčil (body 26 až 28).
+
+*Najvyšší súd SR, uznesenie zo dňa 29. 5. 2020, [4Obdo/31/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126022), ECLI:SK:NSSR:2020:8812214013.1.*
 
 ### § 458a
 
@@ -349,6 +361,14 @@ Ustanovenie otvára piatu hlavu upravujúcu ochranu oprávneného (pravého) ded
 
 Toto ustanovenie chráni dobrú vieru tretích osôb, ktoré nadobudli majetok od nepravého dediča ešte predtým, než sa ukázalo, že dedičstvo bolo potvrdené nesprávnej osobe. Ide o výnimku zo všeobecnej zásady, že nikto nemôže previesť na iného viac práv, než sám má (nemo plus iuris ad alium transferre potest quam ipse habet) – ak by táto zásada platila bez výnimky, mohol by pravý dedič žiadať vydanie majetku aj od dobromyseľných tretích nadobúdateľov, čo by výrazne oslabilo dôveryhodnosť právoplatného potvrdenia dedičstva súdom ako titulu na nakladanie s dedičstvom. Zákon preto uprednostňuje ochranu právnej istoty v obchodnom styku a dôvery v právoplatné súdne rozhodnutie pred záujmom pravého dediča, ktorý sa v takomto prípade môže domáhať už len náhrady (vrátane vydania prijatej protihodnoty) voči nepravému dedičovi podľa § 485, nie voči dobromyseľnému tretiemu nadobúdateľovi. Táto ochrana sa vzťahuje len na dobromyseľných nadobúdateľov – ak tretia osoba vedela alebo mohla vedieť o nesprávnosti potvrdenia dedičstva, ochrana sa na ňu nevzťahuje.
 
+**Pravý dedič a cudzí majetok.** Predávajúci bol dedičom svojho otca, ktorému však podiel nepatril. Po predchodcovi skutočných spoluvlastníkov mu dedičstvo nikto nepotvrdil. V bode 15 preto súd vylúčil ochranu kupujúceho podľa § 486 už pre chýbajúce postavenie nepravého dediča. Dobrou vierou pri kúpe sa samostatne zaoberal pri hodnotení chyby katastra v bode 20.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 16. 5. 2018, [6Co/83/2016](https://obcan.justice.sk/content/public/item/0f335e49-5da3-42e2-9bc6-1842e7d37b16), ECLI:SK:KSBA:2018:1408216179.13.*
+
+**Po ktorom poručiteľovi sa dedilo.** Ústavný súd v bodoch 32 až 35 akceptoval rozlíšenie dvoch dedičských konaní. Prevodca bol oprávneným dedičom po vlastnom predchodcovi a na dedení po predchodcovi žalovaných sa nezúčastnil. Preto obstál záver, že kupujúcu v tomto spore § 486 nechráni.
+
+*Ústavný súd SR, uznesenie zo dňa 26. 1. 2022, [I. ÚS 47/2022](https://www.ustavnysud.sk/docDownload/243dce65-e582-424b-9192-96c8e1e67ad3).*
+
 ### § 487
 
 **Doslovné znenie:**
@@ -450,6 +470,10 @@ Ustanovenie upravuje zmluvné dojednanie o odstupnom, teda o peňažnej (alebo i
 
 Toto ustanovenie zakotvuje vyvrátiteľnú právnu domnienku výkladu plnenia poskytnutého ešte pred formálnym uzavretím zmluvy. Ak niektorý z budúcich účastníkov zmluvy poskytne druhej strane plnenie (typicky peňažnú sumu) ešte pred tým, než sa zmluva definitívne uzavrie, zákon toto plnenie kvalifikuje ako preddavok (zálohu) na budúce plnenie zo zmluvy, nie napríklad ako záväzný záväzok uzavrieť zmluvu, ani ako odstupné alebo zábezpeku v užšom zmysle. Praktický význam tejto domnienky spočíva v tom, že ak zmluva napokon nebude uzavretá, poskytnuté plnenie sa musí vrátiť podľa zásad o bezdôvodnom obohatení (§ 451 a nasl.), keďže preddavok stráca svoj právny dôvod, ak sa neuskutoční zmluva, na ktorej splnenie mal preddavok slúžiť. Táto domnienka je vyvrátiteľná – ak strany preukázateľne dohodli iný charakter takéhoto skoršieho plnenia (napríklad ako zálohu podľa § 497 spojenú s právom na odstúpenie, alebo ako samostatnú pôžičku), uplatní sa táto odlišná dohoda namiesto domnienky preddavku.
 
+**Záloha pri následnom uzavretí zmluvy.** Krajský súd v bode 36 spojil platby kupujúcich s povinnosťou v podpísanej zmluve. Posúdil ich ako čiastočné plnenie budúceho záväzku. Kupujúcim preto podľa súdu nevznikla pohľadávka na vrátenie zálohy, ktorú by museli uplatniť v reštrukturalizácii.
+
+*Krajský súd v Žiline, rozsudok zo dňa 30. 4. 2020, [14CoKR/10/2019](https://obcan.justice.sk/content/public/item/738a87fa-f516-4b2d-909b-4e89fb4eea0d), ECLI:SK:KSZA:2020:5114208482.3.*
+
 ### § 499
 
 **Doslovné znenie:**
@@ -548,6 +572,8 @@ Ustanovenie priznáva nadobúdateľovi popri hlavných nárokoch zo zodpovednost
 
 Toto ustanovenie objasňuje vzťah medzi zodpovednosťou za vady a všeobecnou zodpovednosťou za škodu, ktoré predstavujú dva samostatné, vzájomne sa nevylučujúce nároky. Ak vadné plnenie spôsobí nadobúdateľovi škodu presahujúcu rámec samotnej vady veci (napríklad následnú škodu na inom majetku nadobúdateľa spôsobenú vadnou vecou, alebo ušlý zisk z dôvodu nemožnosti vec riadne užívať), môže si nadobúdateľ popri uplatnení reklamačných nárokov podľa § 507 uplatniť aj samostatný nárok na náhradu takejto škody podľa všeobecných ustanovení o zodpovednosti za škodu. Ustanovenie tak zabraňuje výkladu, podľa ktorého by sústava reklamačných nárokov (oprava, výmena, zľava, odstúpenie) predstavovala vyčerpávajúcu a exkluzívnu úpravu dôsledkov vadného plnenia – nadobúdateľ má naopak možnosť kumulovať oba typy nárokov, pokiaľ sú splnené predpoklady pre ich vznik (najmä pri náhrade škody vrátane preukázania príčinnej súvislosti a rozsahu škody presahujúcej rámec samotnej vady).
 
+<a name="judex-511"></a>
+
 ### § 511
 
 **Doslovné znenie:**
@@ -569,6 +595,22 @@ Ustanovenie upravuje inštitút solidárnych (spoločných a nerozdielnych) záv
   > „ktorý upravuje vzťah solidárnych dlžníkov voči veriteľovi. Podľa tohto ustanovenia môže veriteľ požadovať celé plnenie od ktoréhokoľvek solidárneho dlžníka. Ak splní dlh jeden z dlžníkov, povinnosť ostatných zanikne“
   >
   > „Z hľadiska vzťahu medzi poškodeným a viacerými škodcami to znamená, že poškodený môže požadovať náhradu škody v plnom rozsahu od ktoréhokoľvek škodcu, pričom má možnosť vybrať si toho, koho považuje za finančne najzdatnejšieho a ktorý pravdepodobne bude schopný nahradiť celú škodu.“
+
+**Voľba veriteľa a právoplatnosť voči jednotlivým dlžníkom.** Kým odsek 1 určuje, od koho môže veriteľ žiadať plnenie, pri spoločnej žalobe treba skúmať aj výsledok konania voči každému dlžníkovi osobitne. K príkladu pri náhrade škody pozri [§ 438](03-chapter.md#judex-438).
+
+Platobný rozkaz nebolo možné doručiť štvrtému žalovanému, ktorý zomrel. Prví traja žalovaní nepodali odpor. Keďže sa o povinnosti každého solidárneho dlžníka dalo rozhodnúť samostatne, voči týmto trom mal platobný rozkaz účinky právoplatného rozsudku. Najvyšší súd zrušil uznesenie odvolacieho súdu a vec mu vrátil. Účinky doručovania a nepodania odporu posudzoval ešte podľa § 91 ods. 1 a § 174 ods. 1 OSP.
+
+*NS SR, uznesenie z 29. januára 2019, [5Cdo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133014), ECLI:SK:NSSR:2019:7615214034.1, body 17 až 21 a 24.*
+
+**Škodca a poisťovateľ.** Samotná možnosť žalovať oboch nestačí na uloženie povinnosti plniť spoločne a nerozdielne. Najvyšší súd v bode 4.1 rozsudku 3Cdo/18/2016 vysvetlil, prečo úvaha súdu nemôže nahradiť chýbajúci právny základ solidarity. Veľký senát neskôr rozlíšil dva samostatné nároky s odlišným právnym dôvodom. V posudzovanej veci mal výrok vyjadriť, že plnením jedného zaniká v rozsahu plnenia povinnosť druhého.
+
+*NS SR, rozsudok z 22. júna 2016, [3Cdo/18/2016](https://obcan.justice.sk/content/public/item/26a5be18-910d-47a7-9e58-0fe449e15fad), ECLI:SK:NSSR:2016:8311201982.1, bod 4.1.*
+
+*NS SR, veľký senát občianskoprávneho kolégia, uznesenie z 12. mája 2026, [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b), ECLI:SK:NSSR:2026:8323200792.1, výrok a body 73 až 76 a 79 až 82.*
+
+**Dôsledok pre dokazovanie.** Po vrátení veci krajský súd uložil súdu prvej inštancie zistiť, či pôvodní žalovaní medzičasom plnili a v akom rozsahu. Až podľa tohto zistenia mal pri prípadnom vyhovení žalobe formulovať povinnosť poisťovateľa.
+
+*Krajský súd v Prešove, uznesenie z 3. júla 2026, [13Co/23/2026](https://obcan.justice.sk/content/public/item/d89d9d68-5d69-431b-b163-68338007e46f), ECLI:SK:KSPO:2026:8323200792.2, výrok a body 16 až 22.*
 
 ### § 512
 
@@ -622,6 +664,38 @@ Toto zásadné ustanovenie upravuje omeškanie dlžníka (mora debitoris) a jeho
 
 - *NS SR* [5Cdo/29/2024](https://obcan.justice.sk/content/public/item/339ff408-fdc5-4045-bcc3-d63bca461769) — 30. 4. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-29-2024.md)
   > „Právo veriteľa odstúpiť od zmluvy, zakotvené v § 517 ods. 1 Občianskeho zákonníka je právom majetkovým, ktoré sa premlčuje v trojročnej premlčacej dobe podľa § 101 Občianskeho zákonníka. Tento záver je v rozhodovacej praxi súdov prijímaný jednoznačne. Ak dlžník dôvodne namietne premlčanie tohto práva veriteľa, účinky odstúpenia od zmluvy voči nemu nenastanú.“
+
+<a name="judex-517"></a>
+
+#### Judikatúra k odseku 2 — Úroky z peňažného zadosťučinenia
+
+Žalobcovia žiadali úroky z náhrady nemajetkovej ujmy už odo dňa nasledujúceho po doručení žaloby. Pri náhrade za zásah do osobnostných práv však sumu aj povinnosť zaplatiť založilo až rozhodnutie súdu. Na určenie prvého dňa omeškania treba z výroku zistiť lehotu na plnenie a určiť, kedy uplynula. Podľa NS SR „nemôže dôjsť k omeškaniu skôr ako dňom nasledujúcim po uplynutí lehoty na plnenie určenej rozhodnutím súdu.“
+
+NS SR dovolanie zamietol (rozsudok 4Cdo/174/2021 z 15. augusta 2023, [ECLI:SK:NSSR:2023:4117221738.1](https://obcan.justice.sk/content/public/item/252f3ac5-3561-4c92-a1e4-fe7835fcc129), body 35 a 45 až 48). K ústavnému prieskumu tohto rozsudku a k odlíšeniu zodpovednosti pri výkone verejnej moci pozri [§ 13](01-chapter.md#judex-13). K významu výzvy na plnenie pozri [§ 563](#judex-563).
+
+**Ako sa uplatnila lehota v tejto veci.** Okresný súd Nitra vo výrokoch II až IV určil na zaplatenie náhrady nemajetkovej ujmy tri dni od právoplatnosti rozsudku. Krajský súd v Nitre preto v tejto veci označil za najskorší možný začiatok omeškania štvrtý deň po právoplatnosti. Tento údaj vychádzal z konkrétnej lehoty vo výroku. Pri samostatnom nároku na náhradu za sťaženie spoločenského uplatnenia súd už vo výroku I priznal aj úroky z omeškania z časti peňažného plnenia. Pre posúdenie úrokov tak bolo dôležité rozlíšiť jednotlivé nároky aj pri spoločnom skutkovom základe.
+
+*Rozsudok Okresného súdu Nitra 9C/58/2017 zo 7. februára 2020, [ECLI:SK:OSNR:2020:4117221738.15](https://obcan.justice.sk/content/public/item/81ce2754-7f0b-4dd7-aaf6-27db25659d01), výroky I až V a bod 102. Rozsudok Krajského súdu v Nitre 25Co/94/2020 z 24. marca 2021, [ECLI:SK:KSNR:2021:4117221738.2](https://obcan.justice.sk/content/public/item/1671e94b-1870-4243-a298-9524bf82abcc), výrok I a bod 21.1.1.*
+
+**Odkedy súd priznal úroky.** Dodávateľ nemal doklad o doručení faktúr odoslaných obyčajnou zásielkou. Podľa bodu 9 bolo ich doručenie preukázané až spolu so žalobou. Súd priznal istinu 899,08 eura a úroky od nasledujúceho dňa, 20. februára 2018. Za skoršie obdobie žalobu o úroky zamietol.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
+**Dosah námietky nedoručenia faktúr.** V bodoch 23 a 24 krajský súd vysvetlil, že okresný súd už námietku zohľadnil pri úrokoch z omeškania. Podľa bodu 9 nebol samostatný výrok o čiastočnom zamietnutí žaloby napadnutý a do odvolacieho prieskumu nepatril.
+
+*Krajský súd v Trnave, rozsudok zo dňa 14. 12. 2022, [24CoCsp/19/2022](https://obcan.justice.sk/content/public/item/77c5a4df-d879-437f-a87d-d33cd0a1408b), ECLI:SK:KSTT:2022:2217218144.1.*
+
+**Dve časti peňažného dlhu.** Pri určení začiatku omeškania súd odlíšil doručenie žaloby od neskoršieho doručenia jej rozšírenia. Podľa výroku priznal žalobkyni úrok zo 16,90 eura od 22. novembra 2013 a zo 16,95 eura od 21. októbra 2015. Záver bodu 46 pri druhej sume označuje príjemcu úroku odlišne od výroku.
+
+*Okresný súd Žilina, rozsudok zo dňa 23. 11. 2016, [7C/295/2013](https://obcan.justice.sk/content/public/item/33d25184-061b-4b7d-a725-0e388f8858c6), ECLI:SK:OSZA:2016:5113230533.18.*
+
+**Koniec lehoty vo výzve.** Bývalý správca prevzal výzvu na vrátenie peňazí 20. septembra 2010. Lehota uplynula 24. septembra. Krajský súd priznal z istiny 100 898,22 eura úrok z omeškania vo výške 9 % ročne od 25. septembra 2010 do zaplatenia. Sadzba sa vzťahuje na tento historický prípad.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 1. 2015, [38Cbi/5/2010](https://obcan.justice.sk/content/public/item/94c81807-d60a-4c36-b973-37d79159157a), ECLI:SK:KSBB:2015:6010200976.11.*
+
+**Začiatok úročenia priznanej sumy.** Pri nepreukázanej skoršej výzve súd v tomto spore priznal úrok z omeškania zo sumy 4 340,06 eura od 23. augusta 2013, teda odo dňa po doručení žaloby žalovanej. Priznal 5,5 % ročne a vo zvyšku úrokový nárok zamietol.
+
+*Okresný súd Žilina, rozsudok zo dňa 22. 9. 2014, [17C/284/2013](https://obcan.justice.sk/content/public/item/5f3696bd-c39b-4d0c-933b-a64b74ed479f), ECLI:SK:OSZA:2014:5113223153.2.*
 
 ### § 518
 
@@ -680,6 +754,18 @@ Ustanovenie otvára úpravu štvrtého oddielu o zmene v osobe veriteľa alebo d
   >
   > „bola uzavretá zmluva o postúpení pohľadávky, na základe ktorej prešla na žalovanú najmä pohľadávka z citovanej zmluvy o úvere a práva s ňou spojené (t. j. aj zabezpečenie pohľadávky z predmetnej zmluvy - dohoda o zrážkach zo mzdy) a práva z rozhodcovskej doložky, ktoré boli súčasťou predmetnej zmluvy.“
 
+**Vymedzenie pohľadávky v prílohe zmluvy.** Najvyšší súd odlíšil široké vymedzenie pohľadávky banky v obchodných podmienkach od rozsahu konkrétneho postúpenia. V prílohe č. 1 dotknutú pohľadávku nenašiel a uzavrel, že nárok na náhradu škody na postupníka neprešiel. Odmietnutie dovolania v trestnej veci vysvetlil obmedzeným vplyvom chyby na postavenie obvineného.
+
+*NS SR, uznesenie zo dňa 23. 1. 2020, [5Tdo/80/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127748), ECLI:SK:NSSR:2020:6116010565.1.*
+
+**Súhlas dlžníka a oznámenie zmeny veriteľa.** Krajský súd odlíšil postúpenie pohľadávky písomnou zmluvou bez súhlasu dlžníka, s výhradou dohody o potrebe súhlasu, od záujmu dlžníka vedieť, komu má plniť. Kým sa mu postúpenie neoznámi alebo nepreukáže, podľa súdu sa môže záväzku zbaviť plnením pôvodnému veriteľovi (body 16 až 19).
+
+*Krajský súd v Prešove, rozsudok zo dňa 8. 12. 2016, [13Co/23/2016](https://obcan.justice.sk/content/public/item/130ea001-1a45-4029-b89b-74d84f0c80dc), ECLI:SK:KSPO:2016:8714213755.1.*
+
+**Kto bol dlžníkom postupovanej pohľadávky.** Krajský súd v bodoch 30 až 33 rozlíšil možnosť požadovať plnenie od poisťovateľa a pohľadávku na náhradu škody voči škodcovi. V tomto spore o doplatok preto poškodeného nepovažoval za veriteľa označenej pohľadávky proti poisťovni. Následné odmietnutie dovolania túto otázku vecne nevyriešilo.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 28. 6. 2019, [2Cob/186/2018](https://obcan.justice.sk/content/public/item/ab4ae3eb-7127-4c52-b50a-89b38c371452), ECLI:SK:KSKE:2019:7113201737.2.*
+
 ### § 525
 
 **Doslovné znenie:**
@@ -714,6 +800,14 @@ Ustanovenie chráni dlžníka pred negatívnymi dôsledkami toho, že postúpeni
 - *NS SR* [5Obdo/22/2019](https://obcan.justice.sk/content/public/item/aa562e3d-4bf0-44da-8703-a00c22f6fea1) — 15. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-22-2019.md)
   > „Tu dovolací súd ešte poukazuje aj na nález Ústavného súdu Slovenskej republiky sp. zn. II.ÚS/409/2013 zo dňa 11.09.2014, ktorý odmietol názor okresného súdu a krajského súdu, že bolo nevyhnutnosťou a ich zákonnou povinnosťou z vlastnej iniciatívy skúmať platnosť zmlúv o postúpení pohľadávok, ktorými mal postupník uplatňované pohľadávky nadobudnúť, aj keď to dlžník nenamietal, pretože podľa ústavného súdu to nezodpovedá zákonnej úprave ani ustálenej súdnej praxi, keď podľa ustanovenia § 526 ods. 2 Občianskeho zákonníka platí, že oznámenie postúpenia doterajším veriteľom zbavuje dlžníka práva požadovať predloženie zmluvy o postúpení; dlžník tak nemá právo ani zisťovať, či vôbec nejaká zmluva bola uzatvorená a nemôže namietať ani nedostatky jej platnosti, ibaže by k postúpeniu pohľadávky došlo v rozpore so zákonom; inak je vo vzťahu k dlžníkovi postúpenie založené len na oznámení veriteľa o tom, že došlo k postúpeniu, t. j. zmene veriteľa podľa § 526 ods. 1 Občianskeho zákonníka“
   *Poznámka:* Pasáž je súčasťou citácie skoršieho rozhodnutia najvyššieho súdu a reprodukuje závery nálezu ÚS SR sp. zn. II. ÚS 409/2013.
+
+**Oznámenie v mene postupcu.** V spise bolo oznámenie v mene pôvodného veriteľa na základe plnej moci. Krajský súd preto nevyhovel námietke, že v spise chýba samotná zmluva o postúpení. Po oznámení postupcom podľa súdu dlžníčka už nemohla od nového veriteľa žiadať preukázanie zmluvy. Bod 18 uvádza pri zmluve dátum 12. 9. 2012 a pri oznámení 17. 10. 2014. Časový odstup súd v bode 20 bližšie nevysvetlil.
+
+*Krajský súd v Prešove, rozsudok zo dňa 8. 12. 2016, [13Co/23/2016](https://obcan.justice.sk/content/public/item/130ea001-1a45-4029-b89b-74d84f0c80dc), ECLI:SK:KSPO:2016:8714213755.1.*
+
+**Oznámenie predkonkurzného postúpenia.** Pri oznámení pôvodným veriteľom ústavný súd odlíšil účinky voči dlžníkovi od otázky titulu medzi postupcom a postupníkom. Odmietol predstavu, že súdy museli v tomto spore bez ďalšieho skúmať platnosť zmlúv. Osobitne uviedol, že nešlo o postúpenie v rozpore s § 525 (bod 12.4).
+
+*Ústavný súd SR, nález zo dňa 11. 9. 2014, [II. ÚS 409/2013](https://www.ustavnysud.sk/docDownload/d1c46d43-1049-4fc6-8847-ba07e8a1a984).*
 
 ### § 527
 
@@ -864,6 +958,10 @@ Ustanovenie otvára piaty oddiel o zabezpečení záväzkov úpravou zmluvnej po
 - *NS SR* [5Cdo/216/2022](https://obcan.justice.sk/content/public/item/a58726c6-5888-44eb-92f2-f86da29d22b4) — 27. 9. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-216-2022.md)
   > „Rovnako dáva do pozornosti, že primeranosť dojednanej zmluvnej pokuty v občianskoprávnom spore dvoch fyzických osôb nemožno odvíjať od jej porovnania s hodnotením primeranosti zmluvnej pokuty v obchodnoprávnom spore tak, ako to urobil súd prvej inštancie.“
 
+**Identifikácia zabezpečenej povinnosti.** Žalobca požadoval pokutu 500 eur za každé omeškanie s platbou za podnájom. Podnájomná zmluva takú dohodu neobsahovala. Súd sledoval odkaz z bodu 7 dodatku k mandátnej zmluve na odmenu v jeho bode 6 a nenašiel v ňom platné zabezpečenie tvrdeného dlhu na podnájomnom.
+
+*Okresný súd Trenčín, rozsudok zo dňa 12. 5. 2016, [37Cb/335/2015](https://obcan.justice.sk/content/public/item/c89f3e19-c83e-4430-a1e2-27f216b9a6b9), ECLI:SK:OSTN:2016:3115218020.5.*
+
 ### § 545
 
 **Doslovné znenie:**
@@ -903,6 +1001,10 @@ Toto ustanovenie zakotvuje informačnú povinnosť veriteľa voči ručiteľovi,
 
 Ustanovenie definuje podmienky vzniku povinnosti ručiteľa skutočne plniť a rozsah jeho procesnej ochrany. Odsek 1 stanovuje tzv. subsidiárnu (nie solidárnu) povahu ručenia v slovenskom práve – ručiteľ je povinný plniť až vtedy, keď dlh nesplnil dlžník napriek tomu, že ho na to veriteľ písomne vyzval; ručiteľ teda nemôže byť volaný na plnenie ako prvý, bez toho, aby veriteľ najprv (formálnou písomnou výzvou) dal dlžníkovi príležitosť dlh splniť sám. Odsek 2 poskytuje ručiteľovi širokú procesnú ochranu vyplývajúcu z akcesorickej povahy ručenia – môže voči veriteľovi uplatniť všetky námietky, ktoré by mal k dispozícii samotný dlžník (napríklad námietku premlčania, započítania, vadného plnenia veriteľa alebo neplatnosti hlavného záväzku), čím sa zabraňuje tomu, aby bol ručiteľ v horšom procesnom postavení než ten, za koho ručí. Odsek 3 chráni ručiteľa pred jednostranným zhoršením jeho pozície konaním dlžníka – uznanie dlhu dlžníkom (ktoré má podľa § 558 dôkazný význam a prerušuje plynutie premlčacej doby) je voči ručiteľovi účinné len vtedy, ak s ním sám ručiteľ vysloví súhlas, čím sa zabraňuje tomu, aby dlžník mohol jednostranným úkonom (napríklad v konšpirácii s veriteľom) predĺžiť alebo posilniť záväzok ručiteľa bez jeho vedomia.
 
+**Prijaté plnenie pri námietke chýbajúcej písomnej výzvy.** Súd vychádzal zo záväzku v notárskej zápisnici, z omeškania dlžníka a z toho, že veriteľ sám požiadal ručiteľa o plnenie a prijal dve úhrady po 50 000 eur. Povinnosť ručiteľa považoval za splnenú. Spor sa týkal účinkov už prijatej platby, nie žaloby na vynútenie plnenia od ručiteľa.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
 ### § 549
 
 **Doslovné znenie:**
@@ -917,6 +1019,18 @@ Toto ustanovenie priznáva ručiteľovi osobitnú obrannú námietku pre prípad
 
 Ustanovenie priznáva ručiteľovi, ktorý splnil dlh namiesto dlžníka, regresný (postihový) nárok voči dlžníkovi na náhradu poskytnutého plnenia. Tento nárok je logickým dôsledkom skutočnosti, že ručenie je len zabezpečovacím, akcesorickým záväzkom – ekonomické bremeno dlhu má v konečnom dôsledku znášať dlžník ako pôvodný a hlavný zaviazaný subjekt, nie ručiteľ, ktorý plnil len z dôvodu zlyhania dlžníka. Splnením dlhu ručiteľom teda nezaniká majetkový presun medzi dlžníkom a ručiteľom definitívne, ale transformuje sa do regresného nároku ručiteľa, ktorý môže tento nárok voči dlžníkovi vymáhať samostatne, prípadne (podľa všeobecných zásad subrogácie, ak sú splnené jej predpoklady) vstúpiť aj do práv, ktoré mal pôvodný veriteľ voči dlžníkovi vrátane prípadných zabezpečení tejto pohľadávky.
 
+**Vznik regresu po zaplatení zabezpečenej časti pôžičky.** Okresný súd odlíšil platbu ručiteľa veriteľovi od následnej úhrady dlžníka ručiteľovi. Zaplatením 100 000 eur veriteľovi vznikla ručiteľovi voči dlžníkovi pohľadávka na náhradu tejto sumy. Druhou platbou dlžník uspokojil práve túto pohľadávku.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
+
+**Výsledok odvolania v spore o regres.** Krajský súd potvrdil zamietnutie žaloby vo veci 26C/6/2012. Prevzal skutkové aj právne závery okresného súdu vrátane posúdenia dôvodu platby ručiteľovi. V odvolaní nezistil ďalšie podstatné skutočnosti, ktoré by si vyžadovali zmenu týchto záverov.
+
+*Krajský súd v Trnave, rozsudok zo dňa 3. 12. 2014, [11Co/267/2014](https://obcan.justice.sk/content/public/item/add3ce09-a5cc-454a-98ca-e0dfc6117bfc), ECLI:SK:KSTT:2014:2112201921.1.*
+
+**Porovnanie s obchodnoprávnou úpravou.** Krajský súd uviedol oprávnenie požadovať náhradu od dlžníka popri § 308 Obchodného zákonníka. Práva ručiteľa v tomto spore posudzoval podľa obchodnoprávnej úpravy. Za rozhodujúce pri odmietnutí ochrany považoval okolnosti použitia úveru samotným ručiteľom (body 16 a 21).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 6. 2017, [4Cob/62/2016](https://obcan.justice.sk/content/public/item/bb0d0de6-faf7-4821-adbb-9d018590c12e), ECLI:SK:KSPO:2017:8107227526.6.*
+
 ### § 551
 
 **Doslovné znenie:**
@@ -926,6 +1040,10 @@ Ustanovenie priznáva ručiteľovi, ktorý splnil dlh namiesto dlžníka, regres
 > (3) Ustanovenia odsekov 1 a 2 platia aj pre iné príjmy, s ktorými sa pri výkone rozhodnutia nakladá ako so mzdou.
 
 Toto ustanovenie upravuje osobitný zabezpečovací inštitút dohody o zrážkach zo mzdy, ktorý umožňuje veriteľovi a dlžníkovi dohodnúť sa na priamom, pravidelnom uspokojovaní pohľadávky formou zrážok z dlžníkovej mzdy bez potreby vedenia exekučného konania. Odsek 1 vyžaduje písomnú formu takejto dohody a súčasne limituje maximálny rozsah zrážok hranicou, ktorá by inak platila pri výkone rozhodnutia (exekúcii) – táto ochranná hranica zabraňuje tomu, aby si veriteľ a dlžník dohodli zrážky v takom rozsahu, ktorý by dlžníka pripravil o nevyhnutné životné minimum chránené inak kogentnými normami exekučného práva. Odsek 2 rieši účinnosť tejto dohody voči tretej osobe – platiteľovi mzdy (zamestnávateľovi dlžníka), ktorý nie je stranou dohody, ale je adresátom jej praktického vykonania; veriteľ nadobúda právo požadovať výplatu zrážok priamo od platiteľa mzdy až okamihom, keď mu bola dohoda predložená, čím sa platiteľ mzdy chráni pred povinnosťami vyplývajúcimi z dohody, o ktorej ešte nevedel. Odsek 3 rozširuje pôsobnosť tejto úpravy aj na iné príjmy dlžníka, s ktorými sa pri výkone rozhodnutia zaobchádza rovnako ako so mzdou (napríklad rôzne druhy dôchodkov alebo sociálnych dávok postihnuteľných exekúciou), čím sa zabezpečuje jednotný ochranný štandard bez ohľadu na konkrétny zdroj dlžníkovho príjmu.
+
+**Nevyužité zabezpečenie v úverovej zmluve.** V bode 42 súd odlíšil existenciu dohody o zrážkach zo mzdy od jej uplatnenia. Veriteľ po zastavení splácania zrážky neuplatnil a vyhlásil, že k nim ani nepristúpi. Súd preto v tomto spore nepovažoval za potrebné vysloviť neprijateľnosť dohody. Výslovne pritom spomenul aj prípady neprijateľných formulárových dohôd.
+
+*Okresný súd Bratislava II, rozsudok zo dňa 26. 7. 2018, [58Csp/112/2017](https://obcan.justice.sk/content/public/item/2cbe5be7-f35b-48e4-8824-72520a04bfcc), ECLI:SK:OSBA2:2018:1217217109.4.*
 
 ### § 552
 
@@ -1039,6 +1157,34 @@ Ustanovenie upravuje inštitút uznania dlhu, ktorý má predovšetkým dôkazn�
 - *NS SR* [4Cdo/21/2022](https://obcan.justice.sk/content/public/item/307a85a3-d2bb-4ee9-9edc-fdf9c0b238b0) — 27. 3. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-21-2022.md)
   > „Dovolací súd zhodne so závermi odvolacieho súdu uvádza, že predmetná listina musí spĺňať základné atribúty tak, aby bolo možné z jej obsahu vyvodiť, kto právny úkon uskutočnil, voči komu tento úkon smeruje a čo je obsahom právneho úkonu. Dovolací súd zdôrazňuje, že v listine absentuje konkrétny dôvod a výška dlhu. Podľa rozhodnutia Najvyššieho súdu SR sp. zn. 4Obdo/92/2019 z 29. októbra 2020 vyplýva, že „uznanie dlhu je samostatným zabezpečovacím inštitútom, túto funkciu plní tým, že zakladá právnu domnienku existencie dlhu v čase uznania. Uznanie dlhu je však možné urobiť až po tom, čo dlh vznikol, spravidla, keď sa stal splatným.“
 
+**Uznanie dlhu a pôvodná dohoda o úrokoch.** Pri zisťovaní, za aké obdobie veriteľovi patria úroky z pôžičky, vychádzali nižšie súdy len z uznania dlhu. Najvyšší súd zdôraznil jeho význam pre dokazovanie. Uznanie pôvodný záväzok nenahrádza ani neodstraňuje jeho vady. Samotným uznaním preto nemožno meniť či dopĺňať dohodu o úročení. Obsah tejto dohody bolo potrebné zistiť zo zmluvy o pôžičke.
+
+*NS SR, uznesenie z 14. decembra 2023, [5Cdo/13/2023](https://obcan.justice.sk/content/public/item/13b58a70-95c5-4aac-b728-664a40a53cea), ECLI:SK:NSSR:2023:6118294623.1, výrok a body 9 až 13.*
+
+**Voľba úpravy uznania dlhu.** Ústavný súd vytkol krajskému súdu, že rozobral občianskoprávne uznanie dlhu bez primeraného zohľadnenia podnikateľskej povahy vzťahu. Upozornil na odlišné predpoklady podľa § 323 Obchodného zákonníka, ktorý uvádzala aj samotná listina (bod 14).
+
+*Ústavný súd SR, nález zo dňa 11. 9. 2014, [II. ÚS 409/2013](https://www.ustavnysud.sk/docDownload/d1c46d43-1049-4fc6-8847-ba07e8a1a984).*
+
+**Existencia dlhu pred splatnosťou.** Krajský súd v bode 17 odlíšil trvanie záväzku od času, keď má dlžník plniť. Keďže dlh z pôžičiek podľa jeho zistení už pri uznaní existoval, odmietol námietku založenú na tom, že splatnosť ešte nenastala.
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 3. 2019, [3CoKR/1/2019](https://obcan.justice.sk/content/public/item/f107b120-7b06-4c80-8153-73e71f67bfdd), ECLI:SK:KSPO:2019:8117211578.1.*
+
+**Význam slova „spravidla“.** V bodoch 45 až 47 najvyšší súd vysvetlil formuláciu citovanú pri otázke splatnosti. Uznanie po splatnosti opísal ako obvyklý prípad. Pri oboch pôžičkách boli podľa zistení peniaze odovzdané a dlh už vznikol. Súčasné uznanie preto nespochybnila samotná budúca splatnosť. Súd túto otázku rozobral pri posudzovaní odklonu a dovolanie odmietol.
+
+*Najvyšší súd SR, uznesenie zo dňa 29. 10. 2020, [4Obdo/92/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125158), ECLI:SK:NSSR:2020:8117211578.1.*
+
+**Čo chýbalo listine označenej ako pôžička.** Okresný súd skúmal, či listina mohla slúžiť na uznanie skoršieho dlhu. Okrem písomnej formy, určitej výšky a prísľubu zaplatiť vyžadoval určenie dôvodu vzniku pohľadávky. Práve tento údaj v listine chýbal. V inom písomnom vyhlásení dlžníka chýbala aj výška pohľadávky (body 14 a 15).
+
+*Okresný súd Komárno, rozsudok zo dňa 9. 11. 2017, [16C/10/2017](https://obcan.justice.sk/content/public/item/d278a824-c8a9-4668-b9cc-6c35c0787f26), ECLI:SK:OSKN:2017:4217201992.5.*
+
+**Iná kvalifikácia listiny po vylúčení pôžičky.** Krajský súd schválil postup okresného súdu, ktorý po zistení, že pri podpise neboli peniaze odovzdané, samostatne skúmal obsah prejavu dlžníka. Potvrdil aj záver, že listina z 13. marca 2014 nespĺňala náležitosti uznania dlhu (bod 9).
+
+*Krajský súd v Nitre, rozsudok zo dňa 24. 10. 2018, [6Co/92/2018](https://obcan.justice.sk/content/public/item/2bc9cb8f-d61f-4516-852a-78b5d1456b01), ECLI:SK:KSNR:2018:4217201992.1.*
+
+**Čo mal správca vyvrátiť.** Písomné uznanie obsahovalo dôvod aj výšku dlhu. Podľa okresného súdu mohol žalovaný preukázať, že dlh nikdy nevznikol alebo už pred uznaním zanikol. Chýbajúci účtovný záznam nevyvrátil dôkazy o odovzdaní peňazí (bod 40).
+
+*Okresný súd Prešov, rozsudok zo dňa 16. 10. 2018, [2Cbi/10/2017](https://obcan.justice.sk/content/public/item/39a0763b-1df3-4b4b-b238-e8b55669de1a), ECLI:SK:OSPO:2018:8117211578.5.*
+
 ### § 559
 
 **Doslovné znenie:**
@@ -1046,6 +1192,10 @@ Ustanovenie upravuje inštitút uznania dlhu, ktorý má predovšetkým dôkazn�
 > (2) Dlh musí byť splnený riadne a včas.
 
 Ustanovenie otvára šiesty oddiel o zániku záväzkov definovaním splnenia (plnenia) ako primárneho, najčastejšieho a hospodársky najprirodzenejšieho spôsobu zániku dlhu. Odsek 1 vyjadruje základnú zásadu, že riadne splnenie záväzku vedie k jeho zániku – ide o vyjadrenie účelu, pre ktorý záväzkový vzťah vôbec vzniká: uspokojenie veriteľovho nároku na plnenie, po ktorom obligácia stráca svoj dôvod existencie. Odsek 2 stanovuje kvalitatívnu požiadavku na to, aby plnenie skutočne malo zánikový účinok – musí byť riadne (teda v súlade s obsahom a rozsahom dohodnutej alebo zákonom stanovenej povinnosti, na správnom mieste a správnym spôsobom) a včas (v dohodnutom alebo zákonom určenom čase); ak plnenie tieto požiadavky nespĺňa, dlh nezaniká v plnom rozsahu a môžu nastúpiť ďalšie právne dôsledky, napríklad omeškanie dlžníka podľa § 517 alebo zodpovednosť za vady podľa § 499 a nasl.
+
+**Splatnosť viacerých dlhov a poradie platieb.** Žalobca vyvodzoval z požiadavky riadneho a včasného plnenia prednosť svojich skôr splatných pohľadávok. Súd v posudzovanom občianskoprávnom vzťahu takú povinnosť platiť viacerým veriteľom v poradí splatnosti nenašiel. Dodržanie pravidiel konkurzu v tomto spore neskúmal.
+
+*Okresný súd Trnava, rozsudok zo dňa 4. 3. 2014, [26C/6/2012](https://obcan.justice.sk/content/public/item/27b8df63-4769-439f-8a78-d0ae49ad488e), ECLI:SK:OSTT:2014:2112201921.12.*
 
 ### § 560
 
@@ -1088,6 +1238,36 @@ Toto ustanovenie rieši subsidiárne určenie času splnenia záväzku pre príp
   > „musí spĺňať požiadavky kladené na výzvu samotnú. To znamená, že aj žaloba o plnenie musí byť „kvalifikovaná“
   >
   > „musí z nej byť zrejmé nielen to, z akého dôvodu sa žalobca náhrady škody domáha, ale aj to, v akej výške požaduje zaplatiť takú náhradu, teda v danom prípade tak výšku uplatňovanej skutočnej škody ako aj výšku uplatňovaného ušlého zisku. Splatnosť náhrady škody potom nastáva až doručením „kvalifikovanej žaloby“.“
+
+<a name="judex-563"></a>
+
+#### Súvislosť s judikatúrou — Výzva na zaplatenie náhrady
+
+Pri použití § 563 treba odlíšiť existujúci dlh bez určeného času splnenia od prípadu, v ktorom má súd ešte len rozhodnúť, či peňažnú náhradu prizná. Pri náhrade podľa [§ 13 ods. 2](01-chapter.md#judex-13) posudzovanej v rozsudku NS SR 4Cdo/174/2021 doručenie žaloby nenahradilo rozhodnutie o priznaní náhrady ani lehotu na jej zaplatenie. Záver o výzve vyplýva zo spojenia § 563 s dôvodmi rozsudku k omeškaniu. K presnému začiatku omeškania pozri [§ 517](#judex-517).
+
+#### Judikatúra — Lehota vo výzve na vydanie bezdôvodného obohatenia
+
+Pri už vzniknutom nároku na vydanie bezdôvodného obohatenia môže mať výzva priamy význam pre splatnosť. Krajský súd v Trnave rozlíšil výzvu bez určenej lehoty a výzvu, v ktorej veriteľ poskytol dlžníkovi čas na plnenie. Ak skoršia výzva dlžníkovi nedošla, podľa súdu môže jej úlohu splniť aj žaloba. Vtedy je rozhodujúce jej doručenie dlžníkovi.
+
+V prejednávanej veci žalobkyňa poskytla žalovanej na zaplatenie sedem dní od doručenia výzvy. Žalovaná výzvu dostala 8. februára 2018. Súd priznal úroky z omeškania zo sumy 3 504,15 eura od 16. februára 2018, teda až po uplynutí poskytnutej lehoty (rozsudok Krajského súdu v Trnave 21Co/85/2025 z 18. februára 2026, [ECLI:SK:KSTT:2026:2319201002.4](https://obcan.justice.sk/content/public/item/440eb835-2977-431a-948e-b3842d4d3c81), výrok I a body 69 až 73). K rozsahu obohatenia pozri [§ 451](03-chapter.md#judex-451), k úrokom [§ 517](#judex-517).
+
+#### Judikatúra — Splatnosť a predbežné prerokovanie nároku voči štátu
+
+V prípade nevrátenej dražobnej zábezpeky a doplatku najvyššieho podania ÚS SR rozlíšil okamih omeškania a možnosť podať žalobu proti štátu. Podľa vtedy rozhodnej úpravy mohlo omeškanie nastať už počas povinného predbežného prerokovania nároku. Pri použití § 563 mal dlžník plniť v deň nasledujúci po výzve, ak veriteľ neurčil dlhšiu lehotu. Po márnom uplynutí lehoty nastalo omeškanie na ďalší deň. V tejto veci bola preukázaná výzva náhradnému exekútorovi.
+
+**Časová hranica výkladu.** Osobitnú úpravu omeškania v § 16 ods. 4 zákona č. 514/2003 Z. z. účinnú od 1. januára 2013 nebolo možné použiť na už vzniknuté omeškanie. ÚS SR zrušil prvý výrok rozsudku NS SR 5Cdo/37/2020 a vec vrátil na ďalšie konanie (nález III. ÚS 424/2023 z 25. januára 2024, body 27 až 30 a výrok 2). NS SR následne zrušil výrok odvolacieho súdu potvrdzujúci nepriznanie úrokov a v tomto rozsahu mu vec vrátil. Samotnú sumu úrokov tým nepriznal (uznesenie 5Cdo/16/2024 z 21. februára 2024, [ECLI:SK:NSSR:2024:1112219955.3](https://obcan.justice.sk/content/public/item/fd604779-d958-4c3f-8189-50419de19a61), body 6 až 9). K postaveniu exekútora pozri [§ 451](03-chapter.md#judex-451).
+
+**Doručenie žaloby ako výzva.** Žalobkyňa nepreukázala doručenie skoršieho listu. Pri prvej časti nároku preto súd za výzvu považoval doručenie žaloby 20. novembra 2013. Splatnosť určil na ďalší deň a úrok z omeškania priznal od 22. novembra 2013. Rozšírený nárok posudzoval samostatne (bod 46).
+
+*Okresný súd Žilina, rozsudok zo dňa 23. 11. 2016, [7C/295/2013](https://obcan.justice.sk/content/public/item/33d25184-061b-4b7d-a725-0e388f8858c6), ECLI:SK:OSZA:2016:5113230533.18.*
+
+**Prihláška ako výzva na zaplatenie pokuty.** Zmluvy neurčovali splatnosť zmluvnej pokuty. Za jedinú preukázanú žiadosť o zaplatenie súd považoval prihlásenie pohľadávok v konkurze. Hoci uviedol povinnosť plniť nasledujúci deň po výzve, začiatok premlčania v odôvodnení spojil s podaním prihlášok.
+
+*Okresný súd Trenčín, rozsudok zo dňa 24. 6. 2015, [36Cbi/30/2013](https://obcan.justice.sk/content/public/item/be62201a-b907-4739-b446-926fb4ef982d), ECLI:SK:OSTN:2015:3113211371.12.*
+
+**Doručenie žaloby ako výzva.** Žalobca nepreukázal, že dlžníka už skôr požiadal o zaplatenie. Okresný súd preto vychádzal z doručenia žaloby žalovanej. Pri určení zročnosti použil deň nasledujúci po doručení, hoci žaloba bola na súde podaná skôr.
+
+*Okresný súd Žilina, rozsudok zo dňa 22. 9. 2014, [17C/284/2013](https://obcan.justice.sk/content/public/item/5f3696bd-c39b-4d0c-933b-a64b74ed479f), ECLI:SK:OSZA:2014:5113223153.2.*
 
 ### § 564
 

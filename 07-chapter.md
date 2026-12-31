@@ -45,6 +45,14 @@ Odsek 1 definuje základný obsah zmluvy o ubytovaní – právo objednávateľa
 
 Ustanovenie konkretizuje obsah užívacieho práva ubytovaného, ktoré sa neobmedzuje len na vyhradené priestory (izbu alebo iný priestor určený na osobné ubytovanie), ale zahŕňa aj právo užívať spoločné priestory ubytovacieho zariadenia (napríklad haly, jedálne, spoločenské miestnosti, rekreačné zariadenia) a využívať služby, ktorých poskytovanie je s ubytovaním funkčne spojené (napríklad stravovacie alebo informačné služby). Toto rozšírenie užívacieho práva zodpovedá komplexnej povahe ubytovacej služby, ktorá spravidla neposkytuje len holý priestor na prenocovanie, ale komplexný súbor plnení smerujúcich k pohodliu ubytovaného počas jeho prechodného pobytu. Rozsah a spôsob užívania spoločných priestorov a služieb sa spravidla bližšie upravuje v ubytovacom poriadku konkrétneho zariadenia, ktorý dopĺňa zákonnú úpravu o prevádzkové detaily.
 
+**Vonkajšie parkovisko hotela.** Okresný súd pripustil, že ubytovacie zariadenie nemožno stotožniť iba s izbou. Vonkajšie parkovisko však medzi priestory vyhradené na ubytovanie nezaradil. Otázku, či bolo určené na uloženie vozidla, skúmal osobitne podľa § 433 ods. 1.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 20. 6. 2016, [7C/112/2013](https://obcan.justice.sk/content/public/item/8a47d93b-5baa-4973-9149-65b1a2fb70cc), ECLI:SK:OSBA1:2016:1113236787.5.*
+
+**Rozsah služieb a náhrada škody.** Odvolateľ označoval hotelové parkovisko za spoločný priestor. Krajský súd v bode 9 poskytnutie parkovacej plochy nepovažoval za službu spojenú s ubytovaním podľa § 755. Rozsah užívacích práv hosťa podľa neho nerozhodoval o zodpovednosti za vnesené veci.
+
+*Krajský súd Bratislava, rozsudok zo dňa 27. 9. 2018, [9Co/67/2017](https://obcan.justice.sk/content/public/item/1114dc3a-dd8f-41b7-9fb2-e9f5e717587e), ECLI:SK:KSBA:2018:1113236787.2.*
+
 ### § 756
 
 **Doslovné znenie:**
@@ -65,6 +73,10 @@ Ustanovenie zrkadlovo k povinnostiam ubytovateľa zakotvuje základné povinnost
 > O zodpovednosti ubytovateľa za veci vnesené do ubytovacích priestorov ubytovaným alebo pre neho platia ustanovenia § 433 a 436.
 
 Ustanovenie predstavuje odkazovaciu normu, ktorá pre otázku zodpovednosti ubytovateľa za veci vnesené ubytovaným (alebo pre neho) do ubytovacích priestorov neupravuje samostatný osobitný režim, ale odkazuje na všeobecné ustanovenia Občianskeho zákonníka o zodpovednosti za škodu na veciach vnesených alebo odložených pri poskytovaní ubytovacích služieb (§ 433 a nasl., najmä objektívnu zodpovednosť prevádzkovateľa za škodu na vnesených veciach a osobitný režim pre klenoty, peniaze a iné cennosti podľa § 436). Táto systematická previazanosť zabezpečuje jednotný právny režim ochrany majetku hostí naprieč rôznymi typmi ubytovacích a podobných zariadení a vylučuje, aby si ubytovateľ jednostranne (napríklad vo svojich všeobecných podmienkach) obmedzil svoju zákonnú zodpovednosť za vnesené veci nad rámec toho, čo pripúšťajú odkazované ustanovenia.
+
+**Ktorú úpravu použiť pri krádeži vecí hosťa.** Krajský súd v bodoch 9 a 10 vysvetlil, prečo pri nároku za veci odcudzené z auta vychádzal cez § 758 z § 433 a § 436. Sporná bola zodpovednosť za vnesené veci, kým rozsah práv zo zmluvy o ubytovaní sporný nebol.
+
+*Krajský súd Bratislava, rozsudok zo dňa 27. 9. 2018, [9Co/67/2017](https://obcan.justice.sk/content/public/item/1114dc3a-dd8f-41b7-9fb2-e9f5e717587e), ECLI:SK:KSBA:2018:1113236787.2.*
 
 ### § 759
 
@@ -661,6 +673,10 @@ Ustanovenie definuje základný obsah poistenia zodpovednosti za škody ako prá
 > Náhradu platí poistiteľ poškodenému; poškodený však právo na plnenie proti poistiteľovi nemá, ak osobitné predpisy neustanovujú inak.
 
 Ustanovenie stanovuje spôsob výplaty poistného plnenia pri poistení zodpovednosti za škody – náhradu platí poistiteľ priamo poškodenému, čo zjednodušuje proces uspokojenia jeho nároku a predchádza situácii, keď by poistený musel poškodeného najprv sám uspokojiť a následne sa domáhať refundácie od poistiteľa. Zákon však zároveň zdôrazňuje, že poškodený zásadne nemá priamy žalovateľný nárok voči poistiteľovi (chýba mu aktívna legitimácia priamo žalovať poistiteľa) – jeho právnym partnerom zostáva poistený ako škodca, zatiaľ čo vzťah medzi poisteným a poistiteľom je samostatný poistný vzťah; táto zásada priameho nároku poškodeného sa uplatní len vtedy, ak to výslovne ustanovuje osobitný predpis (typicky pri povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla, kde osobitný zákon priamy nárok poškodeného proti poisťovateľovi zakotvuje).
+
+**Poistený a poškodený.** Krajský súd v bodoch 28 a 29 odlíšil právo poisteného na úhradu za neho od osobitného priameho nároku poškodeného podľa § 15 ods. 1 zákona o PZP. Poškodený sa tým podľa súdu nestáva účastníkom poistného vzťahu. Otázku existencie postupovanej pohľadávky ponechal na ďalšie konanie.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 31. 10. 2017, [2Cob/203/2016](https://obcan.justice.sk/content/public/item/a84c4c30-12d8-4fc5-b4c6-9f96a8644212), ECLI:SK:KSKE:2017:7113201737.1.*
 
 ### § 824
 
